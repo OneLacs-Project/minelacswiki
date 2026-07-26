@@ -32,7 +32,13 @@ lastUpdated: true
    link: '#13',  
    image: 'https:minecraft.wiki/images/thumb/Llama_Spit.png/120px-Llama_Spit.png?280f9',   
  }, 
+ { 
+   name: 'Скрытие брони',  
+   link: '#1',  
+   image: 'https:minecraft.wiki/images/thumb/Enchanted_Chainmail_Chestplate_%28item%29.gif/120px-Enchanted_Chainmail_Chestplate_%28item%29.gif?9693a',   
+ },
 ]"/>
+
  <!-- { 
   name: 'Мяч',  
   link: '#2',  
@@ -57,11 +63,6 @@ lastUpdated: true
    name: 'Тотем в пустоте',  
    link: '#15',  
    image: 'https:minecraft.wiki/images/Totem_of_Undying_JE2_BE2.png?d56eb', 
- },
- { 
-   name: 'Скрытие брони',  
-   link: '#1',  
-   image: 'https:minecraft.wiki/images/thumb/Enchanted_Chainmail_Chestplate_%28item%29.gif/120px-Enchanted_Chainmail_Chestplate_%28item%29.gif?9693a',   
  },
  { 
    name: 'Бетон в котле',  
@@ -114,7 +115,7 @@ lastUpdated: true
    image: 'https:minecraft.wiki/images/Creeper_Head_%28S%29_JE1.png?14d9d',   
  }, -->
 
-<!-- ## Скрытие брони  {#1}
+## Скрытие брони  {#1}
 Игроки могут визуально скрыть свою броню для себя и других игроков сохраняя защиту.
 Это полезно для того чтобы показывать свой скин не снимая брони = защита + 4 слота инвентаря не занято.
 
@@ -123,7 +124,7 @@ lastUpdated: true
 ```
 /ha toggle
 ```
-Команда как кнопка, прописал - скрытая, прописал снова - броня видна. -->
+Команда как кнопка, прописал - скрытая, прописал снова - броня видна.
 
 <!-- ## Мяч  {#2}
 > [!WARNING] Перестал работать при переходе 1.21.1 

@@ -8,7 +8,7 @@ title: ML Spark
 <!-- <iconify-icon icon="solar:archive-bold-duotone" style="margin-bottom:-0.3rem;margin-right:0.10rem;margin:center;color: #868dcc" ></iconify-icon> -->
 #  ML Spark <br/> <span style="color: gray;"><sup> Время сиять! </sup></span>
 
-**<span style="color: gray;">Версия Игры:</span> 26.1.2 Ванила**<br/>
+**<span style="color: gray;">Версия Игры:</span> 26.2 Ванила**<br/>
 **<span style="color: gray;">Статус:</span> <span style="color: green;">Активен</span>**
 <!-- **<span style="color: gray;">Трейлер:</span> [Смотреть](https://youtu.be/Zz46T4qTeLU)**<br/> -->
 <!-- <br/><span style="color: gray;"><sub>00.00.2026 - 00.00.2026</sub></span><br/> -->
@@ -155,6 +155,8 @@ title: ML Spark
 
 `11 Июля` - **<span style="color: green;">Сезон начался</span>**
 
+`19 Июля` - Сервер перешел на версию `26.2`, энд был открыт, и броню теперь можно скрыть командой `/ha toggle`
+
 :::
 
 
@@ -166,7 +168,7 @@ title: ML Spark
 
 
 ## Участники
-**<span style="color: gray;">Общее количество:</span> `10`** 
+**<span style="color: gray;">Общее количество:</span> `30`** 
 <!-- <span style="color: gray;"> (`10` + `0` [<iconify-icon icon="solar:user-block-bold-duotone"  style="margin:center;color: #FF0000"></iconify-icon>](#banned))</span><br/> -->
 
 - **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
@@ -179,6 +181,26 @@ title: ML Spark
 - WIXSI_N <img src="https://api.mineatar.io/face/35cf0e0f-421f-4b8c-946f-fc4cee0ec346?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - CatBu1b <img src="https://api.mineatar.io/face/8f2098e5-be80-48db-b6b0-6c9620c1a4f6?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - nurik1 <img src="https://api.mineatar.io/face/cfd2fd9a-ab6f-429e-a698-49d44c83fdfb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- TimPEst <img src="https://api.mineatar.io/face/ffd40c49-fbfb-4c88-b5fb-167b718ed3f1?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- GLONK_BRETEN <img src="https://api.mineatar.io/face/646b8a96-2a37-4b8a-885e-7c1cc42ca87d?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- gachimax <img src="https://api.mineatar.io/face/cfd2fd9a-ab6f-429e-a698-49d44c83fdfb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- 8526_ <img src="https://api.mineatar.io/face/306f233d-3c90-4eb5-8fc2-fbfd09637791?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- Glagolian <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
+- teemow <img src="https://api.mineatar.io/face/b68d1b4c-45cf-443d-9a56-95ddf4c363ae?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- TheFueR <img src="https://api.mineatar.io/face/3beed1a1-9fdd-4cb0-b7c9-1599708427df?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- qywyx <img src="https://api.mineatar.io/face/45e529c8-4a8e-44eb-b02c-5b99e41a9d1c?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- Delirini <img src="https://api.mineatar.io/face/7934b4c1-7da5-4967-b1dd-6646217e8cfd?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- FREEDON346 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
+- M_K_P_M <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
+- PlayRest1R <img src="https://api.mineatar.io/face/b781cd67-f16d-47bc-9b87-9bdb4254664f?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- KtoTo225 <img src="https://api.mineatar.io/face/e64aea71-ed5e-49fa-9b6f-6f0472629f3e?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- 21asaser <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
+- Doki51 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
+- Dark_Magic <img src="https://api.mineatar.io/face/cfd2fd9a-ab6f-429e-a698-49d44c83fdfb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- reyszor <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
+- Nurik2 <img src="https://api.mineatar.io/face/f48492d4-6f4a-4149-963b-f7706d131dc8?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- eloedw <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
 
 
 <!-- #### Забанены: <br/><span style="color: gray;"><sup>Даные игроки были забанены из-за нарушений правил сервера</sup></span> {#banned}   -->
