@@ -28,14 +28,12 @@ export const wikiSidebar = {
           text: 'Сезон',
           items: [
             { text: '⌛ Межсезонье', link: '/wiki/season/ml-oneblock'},
-            { text: '✨ ML Spark', link: '/wiki/season/ml-spark',
+             { text: '🛸 ML Create & Aero 2', link: '/wiki/season/ml-createaero-2', 
               collapsed: true, items: [
-                { text: '⚙️ Доп Механики', link: '/wiki/season/ml-spark/additional-mechanics' },
-                { text: '🍷 Brewery', link: '/brewery/ml-spark/alcoholic-drinks'},
-                { text: '💬 FlectonePulse ', link: '/wiki/season/ml-spark/flectone-pulse' },
-                // { text: '🖼️ Галерея', link: '/wiki/season/ml-spark/gallery'},
-                // { text: '📥 Карта Сервера', link: '/wiki/season/ml-spark/server-map'},
-
+                // { text: '🖼️ Галерея', link: '/wiki/season/ml-createaero-2/gallery'},
+                // { text: '📥 Карта Сервера', link: '/wiki/season/ml-createaero-2/server-map'},
+                { text: '📦 Сборка', link: '/wiki/season/ml-createaero-2/modpack'},
+                // { text: '🤸‍♂️ ParCool', link: '/wiki/season/ml-createaero-2/parcool' },
               ]
             },
           ]
@@ -52,6 +50,15 @@ export const wikiSidebar = {
           text: 'Архив',
           collapsed: false,
           items: [
+            { text: '<iconify-icon icon="solar:archive-bold-duotone" style="margin-right:0.10rem;margin:center;color: #868dcc" ></iconify-icon> ML Spark', link: '/wiki/archive/ml-spark',
+              collapsed: true, items: [
+                { text: '⚙️ Доп Механики', link: '/wiki/archive/ml-spark/additional-mechanics' },
+                { text: '🍷 Brewery', link: '/brewery/ml-spark/alcoholic-drinks'},
+                { text: '💬 FlectonePulse ', link: '/wiki/archive/ml-spark/flectone-pulse' },
+                // { text: '🖼️ Галерея', link: '/wiki/season/ml-spark/gallery'},
+                // { text: '📥 Карта Сервера', link: '/wiki/season/ml-spark/server-map'},
+              ]
+            },
             { text: '<iconify-icon icon="solar:archive-bold-duotone" style="margin-right:0.10rem;margin:center;color: #868dcc" ></iconify-icon> ML Create & Aero', link: '/wiki/archive/ml-createaero', 
               collapsed: true, items: [
                 { text: '🖼️ Галерея', link: '/wiki/archive/ml-createaero/gallery'},

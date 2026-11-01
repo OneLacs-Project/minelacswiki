@@ -14,8 +14,11 @@ hero:
     #   text: PLAY 2026
     #   link: /wiki/play/play26
     - theme: brand
+      text: ML Create & Aero 2
+      link: /wiki/season/ml-createaero-2
+    - theme: alt
       text: ML Spark
-      link: /wiki/season/ml-spark
+      link: /wiki/archive/ml-spark
     - theme: alt
       text: Вики
       link: /wiki/how-to-join
@@ -30,9 +33,9 @@ hero:
  
 features: 
   - icon: ✨
-    title: MineLacs Spark
-    details: Следующий ванильный сезон начался
-    link: /wiki/season/ml-spark
+    title: MineLacs Create & Aero 2 
+    details: Анонс второй части легендарного сезона
+    link: /wiki/season/ml-createaero-2
     linkText: Подробнее о MineLacs Spark
   - icon: 📜
     title: Правила

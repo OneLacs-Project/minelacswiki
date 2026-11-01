@@ -22,18 +22,23 @@ export const brewerySidebar = {
             // { text: '🍸 Свой рецепт', link: '/brewery/mechanics/your-recipe'},
           ]
         }, 
-        { text: 'Рецепты сезона', 
-          items:[
-          { text: '🍸 Свой рецепт', link: '/brewery/mechanics/your-recipe'},
-          { text: '🍷 Алкогольные напитки', link: '/brewery/ml-spark/alcoholic-drinks'},
-          { text: '📖 Неалкогольные напитки', link: '/brewery/ml-spark/non-alcoholic-drinks'},
+        // { text: 'Рецепты сезона', 
+        //   items:[
+        //   { text: '🍸 Свой рецепт', link: '/brewery/mechanics/your-recipe'},
+        //   { text: '🍷 Алкогольные напитки', link: '/brewery/default/alcoholic-drinks'},
+        //   { text: '📖 Неалкогольные напитки', link: '/brewery/default/non-alcoholic-drinks'},
         
 
-        ]},
+        // ]},
 
         // { text: '🧪 Особые напитки ', link: '/brewery/default/special-drinks'},
         { text: 'Архив', // collapsed: false, 
           items: [
+          { text: 'Рецепты ML-Spark', collapsed: true,
+            items: [
+              { text: '🍷 Алкогольные напитки', link: '/brewery/ml-spark/alcoholic-drinks'},
+              { text: '📖 Неалкогольные напитки', link: '/brewery/ml-spark/non-alcoholic-drinks'},
+          ]},
           { text: 'Рецепты ML-Plus', collapsed: true,
             items: [
               { text: '🍷 Алкогольные напитки', link: '/brewery/ml-plus/alcoholic-drinks'},

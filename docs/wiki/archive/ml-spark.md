@@ -5,13 +5,13 @@ title: ML Spark
 ---
 
 ![](/WIKI/ML-Spark/banner.png)
-<!-- <iconify-icon icon="solar:archive-bold-duotone" style="margin-bottom:-0.3rem;margin-right:0.10rem;margin:center;color: #868dcc" ></iconify-icon> -->
-#  ML Spark <br/> <span style="color: gray;"><sup> Время сиять! </sup></span>
+<!--  -->
+# <iconify-icon icon="solar:archive-bold-duotone" style="margin-bottom:-0.3rem;margin-right:0.10rem;margin:center;color: #868dcc" ></iconify-icon> ML Spark <br/> <span style="color: gray;"><sup> Время сиять! </sup></span>
 
 **<span style="color: gray;">Версия Игры:</span> 26.2 Ванила**<br/>
-**<span style="color: gray;">Статус:</span> <span style="color: green;">Активен</span>**
+**<span style="color: gray;">Статус:</span> Завершен**
+<br/><span style="color: gray;"><sub>06.07.2026 - 01.09.2026</sub></span><br/>
 <!-- **<span style="color: gray;">Трейлер:</span> [Смотреть](https://youtu.be/Zz46T4qTeLU)**<br/> -->
-<!-- <br/><span style="color: gray;"><sub>00.00.2026 - 00.00.2026</sub></span><br/> -->
 
 
 ## Описание
@@ -149,13 +149,18 @@ title: ML Spark
 
 ## История
 
-::: details <span style="color: lime;">Июль</span> 2026
+::: details Июль 2026
 
 `6 Июля` - Анонс Сезона
 
 `11 Июля` - **<span style="color: green;">Сезон начался</span>**
 
 `19 Июля` - Сервер перешел на версию `26.2`, энд был открыт, и броню теперь можно скрыть командой `/ha toggle`
+
+:::
+::: details Сентябрь 2026
+
+`1 Сенября` - Последняя Активность сервера <br/> **<span style="color: red;">Сезон завершен</span>** 
 
 :::
 
