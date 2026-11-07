@@ -114,7 +114,7 @@ export default defineConfig({
           { text: 'Discord', link: 'https://discord.gg/6u47fz6dCP'},
           { text: 'Telegram', link: 'https://t.me/minelacs'},
           { text: 'YouTube', link: 'https://www.youtube.com/@MineLacs'},
-          { text: 'Сайт', link: 'https://minelacs.fun/'}
+          { text: 'Сайт', link: 'https://minelacs.online/'}
         ]
       }
     ],

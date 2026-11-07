@@ -8,10 +8,10 @@ title: ML Create & Aero 2
 <!-- <iconify-icon icon="solar:archive-bold-duotone" style="margin-bottom:-0.3rem;margin-right:0.10rem;margin:center;color: #868dcc" ></iconify-icon>  -->
 # ML Create & Aero 2 <br/> <span style="color: gray;"><sup>Назад и вниз¡</sup></span>
 
-**<span style="color: gray;">Версия Игры:</span> `???`** <br/>
-**<span style="color: gray;">Статус:</span> <span style="color: gold;">Анонсирован</span>**
+**<span style="color: gray;">Версия Игры:</span> `NeoForge 1.21.1`** <br/>
+**<span style="color: gray;">Статус:</span> <span style="color: gold;">Анонсирован</span>**<br/>
+**<span style="color: gray;">Трейлер:</span> [Смотреть](https://www.youtube.com/watch?v=b7iOU9Sj6bk)**<br/>
 <!-- <br/><span style="color: gray;"><sub>25.04.2026 - 20.06.2026</sub></span><br/> -->
-<!-- **<span style="color: gray;">Трейлер:</span> [Смотреть](https://youtu.be/GC3_NxpO9VU)**<br/> -->
 
 ### Подробнее
 - Мод <Pill name="Create" link="https://www.curseforge.com/minecraft/mc-mods/create" image="https://media.forgecdn.net/avatars/thumbnails/1065/184/256/256/638598725500886388.png" color="#868dcc"/>  и <Pill name="Create Aeronautics" link="https://www.curseforge.com/minecraft/mc-mods/create-aeronautics" image="https://media.forgecdn.net/avatars/thumbnails/1761/312/64/64/639120354691921005.png" color="#868dcc"/>
@@ -55,10 +55,11 @@ title: ML Create & Aero 2
 `30 Окября` - Администратор анонсировал выход сезона на `6 Ноября`
 
 :::
-::: details Ноябрь 2026
-`...`
+::: details <span style="color: #23b178;">Ноябрь 2026</span> 
 
-<!-- `6 Ноября` - **<span style="color: green;">Сезон начался</span>** -->
+`6 Ноября` - Перенос сезона на `7 Ноября`
+
+<!-- `7 Ноября` - **<span style="color: green;">Сезон начался</span>** -->
 :::
 
 
