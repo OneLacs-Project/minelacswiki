@@ -34,8 +34,8 @@ lastUpdated: false
 <!-- ### LAST UPDATES (use to collapse them during editing) -->
 :::tabs 
 
-######  <!-- 1.0 --> 
-=== 1.0 
+######  <!-- 2.0 --> 
+=== 2.0 
 `7 Ноября`<br/>
 Релизная сборка
 

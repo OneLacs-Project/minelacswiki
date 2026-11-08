@@ -9,9 +9,9 @@ title: ML Create & Aero 2
 # ML Create & Aero 2 <br/> <span style="color: gray;"><sup>Назад и вниз¡</sup></span>
 
 **<span style="color: gray;">Версия Игры:</span> `NeoForge 1.21.1`** <br/>
-**<span style="color: gray;">Статус:</span> <span style="color: gold;">Анонсирован</span>**<br/>
+**<span style="color: gray;">Статус:</span> <span style="color: green;">Активен</span>**<br/>
 **<span style="color: gray;">Трейлер:</span> [Смотреть](https://www.youtube.com/watch?v=b7iOU9Sj6bk)**<br/>
-<!-- <br/><span style="color: gray;"><sub>25.04.2026 - 20.06.2026</sub></span><br/> -->
+<!-- <br/><span style="color: gray;"><sub>07.11.2026 - 20.06.2026</sub></span><br/> -->
 
 ### Подробнее
 - Мод <Pill name="Create" link="https://www.curseforge.com/minecraft/mc-mods/create" image="https://media.forgecdn.net/avatars/thumbnails/1065/184/256/256/638598725500886388.png" color="#868dcc"/>  и <Pill name="Create Aeronautics" link="https://www.curseforge.com/minecraft/mc-mods/create-aeronautics" image="https://media.forgecdn.net/avatars/thumbnails/1761/312/64/64/639120354691921005.png" color="#868dcc"/>
@@ -59,7 +59,7 @@ title: ML Create & Aero 2
 
 `6 Ноября` - Перенос сезона на `7 Ноября`
 
-<!-- `7 Ноября` - **<span style="color: green;">Сезон начался</span>** -->
+`7 Ноября` - **<span style="color: green;">Сезон начался</span>**
 :::
 
 
@@ -101,24 +101,42 @@ title: ML Create & Aero 2
 
 
 ## Участники 
-**<span style="color: gray;">Общее количество:</span>** `???`<span style="color: green;"></span>
+**<span style="color: gray;">Общее количество:</span>** `24`<span style="color: green;"></span>
 <!-- **<span style="color: gray;"> (`0` + `0` [<iconify-icon icon="solar:user-block-bold-duotone"  style="margin:center;color: #FF0000"></iconify-icon>](#banned))</span><br/>** -->
 
-<!-- - **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- **<span style="color: orange;">GreatShow6102</span>** <img src="https://api.mineatar.io/face/ceb1b631-d2ff-4166-8458-e4c8498e1248?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- xxxKiraxxxm <img src="https://api.mineatar.io/face/5a8d6840-36fe-45ef-adc3-64c1f4808e01?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- qywyx <img src="https://api.mineatar.io/face/45e529c8-4a8e-44eb-b02c-5b99e41a9d1c?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- m1nus1k <img src="https://api.mineatar.io/face/2b4b6a4e-dfc1-41b4-926a-6cd0e18fb786?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- \_wushier\_ <img src="https://api.mineatar.io/face/c32a5078-28cd-4df6-8645-27e1e22d1e97?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+<!-- - **<span style="color: orange;">GreatShow6102</span>** <img src="https://api.mineatar.io/face/ceb1b631-d2ff-4166-8458-e4c8498e1248?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />  -->
+- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - GoldOfYou <img src="https://api.mineatar.io/face/3f81ffc2-9c34-422c-be6e-6b40af0cfcd9?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- chelovek137 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
+- WIXSI_N <img src="https://api.mineatar.io/face/35cf0e0f-421f-4b8c-946f-fc4cee0ec346?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- GoonBAD <img src="https://api.mineatar.io/face/43e3fc5a-b4af-447b-8c37-642757212d02?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- qywyx <img src="https://api.mineatar.io/face/45e529c8-4a8e-44eb-b02c-5b99e41a9d1c?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- GLONK_BRETEN <img src="https://api.mineatar.io/face/646b8a96-2a37-4b8a-885e-7c1cc42ca87d?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- 8526_ <img src="https://api.mineatar.io/face/306f233d-3c90-4eb5-8fc2-fbfd09637791?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- m1nus1k <img src="https://api.mineatar.io/face/2b4b6a4e-dfc1-41b4-926a-6cd0e18fb786?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- FEFEHRU <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
+- \_wushier\_ <img src="https://api.mineatar.io/face/c32a5078-28cd-4df6-8645-27e1e22d1e97?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- _PurpleGuy1983 <img src="https://api.mineatar.io/face/99197b6e-cc42-475a-933c-78e25d2f3f94?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- PlayRest1R <img src="https://api.mineatar.io/face/b781cd67-f16d-47bc-9b87-9bdb4254664f?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- Velo\_4 <img src="https://api.mineatar.io/face/02d30873-4ed9-49b1-a1bf-dfb7fbdd448d?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- supergun228 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
+- Coffee_ok <img src="https://api.mineatar.io/face/93bdee0c-5494-4919-924d-2a2ea7e7dded?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- Nurik404 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
+- Wildhaunted <img src="https://api.mineatar.io/face/d67c5ae0-9415-47d1-8fbd-6d411169f1e0?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- Glagolian <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
+- SurlitPL <img src="https://api.mineatar.io/face/a575dd44-b20d-40c2-8271-42ee8946e21a?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- Dsaw1875 <img src="https://api.mineatar.io/face/9d72226a-fafa-444e-bcb9-abd42fbabc24?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- adodo_good <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
+- GerphoN <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
+- Fus1onSss <img src="https://api.mineatar.io/face/1ede1ec2-68d3-4af7-ae7f-dacf958b3033?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+
+<!-- 
+- xxxKiraxxxm <img src="https://api.mineatar.io/face/5a8d6840-36fe-45ef-adc3-64c1f4808e01?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - Gg\_Rampage\_gG <img src="https://api.mineatar.io/face/9d84ecd9-eea7-460d-b2cb-d543dab8bd20?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - Crossava3446 <img src="https://api.mineatar.io/face/4e2f837c-c04f-489a-afa5-f585921a0de4?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - Nub4ik1 <img src="https://api.mineatar.io/face/d2b496f0-c2b0-4849-8dee-a6bda731a7eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - But3r <img src="https://api.mineatar.io/face/496b6db8-da5e-4d04-adb3-3a8afa4e1bd7?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - moinegr <img src="https://api.mineatar.io/face/075dbcda-f8de-4488-80e2-3123334fbda8?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- WIXSI_N <img src="https://api.mineatar.io/face/35cf0e0f-421f-4b8c-946f-fc4cee0ec346?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- GoonBAD <img src="https://api.mineatar.io/face/43e3fc5a-b4af-447b-8c37-642757212d02?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- PlayRest1R <img src="https://api.mineatar.io/face/b781cd67-f16d-47bc-9b87-9bdb4254664f?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - 777\_kek\_777 <img src="https://api.mineatar.io/face/81f3b078-a502-40eb-b4f6-c98de5dfdf44?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - QCOLDIIk <img src="https://api.mineatar.io/face/1c99f5d7-2a39-4c5a-9146-e872483e13f8?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
@@ -126,14 +144,12 @@ title: ML Create & Aero 2
 - lipok_ <img src="https://api.mineatar.io/face/e9e3916c-d8c5-436e-bfcb-992770354a10?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - Umkakoy <img src="https://api.mineatar.io/face/a270e3f1-a1a0-4a9f-a4e6-a8943c53721a?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - zerostar279 <img src="https://api.mineatar.io/face/cfc33bd0-b49d-4b65-99d8-92ee7090a011?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- _PurpleGuy1983 <img src="https://api.mineatar.io/face/99197b6e-cc42-475a-933c-78e25d2f3f94?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - InteIIigent <img src="https://api.mineatar.io/face/4dcb7f24-fe16-4a40-b1e1-9ad1555c0add?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - Jeffrey_Epstein <img src="https://api.mineatar.io/face/9d037e00-9aea-4fbd-b279-ee37188d980d?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - TheHellGuy <img src="https://api.mineatar.io/face/3e30fe07-05b8-483e-93cb-6634b18de7d9?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - e6laaan <img src="https://api.mineatar.io/face/bb5ff5e3-2b39-4378-834b-23ab951fb494?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - Arhived <img src="https://api.mineatar.io/face/81878916-355c-4222-abfd-4aacdddf3d98?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - Va1lom <img src="https://api.mineatar.io/face/8a624809-144d-4c71-bcb9-5e6b632fff8f?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- 8526_ <img src="https://api.mineatar.io/face/306f233d-3c90-4eb5-8fc2-fbfd09637791?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - TheFueR <img src="https://api.mineatar.io/face/3beed1a1-9fdd-4cb0-b7c9-1599708427df?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - Nurik1 <img src="https://api.mineatar.io/face/cfd2fd9a-ab6f-429e-a698-49d44c83fdfb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - Flutell  <img src="https://api.mineatar.io/face/b4a1bb55-c5c2-46b9-a725-987733868976?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
@@ -144,7 +160,6 @@ title: ML Create & Aero 2
 - SurlitPL <img src="https://api.mineatar.io/face/a575dd44-b20d-40c2-8271-42ee8946e21a?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - Oleksandr25308 <img src="https://api.mineatar.io/face/a1c18160-b345-420c-8107-c11febd3873c?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - molov126 <img src="https://api.mineatar.io/face/69765af0-4ac9-4a72-902e-62cd4dd8ff48?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- GLONK_BRETEN <img src="https://api.mineatar.io/face/646b8a96-2a37-4b8a-885e-7c1cc42ca87d?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - Gertyty <img src="https://api.mineatar.io/face/b246c767-3d61-4abe-848a-95053a9717f1?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - Boberegor <img src="https://api.mineatar.io/face/ae242518-7fe3-42f5-99dc-397427b47089?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - Kubyenka <img src="https://api.mineatar.io/face/d5e8a320-0da1-488a-b6f2-4c7c9bbd388d?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
@@ -167,7 +182,6 @@ title: ML Create & Aero 2
 - Normis <img src="https://api.mineatar.io/face/137696c3-5a63-4d62-b2d1-f09343cef7fe?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - BIRX <img src="https://api.mineatar.io/face/33eb48c9-5b39-4900-a940-581b80a0cacc?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - Dice <img src="https://api.mineatar.io/face/0c9004bd-83f4-4007-ba18-8671bd10fbd2?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- Velo\_4 <img src="https://api.mineatar.io/face/02d30873-4ed9-49b1-a1bf-dfb7fbdd448d?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - rectowo <img src="https://api.mineatar.io/face/326e9b66-d52e-4435-b0f1-1df0a3e3baad?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - Nember <img src="https://api.mineatar.io/face/44159628-549e-4989-9652-21abbddf25f5?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - Rudeus <img src="https://api.mineatar.io/face/b7347f0a-ccdb-49c9-bc3f-f23489b8b499?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
@@ -197,13 +211,11 @@ title: ML Create & Aero 2
 - TheAmirtini <img src="https://api.mineatar.io/face/9a6fd1a6-65aa-45fe-b714-fdc6931a28b6?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
 - dada12O <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
 - TumRedSun  <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- chelovek137 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
 - SuperJDH <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
 - nikitos123987 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
 - TimPEst <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
 - AlexSanNell <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
 - rybakonserva <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- FEFEHRU <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
 - LectureComrade <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
 - xxx_rolt <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
 - qwertvd <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
