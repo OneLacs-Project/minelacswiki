@@ -131,17 +131,17 @@ description: "ML Create 2 — Архив сезонов MineLacs Wiki. Пере�
 
 **Общее количество: `14`**
 
-- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- **<span style="color: orange;">GreatShow6102</span>** <img src="https://api.mineatar.io/face/ceb1b631-d2ff-4166-8458-e4c8498e1248?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- Mr_Frying <img src="https://api.mineatar.io/face/8a587fdf-a714-42db-b460-cac37bfaaaeb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://minotar.net/helm/0c81442c240b4087851ff50f3d8fd589/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- **<span style="color: orange;">GreatShow6102</span>** <img src="https://minotar.net/helm/ceb1b631d2ff41668458e4c8498e1248/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Mr_Frying <img src="https://minotar.net/helm/8a587fdfa71442dbb460cac37bfaaaeb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 - phonexr <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
-- DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- AngelOfOlaf <img src="https://api.mineatar.io/face/e1f7457b-aca5-4e61-b416-b1368057a4fe?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- Nub4ik1  <img src="https://api.mineatar.io/face/d2b496f0-c2b0-4849-8dee-a6bda731a7eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- DVD314 <img src="https://minotar.net/helm/9806b0b5baa248c6b70e64af239a78eb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- AngelOfOlaf <img src="https://minotar.net/helm/e1f7457baca54e61b416b1368057a4fe/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Nub4ik1  <img src="https://minotar.net/helm/d2b496f0c2b048498deea6bda731a7eb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 - GodToolPlays  <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
 - b_r_u_h_  <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
 - Babfter  <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
-- FEODAL  <img src="https://api.mineatar.io/face/fb9a3e77-cdfa-4161-b16f-7326eef5e85b?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- FEODAL  <img src="https://minotar.net/helm/fb9a3e77cdfa4161b16f7326eef5e85b/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 - ENTER_FM  <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
 - vxdqqqq <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
-- Street02_  <img src="https://api.mineatar.io/face/7cb844d1-e394-4cf2-9707-0a95aefffca4?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Street02_  <img src="https://minotar.net/helm/7cb844d1e3944cf297070a95aefffca4/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />

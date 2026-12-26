@@ -104,13 +104,13 @@ description: "ML Magic — Архив сезонов MineLacs Wiki. Сезон �
 ## Участники
 **Общее количество: `10`**
 
-- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- **<span style="color: orange;">GreatShow6102</span>** <img src="https://api.mineatar.io/face/ceb1b631-d2ff-4166-8458-e4c8498e1248?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- Kosinys <img src="https://api.mineatar.io/face/58650faf-08ae-438a-a1ce-ec99ba38c4e6?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- Nub4ik1  <img src="https://api.mineatar.io/face/d2b496f0-c2b0-4849-8dee-a6bda731a7eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- bruuhhh_ <img src="https://api.mineatar.io/face/45e529c8-4a8e-44eb-b02c-5b99e41a9d1c?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://minotar.net/helm/0c81442c240b4087851ff50f3d8fd589/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- **<span style="color: orange;">GreatShow6102</span>** <img src="https://minotar.net/helm/ceb1b631d2ff41668458e4c8498e1248/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- DVD314 <img src="https://minotar.net/helm/9806b0b5baa248c6b70e64af239a78eb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Kosinys <img src="https://minotar.net/helm/58650faf08ae438aa1ceec99ba38c4e6/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Nub4ik1  <img src="https://minotar.net/helm/d2b496f0c2b048498deea6bda731a7eb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- bruuhhh_ <img src="https://minotar.net/helm/45e529c84a8e44ebb02c5b99e41a9d1c/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 - BobaButcher <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
 - KelperToro <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
 - LinuxUser69 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
-- m1chigang <img src="https://api.mineatar.io/face/566bac65-6941-4454-9d50-7a4339fc433a?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- m1chigang <img src="https://minotar.net/helm/566bac65694144549d507a4339fc433a/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />

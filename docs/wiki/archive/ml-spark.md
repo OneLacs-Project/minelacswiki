@@ -181,37 +181,37 @@ description: "ML Spark — Архив сезонов MineLacs Wiki. - Снача
 **<span style="color: gray;">Общее количество:</span> `30`** 
 <!-- <span style="color: gray;"> (`10` + `0` [<iconify-icon aria-hidden="true" icon="solar:user-block-bold-duotone" style="color: #FF0000"></iconify-icon>](#banned))</span><br/> -->
 
-- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- **<span style="color: orange;">GreatShow6102</span>** <img src="https://api.mineatar.io/face/ceb1b631-d2ff-4166-8458-e4c8498e1248?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- \_wushier\_ <img src="https://api.mineatar.io/face/c32a5078-28cd-4df6-8645-27e1e22d1e97?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://minotar.net/helm/0c81442c240b4087851ff50f3d8fd589/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- **<span style="color: orange;">GreatShow6102</span>** <img src="https://minotar.net/helm/ceb1b631d2ff41668458e4c8498e1248/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- \_wushier\_ <img src="https://minotar.net/helm/c32a507828cd4df6864527e1e22d1e97/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 - chelovek137 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
 - FEFEHRU <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
-- EnroKnights <img src="https://api.mineatar.io/face/75efe152-77c9-4452-b1e4-8f6d55ba9222?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- m1nus1k <img src="https://api.mineatar.io/face/2b4b6a4e-dfc1-41b4-926a-6cd0e18fb786?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- WIXSI_N <img src="https://api.mineatar.io/face/35cf0e0f-421f-4b8c-946f-fc4cee0ec346?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- CatBu1b <img src="https://api.mineatar.io/face/8f2098e5-be80-48db-b6b0-6c9620c1a4f6?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- nurik1 <img src="https://api.mineatar.io/face/cfd2fd9a-ab6f-429e-a698-49d44c83fdfb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- TimPEst <img src="https://api.mineatar.io/face/ffd40c49-fbfb-4c88-b5fb-167b718ed3f1?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- GLONK_BRETEN <img src="https://api.mineatar.io/face/646b8a96-2a37-4b8a-885e-7c1cc42ca87d?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- gachimax <img src="https://api.mineatar.io/face/5597a6cb-40fb-442b-a971-6f91b6d530d9?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- 8526_ <img src="https://api.mineatar.io/face/306f233d-3c90-4eb5-8fc2-fbfd09637791?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- EnroKnights <img src="https://minotar.net/helm/75efe15277c94452b1e48f6d55ba9222/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- m1nus1k <img src="https://minotar.net/helm/2b4b6a4edfc141b4926a6cd0e18fb786/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- WIXSI_N <img src="https://minotar.net/helm/35cf0e0f421f4b8c946ffc4cee0ec346/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- CatBu1b <img src="https://minotar.net/helm/8f2098e5be8048dbb6b06c9620c1a4f6/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- nurik1 <img src="https://minotar.net/helm/cfd2fd9aab6f429ea69849d44c83fdfb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- TimPEst <img src="https://minotar.net/helm/ffd40c49fbfb4c88b5fb167b718ed3f1/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- GLONK_BRETEN <img src="https://minotar.net/helm/646b8a962a374b8a885e7c1cc42ca87d/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- gachimax <img src="https://minotar.net/helm/5597a6cb40fb442ba9716f91b6d530d9/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- 8526_ <img src="https://minotar.net/helm/306f233d3c904eb58fc2fbfd09637791/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 - Glagolian <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
-- teemow <img src="https://api.mineatar.io/face/b68d1b4c-45cf-443d-9a56-95ddf4c363ae?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- TheFueR <img src="https://api.mineatar.io/face/3beed1a1-9fdd-4cb0-b7c9-1599708427df?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- qywyx <img src="https://api.mineatar.io/face/45e529c8-4a8e-44eb-b02c-5b99e41a9d1c?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- Delirini <img src="https://api.mineatar.io/face/7934b4c1-7da5-4967-b1dd-6646217e8cfd?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- teemow <img src="https://minotar.net/helm/b68d1b4c45cf443d9a5695ddf4c363ae/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- TheFueR <img src="https://minotar.net/helm/3beed1a19fdd4cb0b7c91599708427df/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- qywyx <img src="https://minotar.net/helm/45e529c84a8e44ebb02c5b99e41a9d1c/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Delirini <img src="https://minotar.net/helm/7934b4c17da54967b1dd6646217e8cfd/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 - FREEDON346 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
 - M_K_P_M <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
-- PlayRest1R <img src="https://api.mineatar.io/face/b781cd67-f16d-47bc-9b87-9bdb4254664f?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- KtoTo225 <img src="https://api.mineatar.io/face/e64aea71-ed5e-49fa-9b6f-6f0472629f3e?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- PlayRest1R <img src="https://minotar.net/helm/b781cd67f16d47bc9b879bdb4254664f/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- KtoTo225 <img src="https://minotar.net/helm/e64aea71ed5e49fa9b6f6f0472629f3e/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 - 21asaser <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
 - Doki51 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
-- Dark_Magic <img src="https://api.mineatar.io/face/2648551d-6173-494c-abfe-d7990009923d?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Dark_Magic <img src="https://minotar.net/helm/2648551d6173494cabfed7990009923d/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 - reyszor <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
-- Nurik2 <img src="https://api.mineatar.io/face/f48492d4-6f4a-4149-963b-f7706d131dc8?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Nurik2 <img src="https://minotar.net/helm/f48492d46f4a4149963bf7706d131dc8/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- DVD314 <img src="https://minotar.net/helm/9806b0b5baa248c6b70e64af239a78eb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 - eloedw <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
 
 
 <!-- #### Забанены: <br/><span style="color: gray;"><sup>Даные игроки были забанены из-за нарушений правил сервера</sup></span> {#banned}   -->
-<!-- <iconify-icon aria-hidden="true" icon="solar:user-block-bold-duotone" style="color: #FF0000"></iconify-icon> Eshkere_338 <img src="https://api.mineatar.io/face/b0b58543-2671-4023-836f-2b37fe1c5263?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> <span style="color: gray;"> <sub>[Подробнее](https://discord.com/channels/1120257989874561066/1483861862473793667)</sub></span><br/> -->
+<!-- <iconify-icon aria-hidden="true" icon="solar:user-block-bold-duotone" style="color: #FF0000"></iconify-icon> Eshkere_338 <img src="https://minotar.net/helm/b0b5854326714023836f2b37fe1c5263/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> <span style="color: gray;"> <sub>[Подробнее](https://discord.com/channels/1120257989874561066/1483861862473793667)</sub></span><br/> -->

@@ -13,7 +13,7 @@ description: "🖼️ Галерея — Архив сезонов MineLacs Wiki
 
 Если не получается, перезагрузите страницу и попробуйте еще раз.
 
-###### **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+###### **<span style="color: orange;">SawaDawa177_</span>** <img src="https://minotar.net/helm/0c81442c240b4087851ff50f3d8fd589/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 
 <BlockCard size="big" :cards="[
   { content: '![Скриншот — 🖼️ Галерея](/WIKI/ML-World/Gallery/sawa/vid.webp)Видок красивый с базы',},
@@ -36,7 +36,7 @@ description: "🖼️ Галерея — Архив сезонов MineLacs Wiki
 
 ---
 
-###### Nub4ik1 <img src="https://api.mineatar.io/face/d2b496f0-c2b0-4849-8dee-a6bda731a7eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+###### Nub4ik1 <img src="https://minotar.net/helm/d2b496f0c2b048498deea6bda731a7eb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 <BlockCard size="big" :cards="[
   { content: '![Скриншот — 🖼️ Галерея](/WIKI/ML-World/Gallery/nub/gangbang.webp)',},
   { content: '![Скриншот — 🖼️ Галерея](/WIKI/ML-World/Gallery/nub/zakat.webp)Закат',},
@@ -46,7 +46,7 @@ description: "🖼️ Галерея — Архив сезонов MineLacs Wiki
 
 ---
 
-###### WIXSI_N <img src="https://api.mineatar.io/face/35cf0e0f-421f-4b8c-946f-fc4cee0ec346?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+###### WIXSI_N <img src="https://minotar.net/helm/35cf0e0f421f4b8c946ffc4cee0ec346/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 <BlockCard size="big" :cards="[
   { content: '![Скриншот — 🖼️ Галерея](/WIKI/ML-World/Gallery/wix/krutoi.webp)самый крутой',},
   { content: '![Скриншот — 🖼️ Галерея](/WIKI/ML-World/Gallery/wix/base.webp)Typical 1.9 base be like:',},
@@ -54,7 +54,7 @@ description: "🖼️ Галерея — Архив сезонов MineLacs Wiki
 
 ---
 
-###### m1nus1k <img src="https://api.mineatar.io/face/2b4b6a4e-dfc1-41b4-926a-6cd0e18fb786?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+###### m1nus1k <img src="https://minotar.net/helm/2b4b6a4edfc141b4926a6cd0e18fb786/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 <BlockCard size="big" :cards="[
   { content: '![Скриншот — 🖼️ Галерея](/WIKI/ML-World/Gallery/minus/clones-1.webp)',},
   { content: '![Скриншот — 🖼️ Галерея](/WIKI/ML-World/Gallery/minus/clones-2.webp)',},
@@ -62,7 +62,7 @@ description: "🖼️ Галерея — Архив сезонов MineLacs Wiki
 
 ---
 
-######  phonexr_ <img src="https://api.mineatar.io/face/0105365a-acc2-4e10-b4e0-7bd88f0c642a?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+######  phonexr_ <img src="https://minotar.net/helm/0105365aacc24e10b4e07bd88f0c642a/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 <BlockCard size="big" :cards="[
   { content: '![Скриншот — 🖼️ Галерея](/WIKI/ML-World/Gallery/phone/bolt.webp)',},
 ]"/>

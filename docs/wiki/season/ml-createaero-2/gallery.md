@@ -23,7 +23,7 @@ description: "🖼️ Галерея — Сезон сервера MineLacs Wiki
 
 <!-- 
 ### Центр Пространственного Анализа (ЦПА) <br/> <span style="color: gray;"><sup>Самая крутая постройка</sup></span>
-Владелец: DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /><br>
+Владелец: DVD314 <img src="https://minotar.net/helm/9806b0b5baa248c6b70e64af239a78eb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /><br>
 ЦПА - это иследовательский комплекс DVD corp. Survey Division. <br><sup>На базе размещены терминалы, карта, архивы, и мобильные сканеры.<br>
 В одном из объявлений Survey Division подробно рассказывалось как использовать сканер для сканирование аметистовых жеод и загрузки данных в ЦПА для обработки.</sup>
 

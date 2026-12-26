@@ -25,9 +25,9 @@ description: "PLAY 2023 — Премия PLAY Event на MineLacs. 22 Декаб
   { content: '![img-3](/WIKI/Play/Play2023/demo_img_3.avif) \n **Известный среди неузнаваемостей**   *Награждается игрок которого знает каждый на сервере.* '},
 ]"/>
 
-### Kosinys <img src="https://api.mineatar.io/face/58650faf-08ae-438a-a1ce-ec99ba38c4e6?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+### Kosinys <img src="https://minotar.net/helm/58650faf08ae438aa1ceec99ba38c4e6/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 
-Игрок Kosinys <img src="https://api.mineatar.io/face/58650faf-08ae-438a-a1ce-ec99ba38c4e6?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> победил сразу в **Трех номинациях!**
+Игрок Kosinys <img src="https://minotar.net/helm/58650faf08ae438aa1ceec99ba38c4e6/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> победил сразу в **Трех номинациях!**
 
 <BlockCard size="medium" :cards="[
   { content: '![img-4](/WIKI/Play/Play2023/demo_img_4.avif) \n\n **Помогатор**    \n\n *Награждается игрок который даёт идеи, помогает игрокам да и в целом человек швейцарский нож.*'},
@@ -35,9 +35,9 @@ description: "PLAY 2023 — Премия PLAY Event на MineLacs. 22 Декаб
   { content: '![img-6](/WIKI/Play/Play2023/demo_img_6.avif) \n\n **Задрот**  \n\n *Награждается игрок который больше всего времени наиграл на сервере.* '},
 ]"/>
 
-### DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> 
+### DVD314 <img src="https://minotar.net/helm/9806b0b5baa248c6b70e64af239a78eb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> 
 
-Игрок DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> занял номинацию в честь его компании **DVD corp.**
+Игрок DVD314 <img src="https://minotar.net/helm/9806b0b5baa248c6b70e64af239a78eb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> занял номинацию в честь его компании **DVD corp.**
 
 <BlockCard size="big" :cards="[
   { content: '![img-7](/WIKI/Play/Play2023/demo_img_7.avif) \n\n **Контора Лучших**    \n\n *Награждается компания, которая известна всем своими проектами и людьми в них.*'},

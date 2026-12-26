@@ -63,15 +63,15 @@ description: "ML Legacy — Архив сезонов MineLacs Wiki. Основ�
 **<span style="color: gray;">Общее количество:</span>** `9` 
 <!-- **<span style="color: gray;"> (`8` + `1` [<iconify-icon aria-hidden="true" icon="solar:user-block-bold-duotone" style="color: #FF0000"></iconify-icon>](#banned))</span><br/>** -->
 
-- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- **<span style="color: orange;">GreatShow6102</span>** <img src="https://api.mineatar.io/face/ceb1b631-d2ff-4166-8458-e4c8498e1248?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- Nub4ik1  <img src="https://api.mineatar.io/face/d2b496f0-c2b0-4849-8dee-a6bda731a7eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- Mr_Frying <img src="https://api.mineatar.io/face/8a587fdf-a714-42db-b460-cac37bfaaaeb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- 3jj63 <img src="https://api.mineatar.io/face/a6e01405-445e-42bf-8a16-3b33f9875d31?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- may1766 <img src="https://api.mineatar.io/face/8d88b0f3-2c0b-43d8-aa60-1a963f816949?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://minotar.net/helm/0c81442c240b4087851ff50f3d8fd589/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- **<span style="color: orange;">GreatShow6102</span>** <img src="https://minotar.net/helm/ceb1b631d2ff41668458e4c8498e1248/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Nub4ik1  <img src="https://minotar.net/helm/d2b496f0c2b048498deea6bda731a7eb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Mr_Frying <img src="https://minotar.net/helm/8a587fdfa71442dbb460cac37bfaaaeb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- 3jj63 <img src="https://minotar.net/helm/a6e01405445e42bf8a163b33f9875d31/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- may1766 <img src="https://minotar.net/helm/8d88b0f32c0b43d8aa601a963f816949/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 - Foxyandet <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
 - Fliki_men <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
-- b_r_u_h_ <img src="https://api.mineatar.io/face/45e529c8-4a8e-44eb-b02c-5b99e41a9d1c?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- b_r_u_h_ <img src="https://minotar.net/helm/45e529c84a8e44ebb02c5b99e41a9d1c/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 <!-- #### Забанены <br/><span style="color: gray;"><sup>Данные игроки были забанены из-за нарушений правил сервера</sup></span> {#banned}
 
-<iconify-icon aria-hidden="true" icon="solar:user-block-bold-duotone" style="color: #FF0000"></iconify-icon> <span style="color: gray;">b_r_u_h_</span> <img src="https://api.mineatar.io/face/45e529c8-4a8e-44eb-b02c-5b99e41a9d1c?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> <span style="color: gray;"><sub>[Подробнее](https://discord.com/channels/1120257989874561066/1404086796350132405)</sub></span><br/> -->
+<iconify-icon aria-hidden="true" icon="solar:user-block-bold-duotone" style="color: #FF0000"></iconify-icon> <span style="color: gray;">b_r_u_h_</span> <img src="https://minotar.net/helm/45e529c84a8e44ebb02c5b99e41a9d1c/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> <span style="color: gray;"><sub>[Подробнее](https://discord.com/channels/1120257989874561066/1404086796350132405)</sub></span><br/> -->

@@ -16,6 +16,16 @@
   --vp-sidebar-bg-color: #0e0c0b;
   --vp-nav-bg-color: #131110;
   --vp-local-search-bg: #1a1715;
+}
+
+/* Crisp bright text matching minelacs.online contrast */
+:root,
+.dark {
+  --vp-c-text-1: rgba(255, 252, 248, 0.95);
+  --vp-c-text-2: rgba(240, 232, 224, 0.76);
+}
+
+:root {
 
   --vp-c-default-1: var(--vp-c-gray-1);
   --vp-c-default-2: var(--vp-c-gray-2);
@@ -328,7 +338,7 @@ html {
   box-shadow: none;
 }
 
-.VPTeamMembersItem .avatar-img[src*="api.mineatar.io"],
+.VPTeamMembersItem .avatar-img[src*="minotar.net"],
 .VPTeamMembersItem .avatar-img[src*="playerHeads"] {
   image-rendering: pixelated;
 }

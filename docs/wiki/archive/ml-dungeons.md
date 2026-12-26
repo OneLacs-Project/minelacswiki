@@ -59,20 +59,20 @@ description: "ML Dungeons — Архив сезонов MineLacs Wiki. Из по
 **<span style="color: gray;">Общее количество:</span>** `26` <br/>
 <!-- <span style="color: gray;"> (`20` + `1` [<iconify-icon aria-hidden="true" icon="solar:user-block-bold-duotone" style="color: #FF0000"></iconify-icon>](#banned))</span><br/>** -->
 
-- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- **<span style="color: orange;">GreatShow6102</span>** <img src="https://api.mineatar.io/face/ceb1b631-d2ff-4166-8458-e4c8498e1248?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- Nub4ik1  <img src="https://api.mineatar.io/face/d2b496f0-c2b0-4849-8dee-a6bda731a7eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> 
-- Mr_Frying <img src="https://api.mineatar.io/face/8a587fdf-a714-42db-b460-cac37bfaaaeb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- spafis <img src="https://api.mineatar.io/face/24c076a7-aecc-4934-9d95-19ccc5860bc2?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- qywyx <img src="https://api.mineatar.io/face/45e529c8-4a8e-44eb-b02c-5b99e41a9d1c?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- Phantom0387 <img src="https://api.mineatar.io/face/a0c9981e-5a1d-41ce-a449-ed5c016778af?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- Lenfair <img src="https://api.mineatar.io/face/d36339eb-2d45-4c50-a1d9-06be69c1321e?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- Gromik1718 <img src="https://api.mineatar.io/face/c701ac96-7be8-4585-bb82-75a96a87fc2f?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- Inuki659 <img src="https://api.mineatar.io/face/cbc9c20c-48fc-484d-ac58-b068865c936f?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- may1766 <img src="https://api.mineatar.io/face/8d88b0f3-2c0b-43d8-aa60-1a963f816949?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- Recfu <img src="https://api.mineatar.io/face/9d509b51-c804-4081-aaa0-41ef3ba72238?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- zerostar279 <img src="https://api.mineatar.io/face/cfc33bd0-b49d-4b65-99d8-92ee7090a011?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://minotar.net/helm/0c81442c240b4087851ff50f3d8fd589/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- **<span style="color: orange;">GreatShow6102</span>** <img src="https://minotar.net/helm/ceb1b631d2ff41668458e4c8498e1248/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Nub4ik1  <img src="https://minotar.net/helm/d2b496f0c2b048498deea6bda731a7eb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- DVD314 <img src="https://minotar.net/helm/9806b0b5baa248c6b70e64af239a78eb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> 
+- Mr_Frying <img src="https://minotar.net/helm/8a587fdfa71442dbb460cac37bfaaaeb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- spafis <img src="https://minotar.net/helm/24c076a7aecc49349d9519ccc5860bc2/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- qywyx <img src="https://minotar.net/helm/45e529c84a8e44ebb02c5b99e41a9d1c/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Phantom0387 <img src="https://minotar.net/helm/a0c9981e5a1d41cea449ed5c016778af/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Lenfair <img src="https://minotar.net/helm/d36339eb2d454c50a1d906be69c1321e/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Gromik1718 <img src="https://minotar.net/helm/c701ac967be84585bb8275a96a87fc2f/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Inuki659 <img src="https://minotar.net/helm/cbc9c20c48fc484dac58b068865c936f/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- may1766 <img src="https://minotar.net/helm/8d88b0f32c0b43d8aa601a963f816949/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Recfu <img src="https://minotar.net/helm/9d509b51c8044081aaa041ef3ba72238/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- zerostar279 <img src="https://minotar.net/helm/cfc33bd0b49d4b6599d892ee7090a011/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 - phonexr <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
 - GurmanFSD <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
 - Pz_Kpfw_III <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />

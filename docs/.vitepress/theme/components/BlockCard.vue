@@ -142,7 +142,7 @@ function sanitizeUrl(raw?: string): string {
 
 function formatAlt(rawAlt: string, src: string): string {
   const cleaned = rawAlt.trim()
-  if (src.includes('api.mineatar.io') || src.includes('playerHeads')) {
+  if (src.includes('minotar.net') || src.includes('playerHeads')) {
     return ''
   }
   if (!cleaned || /^img-\d*$/i.test(cleaned) || /^demo_img_\d+$/i.test(cleaned)) {

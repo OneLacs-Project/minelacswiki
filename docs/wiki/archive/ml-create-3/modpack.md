@@ -51,7 +51,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. lin
 <span style="color: green;">+ добавлен</span> <Pill name="Create: Cardboard Things" link="https://www.curseforge.com/minecraft/mc-mods/create-cardboard-things" image="https://media.forgecdn.net/avatars/thumbnails/1278/809/64/64/638831745293817584.png" /> <br/>
 <span style="color: green;">+ добавлен</span> <Pill name="Cuffed" link="https://www.curseforge.com/minecraft/mc-mods/cuffed" image="https://media.forgecdn.net/avatars/thumbnails/861/843/64/64/638269835732271886.png" /> <br/>
 <span style="color: green;">+ добавлен</span> <Pill name="Endless Biomes" link="https://modrinth.com/mod/endless-biomes" image="https://cdn.modrinth.com/data/pzR01ieE/f49eb4b8d05e74a322738f2980aa2aff6d649279_96.webp" /> <br/>
-Идея от druidselian <img src="https://api.mineatar.io/face/97fdfbf9-1bc7-4c8c-b443-6f98cf1f8ddb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />:<br>
+Идея от druidselian <img src="https://minotar.net/helm/97fdfbf91bc74c8cb4436f98cf1f8ddb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />:<br>
 <span style="color: green;">+ добавлен</span> <Pill name="Customizable Player Models" link="https://www.curseforge.com/minecraft/mc-mods/custom-player-models" image="https://media.forgecdn.net/avatars/thumbnails/345/676/64/64/637493525593605940.png" /> <br/>
 Идея от hanja7 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
 :<br>

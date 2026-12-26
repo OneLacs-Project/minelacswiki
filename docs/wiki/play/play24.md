@@ -27,20 +27,20 @@ description: "PLAY 2024 — Премия PLAY Event на MineLacs. 26 Декаб
  
 ## Победители 
 
-###  bruuhhh_ <img src="https://api.mineatar.io/face/45e529c8-4a8e-44eb-b02c-5b99e41a9d1c?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+###  bruuhhh_ <img src="https://minotar.net/helm/45e529c84a8e44ebb02c5b99e41a9d1c/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 #### Игроман `42.9%`
 
 <BlockCard size="big" :cards="[
-  { content: '![](https://api.mineatar.io/face/45e529c8-4a8e-44eb-b02c-5b99e41a9d1c?scale=96)\n (*топовый скин*)'},
+  { content: '![](https://minotar.net/helm/45e529c84a8e44ebb02c5b99e41a9d1c/160.png)\n (*топовый скин*)'},
   { content: '![PLAY 2024](/WIKI/Play/Play2024/play2024_igroman_BRUHHH.webp)\n Кто был самым активным игроком'}
 ]"/>
 
 
-### **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+### **<span style="color: orange;">SawaDawa177_</span>** <img src="https://minotar.net/helm/0c81442c240b4087851ff50f3d8fd589/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 #### Актив Чата `42.9%`
 
 <BlockCard size="big" :cards="[
-  { content: '![](https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=96)'},
+  { content: '![](https://minotar.net/helm/0c81442c240b4087851ff50f3d8fd589/160.png)'},
   { content: '![PLAY 2024](/WIKI/Play/Play2024/play2024_activchata_SAWADAWA.webp) \n Кто был самым активным в чатах'}
 ]"/>
 
@@ -125,29 +125,29 @@ description: "PLAY 2024 — Премия PLAY Event на MineLacs. 26 Декаб
 
 ### Игроки
 
-**<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
-**<span style="color: orange;">GreatShow6102</span>** <img src="https://api.mineatar.io/face/ceb1b631-d2ff-4166-8458-e4c8498e1248?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
-Kosinys <img src="https://api.mineatar.io/face/58650faf-08ae-438a-a1ce-ec99ba38c4e6?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
-bruuhhh_ <img src="https://api.mineatar.io/face/45e529c8-4a8e-44eb-b02c-5b99e41a9d1c?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
-m1chigang <img src="https://api.mineatar.io/face/566bac65-6941-4454-9d50-7a4339fc433a?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
-DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
-rivK_ <img src="https://api.mineatar.io/face/52672dfc-11d6-482e-8424-03454b1230a6?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
-Mr_Frying <img src="https://api.mineatar.io/face/8a587fdf-a714-42db-b460-cac37bfaaaeb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
-Shau_ <img src="https://api.mineatar.io/face/8c85f44e-7e5c-4930-89e3-6c7bad0baf36?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
-Xienys <img src="https://api.mineatar.io/face/e3f818fb-7a8d-4d4b-81ff-3936ba9db322?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
-toke22 <img src="https://api.mineatar.io/face/720ee778-259e-435f-a85b-eed22fde7269?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
-klausnes <img src="https://api.mineatar.io/face/1391e540-521a-49d9-89a4-8e8077142984?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
-MAXIMCRAFTER <img src="https://api.mineatar.io/face/90f3180d-6757-4df4-813f-8b5a0b3ef8f8?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
-v_okoshko <img src="https://api.mineatar.io/face/a2378024-72b4-473e-b4e2-44c594c2ad21?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
-Oleksandr <img src="https://api.mineatar.io/face/23453d68-e515-4bb0-be4f-1bc0c1ac8ef1?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
-AngelOfOlaf <img src="https://api.mineatar.io/face/e1f7457b-aca5-4e61-b416-b1368057a4fe?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
-Nub4ik1 <img src="https://api.mineatar.io/face/d2b496f0-c2b0-4849-8dee-a6bda731a7eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
-FEODAL  <img src="https://api.mineatar.io/face/fb9a3e77-cdfa-4161-b16f-7326eef5e85b?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
-Street02_  <img src="https://api.mineatar.io/face/7cb844d1-e394-4cf2-9707-0a95aefffca4?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
-KeFiK__ <img src="https://api.mineatar.io/face/f7ec6efa-11f9-4bd4-b15e-be5fae9b91bb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
-McKuzbah <img src="https://api.mineatar.io/face/b2f94f01-343c-4684-8a7d-90a00b08e1de?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
-Nuru10 <img src="https://api.mineatar.io/face/03d0aada-eac3-4d10-b878-4dab00f6b7b6?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
-iloveyou <img src="https://api.mineatar.io/face/a11b905f-d19e-4c2a-a5d5-bff59fc73933?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
+**<span style="color: orange;">SawaDawa177_</span>** <img src="https://minotar.net/helm/0c81442c240b4087851ff50f3d8fd589/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
+**<span style="color: orange;">GreatShow6102</span>** <img src="https://minotar.net/helm/ceb1b631d2ff41668458e4c8498e1248/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
+Kosinys <img src="https://minotar.net/helm/58650faf08ae438aa1ceec99ba38c4e6/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
+bruuhhh_ <img src="https://minotar.net/helm/45e529c84a8e44ebb02c5b99e41a9d1c/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
+m1chigang <img src="https://minotar.net/helm/566bac65694144549d507a4339fc433a/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
+DVD314 <img src="https://minotar.net/helm/9806b0b5baa248c6b70e64af239a78eb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
+rivK_ <img src="https://minotar.net/helm/52672dfc11d6482e842403454b1230a6/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
+Mr_Frying <img src="https://minotar.net/helm/8a587fdfa71442dbb460cac37bfaaaeb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
+Shau_ <img src="https://minotar.net/helm/8c85f44e7e5c493089e36c7bad0baf36/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
+Xienys <img src="https://minotar.net/helm/e3f818fb7a8d4d4b81ff3936ba9db322/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
+toke22 <img src="https://minotar.net/helm/720ee778259e435fa85beed22fde7269/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
+klausnes <img src="https://minotar.net/helm/1391e540521a49d989a48e8077142984/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
+MAXIMCRAFTER <img src="https://minotar.net/helm/90f3180d67574df4813f8b5a0b3ef8f8/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
+v_okoshko <img src="https://minotar.net/helm/a237802472b4473eb4e244c594c2ad21/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
+Oleksandr <img src="https://minotar.net/helm/23453d68e5154bb0be4f1bc0c1ac8ef1/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
+AngelOfOlaf <img src="https://minotar.net/helm/e1f7457baca54e61b416b1368057a4fe/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
+Nub4ik1 <img src="https://minotar.net/helm/d2b496f0c2b048498deea6bda731a7eb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
+FEODAL  <img src="https://minotar.net/helm/fb9a3e77cdfa4161b16f7326eef5e85b/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
+Street02_  <img src="https://minotar.net/helm/7cb844d1e3944cf297070a95aefffca4/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
+KeFiK__ <img src="https://minotar.net/helm/f7ec6efa11f94bd4b15ebe5fae9b91bb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
+McKuzbah <img src="https://minotar.net/helm/b2f94f01343c46848a7d90a00b08e1de/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
+Nuru10 <img src="https://minotar.net/helm/03d0aadaeac34d10b8784dab00f6b7b6/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />,
+iloveyou <img src="https://minotar.net/helm/a11b905fd19e4c2aa5d5bff59fc73933/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />, 
 Mura_w <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />,
 Akira523 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />, 
 FunSock <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />, 

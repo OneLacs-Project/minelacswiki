@@ -22,7 +22,7 @@ import HomeSeasonsBar from './components/HomeSeasonsBar.vue'
 import MCBottle from './components/MCBottle.vue'
 import NotFound from './components/NotFound.vue'
 
-const IGNORED_VIEWER_SRC = ['api.mineatar.io', '/minecraft/playerHeads/']
+const IGNORED_VIEWER_SRC = ['minotar.net', '/minecraft/playerHeads/']
 
 function shouldViewImage(image: HTMLImageElement): boolean {
   const src = image.getAttribute('src') || ''

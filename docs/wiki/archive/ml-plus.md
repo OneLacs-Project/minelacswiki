@@ -150,17 +150,17 @@ description: "ML Плюс — Архив сезонов MineLacs Wiki. Вани�
 **<span style="color: gray;">Общее количество:</span> `21` <span style="color: gray;"> (`20` + `1` [<iconify-icon aria-hidden="true" icon="solar:user-block-bold-duotone" style="color: #FF0000"></iconify-icon>](#забанены))</span><br/>**
 
 
-- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- **<span style="color: orange;">GreatShow6102</span>** <img src="https://api.mineatar.io/face/ceb1b631-d2ff-4166-8458-e4c8498e1248?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- Nub4ik1  <img src="https://api.mineatar.io/face/d2b496f0-c2b0-4849-8dee-a6bda731a7eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- b_r_u_h_ <img src="https://api.mineatar.io/face/45e529c8-4a8e-44eb-b02c-5b99e41a9d1c?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- zerostar279 <img src="https://api.mineatar.io/face/cfc33bd0-b49d-4b65-99d8-92ee7090a011?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> <iconify-icon aria-hidden="true" icon="solar:user-check-bold-duotone" style="color: #00FF00"></iconify-icon>
-- Lenfair <img src="https://api.mineatar.io/face/d36339eb-2d45-4c50-a1d9-06be69c1321e?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- spafis <img src="https://api.mineatar.io/face/24c076a7-aecc-4934-9d95-19ccc5860bc2?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- may12 <img src="https://api.mineatar.io/face/0f39239d-84f6-44ba-a624-f008016ada77?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- Mr_Frying <img src="https://api.mineatar.io/face/8a587fdf-a714-42db-b460-cac37bfaaaeb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- DOLBAEB <img src="https://api.mineatar.io/face/f0c280e7-4280-4671-b216-0fedd8cac495?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
-- DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />  [<iconify-icon aria-hidden="true" icon="solar:user-check-bold-duotone" style="color: #00FF00"></iconify-icon>](https://discord.com/channels/1120257989874561066/1335366888255127603/1359065097720430594)
+- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://minotar.net/helm/0c81442c240b4087851ff50f3d8fd589/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- **<span style="color: orange;">GreatShow6102</span>** <img src="https://minotar.net/helm/ceb1b631d2ff41668458e4c8498e1248/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Nub4ik1  <img src="https://minotar.net/helm/d2b496f0c2b048498deea6bda731a7eb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- b_r_u_h_ <img src="https://minotar.net/helm/45e529c84a8e44ebb02c5b99e41a9d1c/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- zerostar279 <img src="https://minotar.net/helm/cfc33bd0b49d4b6599d892ee7090a011/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> <iconify-icon aria-hidden="true" icon="solar:user-check-bold-duotone" style="color: #00FF00"></iconify-icon>
+- Lenfair <img src="https://minotar.net/helm/d36339eb2d454c50a1d906be69c1321e/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- spafis <img src="https://minotar.net/helm/24c076a7aecc49349d9519ccc5860bc2/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- may12 <img src="https://minotar.net/helm/0f39239d84f644baa624f008016ada77/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Mr_Frying <img src="https://minotar.net/helm/8a587fdfa71442dbb460cac37bfaaaeb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- DOLBAEB <img src="https://minotar.net/helm/f0c280e742804671b2160fedd8cac495/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- DVD314 <img src="https://minotar.net/helm/9806b0b5baa248c6b70e64af239a78eb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />  [<iconify-icon aria-hidden="true" icon="solar:user-check-bold-duotone" style="color: #00FF00"></iconify-icon>](https://discord.com/channels/1120257989874561066/1335366888255127603/1359065097720430594)
 - GurmanFSD <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
 - Pz_Kpfw_III <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
 - kilerPerdyn128 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" /> <iconify-icon aria-hidden="true" icon="solar:user-check-bold-duotone" style="color: #00FF00"></iconify-icon>
@@ -174,4 +174,4 @@ description: "ML Плюс — Архив сезонов MineLacs Wiki. Вани�
 
 #### Забанены: <br/><span style="color: gray;"><sup>Даные игроки были забанены из-за нарушений правил сервера</sup></span> {#banned} | Забанены {#забанены}
 
-<iconify-icon aria-hidden="true" icon="solar:user-block-bold-duotone" style="color: #FF0000"></iconify-icon> <span style="color: gray;">X_Ghost_Knight_X</span> <img src="https://api.mineatar.io/face/e2991dd7-a26b-4702-a34b-9af4483fbedb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> <span style="color: gray;"><sub>[Подробнее](https://discord.com/channels/1120257989874561066/1359004257558462534)</sub></span><br/>
+<iconify-icon aria-hidden="true" icon="solar:user-block-bold-duotone" style="color: #FF0000"></iconify-icon> <span style="color: gray;">X_Ghost_Knight_X</span> <img src="https://minotar.net/helm/e2991dd7a26b4702a34b9af4483fbedb/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> <span style="color: gray;"><sub>[Подробнее](https://discord.com/channels/1120257989874561066/1359004257558462534)</sub></span><br/>

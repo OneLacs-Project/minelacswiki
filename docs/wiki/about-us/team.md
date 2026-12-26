@@ -14,7 +14,7 @@ description: "Team — MineLacs Wiki. Подробная информация, �
 
   const admins = [
     {
-      avatar: 'https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=96',
+      avatar: 'https://minotar.net/helm/0c81442c240b4087851ff50f3d8fd589/160.png',
       name: 'SawaDawa177_',
       title: 'Создатель',
       links: [
@@ -25,7 +25,7 @@ description: "Team — MineLacs Wiki. Подробная информация, �
       ]
     },
     {
-      avatar: 'https://api.mineatar.io/face/ceb1b631-d2ff-4166-8458-e4c8498e1248?scale=96',
+      avatar: 'https://minotar.net/helm/ceb1b631d2ff41668458e4c8498e1248/160.png',
       name: 'GreatShow6102',
       title: 'Администратор, Редактор Вики',
       links: [
@@ -37,7 +37,7 @@ description: "Team — MineLacs Wiki. Подробная информация, �
 
   const moderators = [
     {
-      avatar: 'https://api.mineatar.io/face/d2b496f0-c2b0-4849-8dee-a6bda731a7eb?scale=96',
+      avatar: 'https://minotar.net/helm/d2b496f0c2b048498deea6bda731a7eb/160.png',
       name: 'Nub4ik1',
       title: 'Модератор',
       links: [
@@ -47,7 +47,7 @@ description: "Team — MineLacs Wiki. Подробная информация, �
       ]
     },
     {
-      avatar: 'https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=96',
+      avatar: 'https://minotar.net/helm/9806b0b5baa248c6b70e64af239a78eb/160.png',
       name: 'DVD314',
       title: 'Хелпер',
       links: [
