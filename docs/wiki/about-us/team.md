@@ -42,7 +42,7 @@ description: "Team — MineLacs Wiki. Подробная информация, �
       title: 'Модератор',
       links: [
         { icon: 'discord', link: 'https://discord.com/users/733200455324401676' },
-        { icon: 'youtube', link: 'https://www.youtube.com/@nub4ik142/videos' },
+        { icon: 'youtube', link: 'https://www.youtube.com/@Nub4_ik' },
         { icon: 'twitch', link: 'https://www.twitch.tv/nub4ik1' }
       ]
     },
