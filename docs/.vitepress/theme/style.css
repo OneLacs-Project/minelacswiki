@@ -188,6 +188,24 @@
   :root {
     --vp-home-hero-image-filter: blur(68px);
   }
+
+  .VPHomeHero {
+    padding-bottom: 36px !important;
+  }
+
+  .VPHomeHero .container {
+    align-items: center;
+  }
+
+  .VPHomeHero .image-container {
+    transform: translate(-24px, 0) !important;
+  }
+}
+
+/* Tighten vertical gap when an h2 immediately follows the page h1 */
+.vp-doc h1 + h2 {
+  margin-top: 20px;
+  padding-top: 18px;
 }
 
 /* Custom blocks */

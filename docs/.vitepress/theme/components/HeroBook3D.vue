@@ -637,14 +637,17 @@ onUnmounted(() => {
 
 <style scoped>
 .ml-book-stage {
-  position: relative;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
   z-index: 1;
   display: flex;
   align-items: center;
   justify-content: center;
   width: 340px;
   height: 340px;
-  margin: 0 auto;
+  margin: 0;
   cursor: grab;
   user-select: none;
   touch-action: none;
