@@ -45,16 +45,82 @@ export default defineConfig({
       pageData.description ||
       'Официальная вики Minecraft-проекта MineLacs.'
 
-    let ogImage = `${SITE_URL}/og/default.png`
+    let ogImage = `${SITE_URL}/og/default.png?v=2`
     if (rel.startsWith('rules/')) {
-      ogImage = `${SITE_URL}/og/rules.png`
+      ogImage = `${SITE_URL}/og/rules.png?v=2`
     } else if (rel.startsWith('brewery/')) {
-      ogImage = `${SITE_URL}/og/brewery.png`
+      ogImage = `${SITE_URL}/og/brewery.png?v=2`
     } else if (rel.startsWith('wiki/season/ml-createaero-2')) {
-      ogImage = `${SITE_URL}/og/createaero-2.png`
+      ogImage = `${SITE_URL}/og/createaero-2.png?v=2`
     } else if (rel.startsWith('wiki/')) {
-      ogImage = `${SITE_URL}/og/wiki.png`
+      ogImage = `${SITE_URL}/og/wiki.png?v=2`
     }
+
+    const cleanText = (value: string, maxLen: number) => {
+      const stripped = String(value || '')
+        .replace(/<[^>]+>/g, '')
+        .replace(/\s+/g, ' ')
+        .trim()
+      return stripped.length > maxLen
+        ? `${stripped.slice(0, maxLen - 1).trimEnd()}…`
+        : stripped
+    }
+
+    const embedTitle = cleanText(pageTitle, 80) || 'MineLacs Wiki'
+    const embedDesc =
+      cleanText(pageDesc, 240) || 'Официальная вики Minecraft-проекта MineLacs.'
+
+    const discordComponentEmbed = JSON.stringify({
+      component: {
+        type: 17,
+        accent_color: 16739328,
+        components: [
+          {
+            type: 9,
+            components: [
+              {
+                type: 10,
+                content: `## ${embedTitle}\n${embedDesc}`,
+              },
+            ],
+            accessory: {
+              type: 11,
+              media: {
+                url: `${SITE_URL}/wikihomepagelogo.png`,
+              },
+            },
+          },
+          {
+            type: 14,
+            divider: true,
+            spacing: 1,
+          },
+          {
+            type: 1,
+            components: [
+              {
+                type: 2,
+                style: 5,
+                label: 'Как зайти?',
+                url: `${SITE_URL}/wiki/how-to-join`,
+              },
+              {
+                type: 2,
+                style: 5,
+                label: 'Правила',
+                url: `${SITE_URL}/rules/`,
+              },
+              {
+                type: 2,
+                style: 5,
+                label: 'OneLauncher',
+                url: `${SITE_URL}/wiki/launcher#onelauncher`,
+              },
+            ],
+          },
+        ],
+      },
+    }).replace(/</g, '\\u003c')
 
     const tags: HeadConfig[] = [
       ['link', { rel: 'canonical', href: canonicalUrl }],
@@ -65,6 +131,7 @@ export default defineConfig({
       ['meta', { property: 'og:image:width', content: '1200' }],
       ['meta', { property: 'og:image:height', content: '630' }],
       ['meta', { name: 'twitter:image', content: ogImage }],
+      ['script', { id: 'discord:component-embed', type: 'application/json' }, discordComponentEmbed],
     ]
     return tags
   },
