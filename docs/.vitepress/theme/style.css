@@ -331,11 +331,17 @@ html {
   margin: 0 auto !important;
 }
 
-/* Square team avatars so full Minecraft head texture is visible */
+/* Rounded square team avatars matching minelacs.online (14px radius) */
 .VPTeamMembersItem .avatar,
 .VPTeamMembersItem .avatar-img {
-  border-radius: 0;
+  border-radius: 14px;
   box-shadow: none;
+}
+
+/* Match rounded corners on inline player heads across wiki pages */
+.vp-doc img[src*="minotar.net"],
+.vp-doc img[src*="playerHeads"] {
+  border-radius: 4px;
 }
 
 .VPTeamMembersItem .avatar-img[src*="minotar.net"],
