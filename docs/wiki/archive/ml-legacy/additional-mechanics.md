@@ -1,9 +1,10 @@
 ---
 outline: 2
 lastUpdated: true
+description: "Доп Механики — Архив сезонов MineLacs Wiki. Этот сезон добавляет новые механики игры на сервере."
 ---
 
-<Pill name="ML Legacy" link="/wiki/archive/ml-legacy" icon="solar:archive-bold-duotone" color="#868dcc"  /><br/>
+<Pill name="ML Legacy" link="/wiki/archive/ml-legacy" icon="solar:archive-bold-duotone" color="#ff9f2e"  /><br/>
  
 # Доп Механики
 Этот сезон добавляет новые механики игры на сервере.
@@ -51,7 +52,7 @@ lastUpdated: true
 Игроки могут визуально скрыть свою броню для себя и других игроков сохраняя защиту.
 Это полезно для того чтобы показывать свой скин не снимая брони = защита + 4 слота инвентаря не занято.
 
-<img src="/WIKI/ML-Legacy/Additional-Mechanics/demo_img_2.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 178px; height: 181px;" />
+<img src="/WIKI/ML-Plus/Additional-Mechanics/demo_img_1.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 178px; height: 181px;" alt="Скриншот — Доп Механики" />
 
 ```
 /ha toggle
@@ -61,7 +62,7 @@ lastUpdated: true
 
 ## Мяч  {#5}
 
-В игре теперь присутствует интерактивный мяч <img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_4.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 169px; height: 76px;" />
+В игре теперь присутствует интерактивный мяч <img src="/WIKI/ML-Plus/Additional-Mechanics/demo_img_2.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 169px; height: 76px;" alt="Скриншот — Доп Механики" />
 
 ### Крафт 
 Крафтится из живого иглобрюха  , нажав по нему 8 единицами кожи , после чего он скукожится в форму мяча, который можно подобрать нажав Шифт.
@@ -77,10 +78,10 @@ lastUpdated: true
 /ballskin
 ```
 
-<img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_5.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 124px;" />
+<img src="/WIKI/ML-World/Additional-Mechanics/demo_img_5.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 124px;" alt="Скриншот — Доп Механики" />
 
-<img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_6.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" /> <img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_7.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" /> 
+<img src="/WIKI/ML-World/Additional-Mechanics/demo_img_6.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" alt="Скриншот — Доп Механики" /> <img src="/WIKI/ML-World/Additional-Mechanics/demo_img_7.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" alt="Скриншот — Доп Механики" /> 
 
-<img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_8.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" />  <img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_9.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" /> 
+<img src="/WIKI/ML-World/Additional-Mechanics/demo_img_8.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" alt="Скриншот — Доп Механики" />  <img src="/WIKI/ML-World/Additional-Mechanics/demo_img_9.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" alt="Скриншот — Доп Механики" /> 
 
 

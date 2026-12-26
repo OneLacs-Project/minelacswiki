@@ -1,11 +1,12 @@
 ---
 outline: [2,3]
 lastUpdated: false
+description: "📦 Сборка — Архив сезонов MineLacs Wiki. link…"
 ---
 
-<Pill name="ML Create & Aero" link="/wiki/archive/ml-createaero" icon="solar:archive-bold-duotone" color="#868dcc"  /><br/>
+<Pill name="ML Create & Aero" link="/wiki/archive/ml-createaero" icon="solar:archive-bold-duotone" color="#ff9f2e"  /><br/>
 
-# 📦 Сборка 
+# <iconify-icon icon="solar:box-bold-duotone" aria-hidden="true" style="margin-right:0.25rem;color:#ff9f2e;vertical-align:-0.12em"></iconify-icon> Сборка 
 
 **Версия игры: <Badge type="info" text="1.21.1" />** 
 
@@ -108,7 +109,7 @@ lastUpdated: false
 
 > [!WARNING] Сборка сервера не поддерживает Optifine 
 
-> [!DANGER] Не обновляйте моды сборки. Игра крашнет или вы не сможете зайти на сервер.
+> [!CAUTION] Не обновляйте моды сборки. Игра крашнет или вы не сможете зайти на сервер.
 
 
 
@@ -498,7 +499,7 @@ lastUpdated: false
 <!-- ###### Функции -->
 <!-- === Функции  -->
 <!-- Тут крч таблица и вставлено 3 отдельных BoxCube и так как они должны быть в 1 строке оно так выглядит страшно ункпунк -->
-<!-- |<Pill name="Etched Гайд" link="/wiki/season/ml-create-3/etched" image="https://media.forgecdn.net/avatars/thumbnails/939/472/64/64/638419301379970746.png" color="#868dcc"  />| <Pill name="ParCool! Гайд" link="/wiki/season/ml-create-3/parcool" image="https://media.forgecdn.net/avatars/thumbnails/944/831/64/64/638429142781134750.png" color="#868dcc"  />|||
+<!-- |<Pill name="Etched Гайд" link="/wiki/archive/ml-create-3/etched" image="https://media.forgecdn.net/avatars/thumbnails/939/472/64/64/638419301379970746.png" color="#ff9f2e"  />| <Pill name="ParCool! Гайд" link="/wiki/archive/ml-create-3/parcool" image="https://media.forgecdn.net/avatars/thumbnails/944/831/64/64/638429142781134750.png" color="#ff9f2e"  />|||
 |:-:|:-:|:-:|:-:|
 |<BoxCube :items="[{name: 'Etched',link: 'https://www.curseforge.com/minecraft/mc-mods/etched', image: 'https://media.forgecdn.net/avatars/thumbnails/939/472/64/64/638419301379970746.png',},]"/>|<BoxCube :items="[{name: 'ParCool!',link: 'https://www.curseforge.com/minecraft/mc-mods/parcool', image: 'https://media.forgecdn.net/avatars/thumbnails/944/831/64/64/638429142781134750.png',},]"/>|<BoxCube :items="[{ name: 'Exposure', link: 'https://www.curseforge.com/minecraft/mc-mods/exposure', image: 'https://media.forgecdn.net/avatars/thumbnails/1029/426/256/256/638551434733696364_animated.gif', },]"/>|<BoxCube :items="[{ name: 'Cosmetic Armor Reworked', link: 'https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked', image: 'https://media.forgecdn.net/avatars/thumbnails/27/600/64/64/635812915333870435.png', },]"/>|
 |||| -->
@@ -506,7 +507,7 @@ lastUpdated: false
 
 ###### <!-- Анимации -->
 === Анимации 
-<Pill name="ParCool! Гайд" link="/wiki/season/ml-createaero/parcool" image="https://media.forgecdn.net/avatars/thumbnails/944/831/64/64/638429142781134750.png" color="#868dcc"  /><br/>
+<Pill name="ParCool! Гайд" link="/wiki/archive/ml-createaero/parcool" image="https://media.forgecdn.net/avatars/thumbnails/944/831/64/64/638429142781134750.png" color="#ff9f2e"  /><br/>
 <BoxCube :items="[
    {
       name: 'Not Enough Animations',

@@ -1,8 +1,9 @@
 ---
 outline: deep
+description: "Arts & Crafts — Архив сезонов MineLacs Wiki. На нашем сервере присутствует мод, который имеет интересные добавления, которые к сожалению сложно найти."
 ---
 
-<Pill name="ML Magic" link="/wiki/archive/ml-magic" icon="solar:archive-bold-duotone" color="#868dcc" /> <br/>
+<Pill name="ML Magic" link="/wiki/archive/ml-magic" icon="solar:archive-bold-duotone" color="#ff9f2e" /> <br/>
  
 # Arts & Crafts 
 На нашем сервере присутствует мод, который имеет интересные добавления, которые к сожалению сложно найти.
@@ -55,14 +56,14 @@ Credits: [Keke's Creations Website](https://kekecreations.boomla.net/mods/minecr
 Саманные кирпичи должны обложить краситель в верстаке как это нужно делать с стеклянными панелями.
 <!-- Картинки -->
 <BlockCard size="medium" :cards="[
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/dyed-decorated-pots/background-2/hero-layout/grid-6/grid-column/background-2/dyed_decorated_pot.jpg?o1-cache=d2d395b55a&width=1024&height=1024)'},
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/dyed-decorated-pots/background-2/hero-layout/grid-6/grid-column/background-2/decoratedpotrecipe.png?o1-cache=027a0ef096&width=1024&height=1024)\nБез узоров'},
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/dyed-decorated-pots/background-2/hero-layout/grid-6/grid-column/background-2/heartdecoratedpot.png?o1-cache=4351057a11&width=1024&height=1024)\nС узорами'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/dyed-decorated-pots/background-2/hero-layout/grid-6/grid-column/background-2/dyed_decorated_pot.jpg?o1-cache=d2d395b55a&width=1024&height=1024)'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/dyed-decorated-pots/background-2/hero-layout/grid-6/grid-column/background-2/decoratedpotrecipe.png?o1-cache=027a0ef096&width=1024&height=1024)\nБез узоров'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/dyed-decorated-pots/background-2/hero-layout/grid-6/grid-column/background-2/heartdecoratedpot.png?o1-cache=4351057a11&width=1024&height=1024)\nС узорами'},
   //line2
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/dyed-flower-pots/background-2/hero-layout/grid-6/grid-column/background-2/flowerpotrecipe.png?o1-cache=3b93d67ec2&width=1024&height=1024)'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/dyed-flower-pots/background-2/hero-layout/grid-6/grid-column/background-2/flowerpotrecipe.png?o1-cache=3b93d67ec2&width=1024&height=1024)'},
   //line3
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/dyed-mud-bricks/background-2/hero-layout/grid-6/grid-column/background-2/dyed_mud_bricks.jpg?o1-cache=12d9640661&width=1024&height=1024)'},
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/dyed-mud-bricks/background-2/hero-layout/grid-6/grid-column/background-2/crafting-mud-bricks.png?o1-cache=08da8b154e&width=1024&height=1024)'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/dyed-mud-bricks/background-2/hero-layout/grid-6/grid-column/background-2/dyed_mud_bricks.jpg?o1-cache=12d9640661&width=1024&height=1024)'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/dyed-mud-bricks/background-2/hero-layout/grid-6/grid-column/background-2/crafting-mud-bricks.png?o1-cache=08da8b154e&width=1024&height=1024)'},
 ]"/>
 
 ## Дополнительные глиняные осколки
@@ -70,11 +71,11 @@ Credits: [Keke's Creations Website](https://kekecreations.boomla.net/mods/minecr
 Среди них еще есть пустой чтобы кувшин имел линии сверху и снизу даже без ресунка 
 <!-- Картинки -->
 <BlockCard size="medium" :cards="[
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/pottery-sherds/background-2/hero-layout/grid-6/grid-column/background-2/ruinedpotterysherd.png?o1-cache=46d3285b73&width=1024&height=1024)\nТреснутый'},
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/pottery-sherds/background-2/hero-layout/grid-6/grid-column/background-2/potterysherd.png?o1-cache=8843797c90&width=1024&height=1024)\nПустой'},
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/pottery-sherds/background-2/hero-layout/grid-6/grid-column/background-2/gatewaypotterysherd.png?o1-cache=696fa4ca35&width=1024&height=1024)\nПортал'},
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/pottery-sherds/background-2/hero-layout/grid-6/grid-column/background-2/finalepotterysherd.png?o1-cache=4e433e2e8f&width=1024&height=1024)\nФинальный остров'},
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/pottery-sherds/background-2/hero-layout/grid-6/grid-column/background-2/rollpotterysherd.png?o1-cache=ae452597ef&width=1024&height=1024)\nИгральные кости'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/pottery-sherds/background-2/hero-layout/grid-6/grid-column/background-2/ruinedpotterysherd.png?o1-cache=46d3285b73&width=1024&height=1024)\nТреснутый'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/pottery-sherds/background-2/hero-layout/grid-6/grid-column/background-2/potterysherd.png?o1-cache=8843797c90&width=1024&height=1024)\nПустой'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/pottery-sherds/background-2/hero-layout/grid-6/grid-column/background-2/gatewaypotterysherd.png?o1-cache=696fa4ca35&width=1024&height=1024)\nПортал'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/pottery-sherds/background-2/hero-layout/grid-6/grid-column/background-2/finalepotterysherd.png?o1-cache=4e433e2e8f&width=1024&height=1024)\nФинальный остров'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/pottery-sherds/background-2/hero-layout/grid-6/grid-column/background-2/rollpotterysherd.png?o1-cache=ae452597ef&width=1024&height=1024)\nИгральные кости'},
 ]"/>
 
 ## Пробковое Дерево
@@ -83,8 +84,8 @@ Credits: [Keke's Creations Website](https://kekecreations.boomla.net/mods/minecr
 Пробка и Гладкая Пробка могут всплывать в воде, и даже поднимать существ на поверхность.
 <!-- Картинки -->
 <BlockCard size="big" :cards="[
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/cork-wood-set/background-2/hero-layout/grid-6/grid-column/background-2/corkstuff2.jpg?o1-cache=4bf6947759&width=1024&height=1024)\nСет блоков'},
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/cork-wood-set/background-2/hero-layout/grid-6/grid-column/background-2/cork_floating.png?o1-cache=3b5174e031&width=1024&height=1024)\nПробка всплывает в воде'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/cork-wood-set/background-2/hero-layout/grid-6/grid-column/background-2/corkstuff2.jpg?o1-cache=4bf6947759&width=1024&height=1024)\nСет блоков'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/cork-wood-set/background-2/hero-layout/grid-6/grid-column/background-2/cork_floating.png?o1-cache=3b5174e031&width=1024&height=1024)\nПробка всплывает в воде'},
 ]"/>
 
 ## Гипс и Штукатурка
@@ -94,10 +95,10 @@ Credits: [Keke's Creations Website](https://kekecreations.boomla.net/mods/minecr
 Штукатурка крафтится при пережарке гипса и может быть покрашена во все 16 цветов.
 <!-- Картинки -->
 <BlockCard size="big" :cards="[
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/gypsum-and-plaster/background-2/hero-layout/grid-6/grid-column/background-2/gypsummountain.png?o1-cache=623557cc27&width=1024&height=1024)\nВидно на холмах'},
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/gypsum-and-plaster/background-2/hero-layout/grid-6/grid-column/background-2/gypsumbuildingblocks.png?o1-cache=d2b1533404&width=1024&height=1024)\nСет блоков'},
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/gypsum-and-plaster/background-2/hero-layout/grid-6/grid-column/background-2/plastershowcase.png?o1-cache=900df71650&width=1024&height=1024)\nШтукатурка'},
-   { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/gypsum-and-plaster/background-2/hero-layout/grid-6/grid-column/background-2/gypsumsmelt.png?o1-cache=426407e755&width=1024&height=1024)\nКрафт в печке из гипса'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/gypsum-and-plaster/background-2/hero-layout/grid-6/grid-column/background-2/gypsummountain.png?o1-cache=623557cc27&width=1024&height=1024)\nВидно на холмах'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/gypsum-and-plaster/background-2/hero-layout/grid-6/grid-column/background-2/gypsumbuildingblocks.png?o1-cache=d2b1533404&width=1024&height=1024)\nСет блоков'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/gypsum-and-plaster/background-2/hero-layout/grid-6/grid-column/background-2/plastershowcase.png?o1-cache=900df71650&width=1024&height=1024)\nШтукатурка'},
+   { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/gypsum-and-plaster/background-2/hero-layout/grid-6/grid-column/background-2/gypsumsmelt.png?o1-cache=426407e755&width=1024&height=1024)\nКрафт в печке из гипса'},
 ]"/>
 
 ## Мыльный камень
@@ -106,10 +107,10 @@ Credits: [Keke's Creations Website](https://kekecreations.boomla.net/mods/minecr
 Имеет свой личный звук инструмента когда нотного блока.<br/>
 <!-- Картинки -->
 <BlockCard size="big" :cards="[
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/soapstone/background-2/hero-layout/grid-6/grid-column/background-2/soapstoneshowcase.png?o1-cache=46a776561e&width=1024&height=1024)\n'},
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/soapstone/background-2/hero-layout/grid-6/grid-column/background-2/soapstoneshowcase2.png?o1-cache=5826309128&width=1024&height=1024)\nСет блоков'},
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/soapstone/background-2/hero-layout/grid-6/grid-column/background-2/soapstonerecipe1.png?o1-cache=197c4ffb84&width=1024&height=1024)\nПокраска'},
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/soapstone/background-2/hero-layout/grid-6/grid-column/background-2/soapstonerecipes4.png?o1-cache=2b279fabc5&width=1024&height=1024)\nОтбеливание'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/soapstone/background-2/hero-layout/grid-6/grid-column/background-2/soapstoneshowcase.png?o1-cache=46a776561e&width=1024&height=1024)\n'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/soapstone/background-2/hero-layout/grid-6/grid-column/background-2/soapstoneshowcase2.png?o1-cache=5826309128&width=1024&height=1024)\nСет блоков'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/soapstone/background-2/hero-layout/grid-6/grid-column/background-2/soapstonerecipe1.png?o1-cache=197c4ffb84&width=1024&height=1024)\nПокраска'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/soapstone/background-2/hero-layout/grid-6/grid-column/background-2/soapstonerecipes4.png?o1-cache=2b279fabc5&width=1024&height=1024)\nОтбеливание'},
 ]"/>
 
 ## Пестики лотоса и Отбеливатель
@@ -120,12 +121,12 @@ Credits: [Keke's Creations Website](https://kekecreations.boomla.net/mods/minecr
 Если кликнуть ножницами по лотосу, то он перестанет рости.
 <!-- Картинки -->
 <BlockCard size="big" :cards="[
-  { content: '![](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/bleachdew-and-lotus-flower/background-2/hero-layout/grid-6/grid-column/background-2/lotuspistilsplacingandlotusflower.png?o1-cache=9fe562659c&width=1024&height=1024)\nПосадка пестиков на кувшинку'},
+  { content: '![Arts & Crafts](https://kekecreations.boomla.net/mods/minecraft-java-edition/arts-and-crafts/bleachdew-and-lotus-flower/background-2/hero-layout/grid-6/grid-column/background-2/lotuspistilsplacingandlotusflower.png?o1-cache=9fe562659c&width=1024&height=1024)\nПосадка пестиков на кувшинку'},
 ]"/>
 
 
 ## Кисточки для покраски
-Мод так-же добавляет кисточки для покраски всех 16 цветов которые можно использовать чтобы покрасить почти __ВСЕ БЛОКИ__ которые имеют 16 цветов вариации.
+Мод также добавляет кисточки для покраски всех 16 цветов которые можно использовать чтобы покрасить почти __ВСЕ БЛОКИ__ которые имеют 16 цветов вариации.
 
 ::: details Подробнее
 **Такие блоки как:** Кровати, блоки шерсти, бетона, шалкер-боксы(шифт), свечи, терракота, глазурированная терракота, ковры, стекло, кувшины, горшки для цветов, все цветные новые блоки описанные выше.<br/>

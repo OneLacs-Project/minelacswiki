@@ -1,5 +1,6 @@
 ---
 title: Основы
+description: "Основы — Руководство Brewery на MineLacs. Brewery - плагин, который добавляет процесс варения различных напитков."
 ---
 
 # Основы <br/> <span style="color: gray;"><sup> Основы основ </sup></span>

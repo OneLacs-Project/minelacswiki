@@ -1,9 +1,10 @@
 ---
 outline: deep
 lastUpdated: true
+description: "ML Create 2 — Архив сезонов MineLacs Wiki. Перезагрузка сезона с модом Create ."
 ---
 
-# <iconify-icon icon="solar:archive-bold-duotone" style="margin-bottom:-0.3rem;margin-right:0.10rem;margin:center;color: #868dcc" ></iconify-icon> ML Create 2
+# <iconify-icon aria-hidden="true" icon="solar:archive-bold-duotone" style="margin-bottom:-0.3rem; margin-right:0.10rem; color: #ff9f2e" ></iconify-icon> ML Create 2
 
 **<span style="color: gray;">Версия Игры:</span> 1.20.1 Forgе**<br/>
 **<span style="color: gray;">Статус:</span> Завершен**<br/><span style="color: gray;"><sub>25.05.2024 - 29.07.2024</sub></span><br/>
@@ -20,19 +21,19 @@ lastUpdated: true
         name: 'Карта Сервера', 
         link: 'ml-create-2/server-map', 
         icon: 'solar:map-bold-duotone',
-        color: '#868dcc'
+        color: '#ff9f2e'
     },
     { 
         name: 'Сборка', 
         link: 'ml-create-2/modpack', 
         icon: 'solar:box-bold-duotone',
-        color: '#868dcc'
+        color: '#ff9f2e'
     },
     { 
         name: 'FlectoneChat', 
         link: 'ml-create-2/flectone-chat', 
         icon: 'solar:chat-round-dots-bold-duotone',
-        color: '#868dcc'
+        color: '#ff9f2e'
     },
   ]"
 />
@@ -121,7 +122,7 @@ lastUpdated: true
         name: 'ML Create', 
         link: 'ml-create', 
         icon: 'solar:archive-bold-duotone',
-        color: '#868dcc'
+        color: '#ff9f2e'
     }
   ]"
 />
@@ -130,17 +131,17 @@ lastUpdated: true
 
 **Общее количество: `14`**
 
-- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- **<span style="color: orange;">GreatShow6102</span>** <img src="https://api.mineatar.io/face/ceb1b631-d2ff-4166-8458-e4c8498e1248?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- Mr_Frying <img src="https://api.mineatar.io/face/8a587fdf-a714-42db-b460-cac37bfaaaeb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- phonexr <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- AngelOfOlaf <img src="https://api.mineatar.io/face/e1f7457b-aca5-4e61-b416-b1368057a4fe?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- Nub4ik1  <img src="https://api.mineatar.io/face/d2b496f0-c2b0-4849-8dee-a6bda731a7eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- GodToolPlays  <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- b_r_u_h_  <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- Babfter  <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- FEODAL  <img src="https://api.mineatar.io/face/fb9a3e77-cdfa-4161-b16f-7326eef5e85b?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- ENTER_FM  <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- vxdqqqq <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- Street02_  <img src="https://api.mineatar.io/face/7cb844d1-e394-4cf2-9707-0a95aefffca4?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- **<span style="color: orange;">GreatShow6102</span>** <img src="https://api.mineatar.io/face/ceb1b631-d2ff-4166-8458-e4c8498e1248?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Mr_Frying <img src="https://api.mineatar.io/face/8a587fdf-a714-42db-b460-cac37bfaaaeb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- phonexr <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- AngelOfOlaf <img src="https://api.mineatar.io/face/e1f7457b-aca5-4e61-b416-b1368057a4fe?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Nub4ik1  <img src="https://api.mineatar.io/face/d2b496f0-c2b0-4849-8dee-a6bda731a7eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- GodToolPlays  <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- b_r_u_h_  <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- Babfter  <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- FEODAL  <img src="https://api.mineatar.io/face/fb9a3e77-cdfa-4161-b16f-7326eef5e85b?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- ENTER_FM  <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- vxdqqqq <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- Street02_  <img src="https://api.mineatar.io/face/7cb844d1-e394-4cf2-9707-0a95aefffca4?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />

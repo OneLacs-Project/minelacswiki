@@ -1,9 +1,10 @@
 ---
 outline: 2
 lastUpdated: true
+description: "Доп Механики — Архив сезонов MineLacs Wiki. Этот сезон добавляет новые механики игры на сервере."
 ---
 
-<Pill name="ML Плюс" link="/wiki/archive/ml-plus" icon="solar:archive-bold-duotone" color="#868dcc"  /> <br/>
+<Pill name="ML Плюс" link="/wiki/archive/ml-plus" icon="solar:archive-bold-duotone" color="#ff9f2e"  /> <br/>
  
 # Доп Механики
 Этот сезон добавляет новые механики игры на сервере.
@@ -36,7 +37,7 @@ lastUpdated: true
 
 <!-- 
 <Pill name="Скрытие брони" link="#1" image="https://minecraft.wiki/images/thumb/Enchanted_Chainmail_Chestplate_%28item%29.gif/120px-Enchanted_Chainmail_Chestplate_%28item%29.gif?9693a"/> 
-<Pill name="Мяч" link="#2" image="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_7.avif"/> 
+<Pill name="Мяч" link="#2" image="/WIKI/ML-World/Additional-Mechanics/demo_img_7.avif"/> 
 <Pill name="Бетон в котле" link="#3" image="https://minecraft.wiki/images/thumb/Water_Cauldron_JE7.png/150px-Water_Cauldron_JE7.png?81610"/> 
 <Pill name="Головы с игроков" link="#4" image="https://minecraft.wiki/images/thumb/Player_Head_%28S%29_JE2.png/150px-Player_Head_%28S%29_JE2.png?6f81f"/> 
 <Pill name="Рамки" link="#5" image="https://minecraft.wiki/images/Invicon_Item_Frame.png?68f6f"/> 
@@ -85,7 +86,7 @@ lastUpdated: true
 { 
   name: 'Мяч',  
   link: '#2',  
-  image: '/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_7.avif',   
+  image: '/WIKI/ML-World/Additional-Mechanics/demo_img_7.avif',   
 },
 { 
   name: 'Бетон в котле',  
@@ -153,7 +154,7 @@ lastUpdated: true
 Игроки могут визуально скрыть свою броню для себя и других игроков сохраняя защиту.
 Это полезно для того чтобы показывать свой скин не снимая брони = защита + 4 слота инвентаря не занято.
 
-<img src="/WIKI/ML-Plus/Additional-Mechanics/demo_img_1.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 178px; height: 181px;" />
+<img src="/WIKI/ML-Plus/Additional-Mechanics/demo_img_1.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 178px; height: 181px;" alt="Скриншот — Доп Механики" />
 
 ```
 /ha toggle
@@ -165,7 +166,7 @@ lastUpdated: true
 
 <!-- ::: details Описание -->
 
-В игре теперь присутствует интерактивный мяч<br/> <img src="/WIKI/ML-Plus/Additional-Mechanics/demo_img_2.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 169px; height: 76px;" />
+В игре теперь присутствует интерактивный мяч<br/> <img src="/WIKI/ML-Plus/Additional-Mechanics/demo_img_2.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 169px; height: 76px;" alt="Скриншот — Доп Механики" />
 
 ### Крафт 
 Крафтится из живого иглобрюха  , нажав по нему 8 единицами кожи , после чего он скукожится в форму мяча, который можно подобрать нажав Шифт.
@@ -182,11 +183,11 @@ lastUpdated: true
 /ballskin
 ```
 
-<img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_5.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 124px;" />
+<img src="/WIKI/ML-World/Additional-Mechanics/demo_img_5.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 124px;" alt="Скриншот — Доп Механики" />
 
-<img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_6.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" /> <img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_7.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" /> 
+<img src="/WIKI/ML-World/Additional-Mechanics/demo_img_6.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" alt="Скриншот — Доп Механики" /> <img src="/WIKI/ML-World/Additional-Mechanics/demo_img_7.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" alt="Скриншот — Доп Механики" /> 
 
-<img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_8.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" />  <img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_9.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" /> 
+<img src="/WIKI/ML-World/Additional-Mechanics/demo_img_8.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" alt="Скриншот — Доп Механики" />  <img src="/WIKI/ML-World/Additional-Mechanics/demo_img_9.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" alt="Скриншот — Доп Механики" /> 
 
 <!-- ::: -->
 
@@ -208,7 +209,7 @@ lastUpdated: true
 Она идет в двух вариациях
 |Разрушаемая `1000 Единиц`|Бесконечная|
 |-|-|
-|![](/WIKI/ML-Plus/Additional-Mechanics/demo_img_3.png)|![](/WIKI/ML-Plus/Additional-Mechanics/demo_img_4.png)|
+|![Скриншот — Доп Механики](/WIKI/ML-Plus/Additional-Mechanics/demo_img_3.png)|![Скриншот — Доп Механики](/WIKI/ML-Plus/Additional-Mechanics/demo_img_4.png)|
 
 ## Рыбалка   {#7} 
 
@@ -217,7 +218,7 @@ lastUpdated: true
 
 |Полоска|Сообщение о поимке|
 |-|-|
-|![](/WIKI/ML-Plus/Additional-Mechanics/demo_img_5.png)|![](/WIKI/ML-Plus/Additional-Mechanics/demo_img_6.png)|
+|![Скриншот — Доп Механики](/WIKI/ML-Plus/Additional-Mechanics/demo_img_5.png)|![Скриншот — Доп Механики](/WIKI/ML-Plus/Additional-Mechanics/demo_img_6.png)|
 
 ## Перенос жителя  {#8} 
 
@@ -239,7 +240,7 @@ lastUpdated: true
 - Предмет вращать нельзя
 - Подсветить предмет нельзя
  
-![](/WIKI/ML-Plus/Additional-Mechanics/demo_img_7.png)
+![Скриншот — Доп Механики](/WIKI/ML-Plus/Additional-Mechanics/demo_img_7.webp)
 
 
 ## Формы порталов {#10} 
@@ -247,7 +248,7 @@ lastUpdated: true
 Теперь вы можете делать портал любой формы<br/> 
 хоть в 2 блока, хоть в 1, хоть в полоску, да хоть в форме ленивца, как хотите.
 
-![](/WIKI/ML-Plus/Additional-Mechanics/demo_img_8.png)
+![Скриншот — Доп Механики](/WIKI/ML-Plus/Additional-Mechanics/demo_img_8.webp)
 
 
 ## Шалкер из шалкера {#11}
@@ -257,7 +258,7 @@ lastUpdated: true
 ## Мини блоки {#12}
 
 Теперь почти каждый блок можно переделать в голову с мини текстурой блока. Все это можно сделать в камнерезе.
-![](/WIKI/ML-Plus/Additional-Mechanics/demo_img_9.png)
+![Скриншот — Доп Механики](/WIKI/ML-Plus/Additional-Mechanics/demo_img_9.webp)
 
 
 ## Плевок  {#13}

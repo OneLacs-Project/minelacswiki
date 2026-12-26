@@ -1,12 +1,13 @@
 ---
 outline: deep
 lastUpdated: true
+description: "🧩 Поделится Ресурспаком — Архив сезонов MineLacs Wiki. RPShare - это клиентский мод который позволяет установить ресурспак прямо в игре. Так-же…"
 ---
 
-<Pill name="ML Ванила" link="/wiki/archive/ml-vanila" icon="solar:archive-bold-duotone" color="#868dcc" /> <br/>
+<Pill name="ML Ванила" link="/wiki/archive/ml-vanila" icon="solar:archive-bold-duotone" color="#ff9f2e" /> <br/>
 
  
-# 🧩 Поделится Ресурспаком
+# <iconify-icon icon="solar:widget-bold-duotone" aria-hidden="true" style="margin-right:0.25rem;color:#ff9f2e;vertical-align:-0.12em"></iconify-icon> Поделится Ресурспаком
 [RPShare](https://github.com/plasmoapp/RPShare) - это клиентский мод который позволяет установить ресурспак прямо в игре. Так-же присутствует серверный плагин для того чтобы не использовать мод.
 
 Репозиторий Github  -> https://github.com/plasmoapp/RPShare <br/>
@@ -24,7 +25,7 @@ lastUpdated: true
 ### Прямая ссылка
 Вы можете получить прямую ссылку на файл если скопировать ее с кнопки скачивания на сайте.
 
-К примеру сайт [Modrinth](https://modrinth.com/) <img src="/icons/modrinthLogo.avif" style="display: inline; margin: 0 2px; vertical-align: middle; width: 26px; height: 26px" /><br />
+К примеру сайт [Modrinth](https://modrinth.com/) <img src="/icons/modrinthLogo.avif" style="display: inline; margin: 0 2px; vertical-align: middle; width: 26px; height: 26px" alt="Логотип — 🧩 Поделится Ресурспаком" /><br />
 С кнопки загрузки копируем ссылку на прямое скачивание. <br />
 Ссылка должна начинаться с `https://cdn.modrin...` 
 
@@ -38,7 +39,7 @@ lastUpdated: true
 *ccылка*
 ```
 
-Вы так-же можете добавить описание для скачивания на следующей странице
+Вы также можете добавить описание для скачивания на следующей странице
 
 > [!WARNING] #RPShare Должен быть в начале книги
 

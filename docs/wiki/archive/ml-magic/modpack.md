@@ -1,12 +1,13 @@
 ---
 outline: deep
 lastUpdated: true
+description: "📦 Сборка — Архив сезонов MineLacs Wiki. Ссылка на скачивание: Сборка"
 ---
 
-<Pill name="ML Magic" link="/wiki/archive/ml-magic" icon="solar:archive-bold-duotone" color="#868dcc" /> <br/>
+<Pill name="ML Magic" link="/wiki/archive/ml-magic" icon="solar:archive-bold-duotone" color="#ff9f2e" /> <br/>
 
  
-# 📦 Сборка
+# <iconify-icon icon="solar:box-bold-duotone" aria-hidden="true" style="margin-right:0.25rem;color:#ff9f2e;vertical-align:-0.12em"></iconify-icon> Сборка
 
 **Версия игры: <Badge type="info" text="1.20.1" />**
 
@@ -61,8 +62,8 @@ lastUpdated: true
 **<span style="color: red;">- удалены</span>** [Tetra](https://www.curseforge.com/minecraft/mc-mods/tetra) + Аддоны<br/>
 **<span style="color: red;">- удален</span>** [Remastered Structures](https://www.curseforge.com/minecraft/mc-mods/remastered-structure) <br/>
 
-**<span style="color: green;">+ добавлены</span>** [YUNG's Mods](#yung-s-better) (Большинство) <br/>
-**<span style="color: green;">+ добавлены</span>** Больше аддонов к [Farmer's Delight](#farmer-s-delight) <br/>
+**<span style="color: green;">+ добавлены</span>** **YUNG's Mods** (Большинство) <br/>
+**<span style="color: green;">+ добавлены</span>** Больше аддонов к **Farmer's Delight** <br/>
 **<span style="color: green;">+ добавлены</span>** [Medieval Origins Revival](https://modrinth.com/mod/medieval-origins-revival) <br/>
 **<span style="color: green;">+ добавлены</span>** [Bountiful](https://modrinth.com/mod/bountiful) <br/>
 **<span style="color: green;">+ добавлены</span>** [Beans Backpacks](https://modrinth.com/mod/beans-backpacks) <br/>
@@ -83,13 +84,13 @@ lastUpdated: true
 **<span style="color: green;">+ добавлен</span>** [Item Highlighter](https://modrinth.com/mod/item-highlighter) <br/>
 **<span style="color: green;">+ добавлен</span>** [Pick Up Notifier](https://modrinth.com/mod/pick-up-notifier) <br/>
 **<span style="color: green;">+ добавлен</span>** [Chat Impressive Animation](https://modrinth.com/mod/chat-impressive-animation) <br/>
-\- предложены от Kosinys <img src="https://api.mineatar.io/face/58650faf-08ae-438a-a1ce-ec99ba38c4e6?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" /> 
+\- предложены от Kosinys <img src="https://api.mineatar.io/face/58650faf-08ae-438a-a1ce-ec99ba38c4e6?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> 
 
 **<span style="color: green;">+ добавлены</span>** [When Dungeons Arise](https://modrinth.com/mod/when-dungeons-arise) + [аддон](https://modrinth.com/mod/when-dungeons-arise-seven-seas) <br/>
 **<span style="color: green;">+ добавлены</span>** Аддоны для мода [Tetra](https://www.curseforge.com/minecraft/mc-mods/tetra) <br/>
 **<span style="color: green;">+ добавлен</span>** [Apotheosis](https://www.curseforge.com/minecraft/mc-mods/apotheosis) <br/>
 **<span style="color: green;">+ добавлен</span>** [L_Ender's Cataclysm](https://modrinth.com/mod/l_enders-cataclysm) <br/>
-\- предложены от DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+\- предложены от DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
 
 
 === 1.0

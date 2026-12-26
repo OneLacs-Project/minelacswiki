@@ -1,10 +1,11 @@
 ---
 outline: 3
+description: "💬 2. Общение — Правила сервера MineLacs. Уважайте друг друга. Запрещены оскорбления, травля, разжигание конфликтов, расизм и токсичное поведение."
 ---
-<Pill name="📜 Термины" link="../terms" color="#868dcc"  /> 
-<!-- <Pill name="🚫 Список запрещённых модификаций" link="/rules/other/prohibited-mods" color="#868dcc"  />  -->
+<Pill name="Термины" icon="solar:book-bookmark-bold-duotone" link="../terms" color="#ff9f2e"  /> 
+<!-- <Pill name="Список запрещённых модификаций" icon="solar:forbidden-circle-bold-duotone" link="/rules/other/prohibited-mods" color="#ff9f2e"  />  -->
 
-# 💬 2. Общение
+# <iconify-icon icon="solar:chat-round-dots-bold-duotone" aria-hidden="true" style="margin-right:0.25rem;color:#ff9f2e;vertical-align:-0.12em"></iconify-icon> 2. Общение
 
 #### `2.1` ТОКСИЧНОСТЬ И ОСКОРБЛЕНИЯ
 Уважайте друг друга. <br>Запрещены оскорбления, травля, разжигание конфликтов, расизм и токсичное поведение.
@@ -21,6 +22,6 @@ outline: 3
 #### `2.7` ГОЛОС И ЭМОЦИИ
 Запрещен звуковой спам (очень громкие звуки/музыка) в PlasmoVoice и использование неприличных/невидимых анимаций в EmoteCraft.
 
-<Pill name="📜 Термины" link="../terms" color="#868dcc"  /> 
-<!-- <Pill name="🚫 Список запрещённых модификаций" link="/rules/other/prohibited-mods" color="#868dcc"  />  -->
+<Pill name="Термины" icon="solar:book-bookmark-bold-duotone" link="../terms" color="#ff9f2e"  /> 
+<!-- <Pill name="Список запрещённых модификаций" icon="solar:forbidden-circle-bold-duotone" link="/rules/other/prohibited-mods" color="#ff9f2e"  />  -->
 

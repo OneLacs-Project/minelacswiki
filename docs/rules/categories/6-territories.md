@@ -1,6 +1,10 @@
-<Pill name="📜 Термины" link="../terms" color="#868dcc"  />
+---
+description: "🗺 6. Территории — Правила сервера MineLacs. Запрещено строить базу ближе чем в 100 блоках от чужих баз без предварительного согласия соседей. Территория…"
+---
 
-# 🗺 6. Территории
+<Pill name="Термины" icon="solar:book-bookmark-bold-duotone" link="../terms" color="#ff9f2e"  />
+
+# <iconify-icon icon="solar:map-point-bold-duotone" aria-hidden="true" style="margin-right:0.25rem;color:#ff9f2e;vertical-align:-0.12em"></iconify-icon> 6. Территории
 
 #### `6.1` ПРИВАТ И ЛИЧНОЕ ПРОСТРАНСТВО.
 Запрещено строить базу ближе чем в 100 блоках от чужих баз без предварительного согласия соседей.<br> Территория должна быть визуально обозначена.
@@ -15,4 +19,4 @@
 #### `6.6` ЗАБРОШЕННЫЕ АКТИВЫ.
 Если игрок не заходит на сервер более 30 дней, его крупные общественные фермы или территории могут быть демонтированы или переданы серверу.
 
-<Pill name="📜 Термины" link="../terms" color="#868dcc"  />
+<Pill name="Термины" icon="solar:book-bookmark-bold-duotone" link="../terms" color="#ff9f2e"  />

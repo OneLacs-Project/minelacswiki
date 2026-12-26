@@ -2,15 +2,16 @@
 outline: deep
 lastUpdated: true
 title: 🎖️ Значки
+description: "🎖️ Значки — Архив сезонов MineLacs Wiki. Теперь вы можете установить возле ника значёк который будет виден в табе и чате."
 ---
-<Pill name="ML Create & Magic" link="/wiki/archive/ml-createmagic" icon="solar:archive-bold-duotone" color="#868dcc"  /> <br/>
+<Pill name="ML Create & Magic" link="/wiki/archive/ml-createmagic" icon="solar:archive-bold-duotone" color="#ff9f2e"  /> <br/>
 
 
-# 🎖️ Значки <br/> <span style="color: gray;"><sup> Кастомизация </sup></span>
+# <iconify-icon icon="solar:medal-star-circle-bold-duotone" aria-hidden="true" style="margin-right:0.25rem;color:#ff9f2e;vertical-align:-0.12em"></iconify-icon> Значки <br/> <span style="color: gray;"><sup> Кастомизация </sup></span>
 
 Теперь вы можете установить возле ника значёк который будет виден в табе и чате.
 
-Есть <span style="color: green;">**Бесплатные**</span>, <span style="color: gold;">**Платные<sup>[Plus<iconify-icon icon="simple-icons:boosty"  style="margin-bottom:-0.3rem;margin-right:0.10rem;margin:center;color: #f0662a"></iconify-icon>](/wiki/minelacs-ultimate)  </sup>**</span>, <span style="color: purple;">**Эксклюзивные**</span> и <span style="color: purple;">**Стримерские**</span> значки
+Есть <span style="color: green;">**Бесплатные**</span>, <span style="color: gold;">**Платные<sup>[Plus<iconify-icon aria-hidden="true" icon="simple-icons:boosty" style="margin-bottom:-0.3rem; margin-right:0.10rem; color: #f0662a"></iconify-icon>](/wiki/archive/minelacs-ultimate)  </sup>**</span>, <span style="color: purple;">**Эксклюзивные**</span> и <span style="color: purple;">**Стримерские**</span> значки
 
 <sup><span style="color: purple;">**Эксклюзивные**</span> <span style="color: gray;">можно получить во время ивентов</span> </sup><br/>
 <sup><span style="color: purple;">**Стримерские**</span> <span style="color: gray;">можно получить будучи стримером сервера</span> </sup>
@@ -20,7 +21,7 @@ title: 🎖️ Значки
 ``` 
 
 <!-- Вам откроется меню: 
-<img src="/WIKI/ML-Create-N-Magic/NicknameCustom/icons-menu.png" style="display: inline; margin: 0 2px; vertical-align: middle; " />
+<img src="/WIKI/ML-Create-N-Magic/NicknameCustom/icons-menu.png" style="display: inline; margin: 0 2px; vertical-align: middle; " alt="🎖️ Значки" />
 ![Начальное меню без платных или особых значков]() -->
 
 ### Установка значка
@@ -36,12 +37,12 @@ title: 🎖️ Значки
 
 Чтобы <span style="color: gray;">**сбросить**</span> значёк вам нужно нажать на одну из двух розовых панелей в верхних углах меню
 
-<!-- ![](/WIKI/ML-Create-N-Magic/NicknameCustom/icon-menu-clearicon.png) -->
+<!-- ![🎖️ Значки](/WIKI/ML-Create-N-Magic/NicknameCustom/icon-menu-clearicon.png) -->
 
 
 ## Перекраска ника {#colors}
 
-*<span style="color: gray;"><sup> Доступно только подписчикам [Plus](/wiki/minelacs-ultimate) <iconify-icon icon="simple-icons:boosty"  style="margin-bottom:-0.3rem;margin-right:0.10rem;margin:center;color: #f0662a"></iconify-icon> </sup></span>*
+*<span style="color: gray;"><sup> Доступно только подписчикам [Plus](/wiki/archive/minelacs-ultimate) <iconify-icon aria-hidden="true" icon="simple-icons:boosty" style="margin-bottom:-0.3rem; margin-right:0.10rem; color: #f0662a"></iconify-icon> </sup></span>*
 
 ```
 /nickcolor

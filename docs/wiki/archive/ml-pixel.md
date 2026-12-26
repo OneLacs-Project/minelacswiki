@@ -1,6 +1,7 @@
 ---
 outline: deep
 lastUpdated: true
+description: "ML Pixel В планах — Архив сезонов MineLacs Wiki. Это режим на котором вы можете рисовать на полотне при помощи блоков. Каждая постановка блока ограничена…"
 ---
 
 # ML Pixel <br/> <span style="color: gray;"><sup>В планах</sup></span>

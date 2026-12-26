@@ -1,8 +1,9 @@
 ---
 outline: 3
+description: "DEPRECATED — Правила сервера MineLacs. В суде участвуют четыре стороны :"
 ---
 
-<Pill name="⚖️ 7. Суд" link="/rules/categories/7-court" color="#868dcc"  /> 
+<Pill name="Архив: Суд" icon="solar:scale-bold-duotone" link="/rules/categories/legacy-rules" color="#ff9f2e" /> 
 
 #  DEPRECATED
 👨‍⚖️ Судебный процесс
@@ -31,4 +32,4 @@ outline: 3
 
 `Вынесение решения` - Судья оглашает окончательный вердикт.
 
-<Pill name="⚖️ 7. Суд" link="/rules/categories/7-court" color="#868dcc"  /> 
+<Pill name="Архив: Суд" icon="solar:scale-bold-duotone" link="/rules/categories/legacy-rules" color="#ff9f2e" /> 

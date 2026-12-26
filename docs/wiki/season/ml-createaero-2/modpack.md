@@ -1,12 +1,13 @@
 ---
 outline: [2,3]
 lastUpdated: false
+description: "📦 Сборка — Сезон сервера MineLacs Wiki. Подробная информация, гайды и материалы сообщества MineLacs."
 ---
 
-<Pill name="ML Create & Aero 2" link="/wiki/season/ml-createaero-2" color="#868dcc"  /><br/>
+<Pill name="ML Create & Aero 2" link="/wiki/season/ml-createaero-2" color="#ff9f2e"  /><br/>
 
 
-# 📦 Сборка 
+# <iconify-icon icon="solar:box-bold-duotone" aria-hidden="true" style="margin-right:0.25rem;color:#ff9f2e;vertical-align:-0.12em"></iconify-icon> Сборка 
 
 **Версия игры: <Badge type="info" text="1.21.1" />** 
 
@@ -14,7 +15,7 @@ lastUpdated: false
 
 Загрузчик модов: <Badge type="info" text="NeoForge" /> 
 
-<Pill name="Скачать" link="https://minelacs.online/download/" color="#868dcc" icon="solar:download-square-bold-duotone" /><br/>
+<Pill name="Скачать" link="https://minelacs.online/download/" color="#ff9f2e" icon="solar:download-square-bold-duotone" /><br/>
 
 <!-- <BoxCube :items="[
   { 
@@ -43,6 +44,6 @@ lastUpdated: false
 
 > [!WARNING] Сборка сервера не поддерживает Optifine 
 
-> [!DANGER] Не обновляйте моды сборки. Игра крашнет или вы не сможете зайти на сервер.
+> [!CAUTION] Не обновляйте моды сборки. Игра крашнет или вы не сможете зайти на сервер.
 
 

@@ -1,12 +1,13 @@
 ---
 outline: [2,3]
 lastUpdated: false
+description: "📦 Сборка — Архив сезонов MineLacs Wiki. link: 'https://github.com/OneLacs-Project/minelacspages/releases/download/MineLacsLegends3/MineLacs.Legends.mrpack',"
 ---
 
-<Pill name="ML Legends" link="/wiki/season/ml-legends" color="#868dcc"  icon="solar:archive-bold-duotone" /><br/>
+<Pill name="ML Legends" link="/wiki/archive/ml-legends" color="#ff9f2e"  icon="solar:archive-bold-duotone" /><br/>
 
 
-# 📦 Сборка 
+# <iconify-icon icon="solar:box-bold-duotone" aria-hidden="true" style="margin-right:0.25rem;color:#ff9f2e;vertical-align:-0.12em"></iconify-icon> Сборка 
 
 **Версия игры: <Badge type="info" text="1.20.1" />** 
 
@@ -45,9 +46,9 @@ lastUpdated: false
 <span style="color: green;">+ добавлен</span> <Pill name="Relics: Alex's Mobs Compat " link="https://www.curseforge.com/minecraft/mc-mods/ram-compat" image="https://media.forgecdn.net/avatars/thumbnails/935/648/64/64/638412693854768134_animated.gif"/> <br>
 <span style="color: green;">+ добавлен</span> <Pill name="Relics: Alex's Caves Compat" link="https://www.curseforge.com/minecraft/mc-mods/rac-compat" image="https://media.forgecdn.net/avatars/thumbnails/1039/478/64/64/638565010537644965_animated.gif"/> <br>
 <span style="color: green;">+ добавлен</span> <Pill name="Born in Chaos" link="https://www.curseforge.com/minecraft/mc-mods/born-in-chaos" image="https://media.forgecdn.net/avatars/thumbnails/778/486/64/64/638122554849559119.png"/> <br>
-<span style="color: green;">+ добавлен</span>  <Pill name="Immersive Melodies" link="https://www.curseforge.com/minecraft/mc-mods/immersive-melodies" image="https://media.forgecdn.net/avatars/thumbnails/867/344/64/64/638280636660476412.png"/> от play_20 <img src="https://api.mineatar.io/face/d7782b7d-0e93-4cb3-8c9e-c7e428c0b367?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" /><br>
-<span style="color: green;">+ добавлен</span>  <Pill name="Illage and Spillage: Respillaged" link="https://www.curseforge.com/minecraft/mc-mods/illage-and-spillage-finally-ported" image="https://media.forgecdn.net/avatars/thumbnails/1109/967/64/64/638661030719210741.png"/> от _PurpleGuy1983 <img src="https://api.mineatar.io/face/99197b6e-cc42-475a-933c-78e25d2f3f94?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" /><br>
-<span style="color: green;">+ добавлен</span>  <Pill name="Qliphoth Awakening" link="https://www.curseforge.com/minecraft/mc-mods/qliphoth-awakening" image="https://media.forgecdn.net/avatars/thumbnails/1584/799/64/64/639025679151755863_animated.gif"/> от TimPEst <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/><br>
+<span style="color: green;">+ добавлен</span>  <Pill name="Immersive Melodies" link="https://www.curseforge.com/minecraft/mc-mods/immersive-melodies" image="https://media.forgecdn.net/avatars/thumbnails/867/344/64/64/638280636660476412.png"/> от play_20 <img src="https://api.mineatar.io/face/d7782b7d-0e93-4cb3-8c9e-c7e428c0b367?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /><br>
+<span style="color: green;">+ добавлен</span>  <Pill name="Illage and Spillage: Respillaged" link="https://www.curseforge.com/minecraft/mc-mods/illage-and-spillage-finally-ported" image="https://media.forgecdn.net/avatars/thumbnails/1109/967/64/64/638661030719210741.png"/> от _PurpleGuy1983 <img src="https://api.mineatar.io/face/99197b6e-cc42-475a-933c-78e25d2f3f94?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /><br>
+<span style="color: green;">+ добавлен</span>  <Pill name="Qliphoth Awakening" link="https://www.curseforge.com/minecraft/mc-mods/qliphoth-awakening" image="https://media.forgecdn.net/avatars/thumbnails/1584/799/64/64/639025679151755863_animated.gif"/> от TimPEst <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" /><br>
 
 **<span style="color: red;">- удален</span>** <Pill name="Krypton" link="https://www.curseforge.com/minecraft/mc-mods/krypton" image="https://media.forgecdn.net/avatars/thumbnails/324/447/64/64/637440289518539756.png"/> <br>
 **<span style="color: red;">- удален</span>** <Pill name="Seamless Loading Screen" link="https://www.curseforge.com/minecraft/mc-mods/seamless-loading-screen-forge" image="https://media.forgecdn.net/avatars/thumbnails/354/363/64/64/637512039458465562.png"/> <br>
@@ -59,9 +60,9 @@ lastUpdated: false
 === 2.3 
 `10 Января`<br/>
 
-<span style="color: green;">+ добавлен</span> <Pill name="Dynamic Lights" link="https://www.curseforge.com/minecraft/mc-mods/tschipcrafts-dynamic-lights-mod" image="https://media.forgecdn.net/avatars/thumbnails/874/27/64/64/638294576361309208.png"/><br> от Nub4ik1  <img src="https://api.mineatar.io/face/d2b496f0-c2b0-4849-8dee-a6bda731a7eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" /><br>
-<span style="color: green;">+ добавлен</span> <Pill name="Immersive Snow " link="https://modrinth.com/mod/immersive-snow" image="https://cdn.modrinth.com/data/mQdEVqSA/9353a60cfd04637cea81a5330058b57a8753a5bf.png"/><br> от DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" /> <br>
-<span style="color: green;">+ добавлен</span> <Pill name="Ars Elemental" link="https://www.curseforge.com/minecraft/mc-mods/ars-elemental" image="https://media.forgecdn.net/avatars/thumbnails/473/347/256/256/637764918520290586.png"/><br> от qywyx  <img src="https://api.mineatar.io/face/45e529c8-4a8e-44eb-b02c-5b99e41a9d1c?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" /> <br>
+<span style="color: green;">+ добавлен</span> <Pill name="Dynamic Lights" link="https://www.curseforge.com/minecraft/mc-mods/tschipcrafts-dynamic-lights-mod" image="https://media.forgecdn.net/avatars/thumbnails/874/27/64/64/638294576361309208.png"/><br> от Nub4ik1  <img src="https://api.mineatar.io/face/d2b496f0-c2b0-4849-8dee-a6bda731a7eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /><br>
+<span style="color: green;">+ добавлен</span> <Pill name="Immersive Snow " link="https://modrinth.com/mod/immersive-snow" image="https://cdn.modrinth.com/data/mQdEVqSA/9353a60cfd04637cea81a5330058b57a8753a5bf.png"/><br> от DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> <br>
+<span style="color: green;">+ добавлен</span> <Pill name="Ars Elemental" link="https://www.curseforge.com/minecraft/mc-mods/ars-elemental" image="https://media.forgecdn.net/avatars/thumbnails/473/347/256/256/637764918520290586.png"/><br> от qywyx  <img src="https://api.mineatar.io/face/45e529c8-4a8e-44eb-b02c-5b99e41a9d1c?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> <br>
 
 ###### <!-- 1.0 --> 
 === 1.0 
@@ -74,7 +75,7 @@ lastUpdated: false
 
 > [!WARNING] Сборка сервера не поддерживает Optifine 
 
-<!-- > [!DANGER] Не обновляйте моды сборки. Игра крашнет или вы не сможете зайти на сервер. -->
+<!-- > [!CAUTION] Не обновляйте моды сборки. Игра крашнет или вы не сможете зайти на сервер. -->
 
 
 

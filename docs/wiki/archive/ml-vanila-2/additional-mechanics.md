@@ -1,9 +1,10 @@
 ---
 outline: 2
 lastUpdated: true
+description: "Доп Механики — Архив сезонов MineLacs Wiki. Этот сезон добавляет новые механики игры на сервере."
 ---
 
-<Pill name="ML Ванила 2" link="/wiki/archive/ml-vanila-2" icon="solar:archive-bold-duotone" color="#868dcc" /> <br/>
+<Pill name="ML Ванила 2" link="/wiki/archive/ml-vanila-2" icon="solar:archive-bold-duotone" color="#ff9f2e" /> <br/>
  
 # Доп Механики
 Этот сезон добавляет новые механики игры на сервере.
@@ -33,7 +34,7 @@ lastUpdated: true
 
 ## Координаты смерти {#2}
 Как только вы умрете, в чате отобразится измерение и координаты места вашей смерти <br/>
-<img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_1.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 33px;" />
+<img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_1.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 33px;" alt="Скриншот — Доп Механики" />
 
 ## Репутация {#3}
 На нашем сервере теперь есть репутация. Вы можете поднимать или понижать репутацию игрокам.
@@ -58,7 +59,7 @@ lastUpdated: true
 Игроки могут визуально скрыть свою броню для себя и других игроков сохраняя защиту.
 Это полезно для того чтобы показывать свой скин не снимая брони = защита + 4 слота инвентаря не занято.
 
-<img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_2.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 178px; height: 181px;" />
+<img src="/WIKI/ML-Plus/Additional-Mechanics/demo_img_1.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 178px; height: 181px;" alt="Скриншот — Доп Механики" />
 
 ```
 /ha toggle
@@ -96,7 +97,7 @@ lastUpdated: true
 :::
 
 ## Узоры и пиглины  {#9}
-Теперь при использовании **золотых** узоров на броне будет работать так-же как и обычная золотая броня. 
+Теперь при использовании **золотых** узоров на броне будет работать также как и обычная золотая броня. 
 > [!WARNING] ВАМ НУЖНО ИСПОЛЬЗОВАТЬ УЗОРЫ НА ПОЛНОМ СЕТЕ БРОНИ А НЕ ТОЛЬКО ОДИН ЭЛЕМЕНТ!
 
 > [!CAUTION] ЕСЛИ ВАС ЗАМЕТИЛ ПИГЛИН БЕЗ БРОНИ С УЗОРОМ ТО НАДЕВ ЕЕ ОНА НЕ СРАБОТАЕТ
@@ -106,14 +107,14 @@ lastUpdated: true
 Вам нужно положить простую книгу в первый слот.
 > [!CAUTION] ПРИ ПЕРЕНОСЕ ВАШ ПРЕДМЕТ ЛОМАЕТСЯ
 
-<img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_3.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 347px; height: 168px;" />
+<img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_3.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 347px; height: 168px;" alt="Скриншот — Доп Механики" />
 
 ## Мяч  {#11}
 > [!WARNING] Перестал работать при переходе 1.21.1
 
 ::: details Описание
 
-В игре теперь присутствует интерактивный мяч <img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_4.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 169px; height: 76px;" />
+В игре теперь присутствует интерактивный мяч <img src="/WIKI/ML-Plus/Additional-Mechanics/demo_img_2.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 169px; height: 76px;" alt="Скриншот — Доп Механики" />
 
 ### Крафт 
 Крафтится из живого иглобрюха  , нажав по нему 8 единицами кожи , после чего он скукожится в форму мяча, который можно подобрать нажав Шифт.
@@ -129,11 +130,11 @@ lastUpdated: true
 /ballskin
 ```
 
-<img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_5.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 124px;" />
+<img src="/WIKI/ML-World/Additional-Mechanics/demo_img_5.png" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 124px;" alt="Скриншот — Доп Механики" />
 
-<img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_6.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" /> <img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_7.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" /> 
+<img src="/WIKI/ML-World/Additional-Mechanics/demo_img_6.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" alt="Скриншот — Доп Механики" /> <img src="/WIKI/ML-World/Additional-Mechanics/demo_img_7.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" alt="Скриншот — Доп Механики" /> 
 
-<img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_8.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" />  <img src="/WIKI/ML-Vanila-2/Additional-Mechanics/demo_img_9.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" /> 
+<img src="/WIKI/ML-World/Additional-Mechanics/demo_img_8.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" alt="Скриншот — Доп Механики" />  <img src="/WIKI/ML-World/Additional-Mechanics/demo_img_9.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 300px; height: 154px;" alt="Скриншот — Доп Механики" /> 
 
 :::
 
@@ -142,7 +143,7 @@ lastUpdated: true
 
 ::: details Описание
 
-При ударе моба (к примеру коровы) ближайшие мобы так-же начнут бегать в разные стороны от игрока в панике.
+При ударе моба (к примеру коровы) ближайшие мобы также начнут бегать в разные стороны от игрока в панике.
 
 https://imgur.com/kBrucfR пример
 :::

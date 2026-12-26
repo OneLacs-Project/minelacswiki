@@ -1,82 +1,90 @@
 <template>
-    <div :class="['minecraft-bottle-container', size]">
-      <!-- Bottle texture as the foreground -->
-      <div
-        class="minecraft-bottle"
-        :style="{ backgroundImage: `url('${texture}')` }"
-      ></div>
-      <!-- Liquid as a separate element behind the bottle -->
-      <div
-        class="liquid"
-        :style="{ backgroundColor: color, clipPath: liquidClipPath }"
-      ></div>
-    </div>
-  </template>
-  
-  <script>
-  export default {
-    props: {
-      color: {
-        type: String,
-        required: true, // HEX color for the liquid
-      },
-      size: {
-        type: String,
-        default: 'medium', // Accepts 'big', 'medium', or 'small'
-        validator: (value) => ['big', 'medium', 'small'].includes(value),
-      },
-      texture: {
-        type: String,
-        default: '/minecraft/items/minecraft_bottle_texture.png', // Path to the bottle image
-      },
-      liquidFill: {
-        type: Number,
-        default: 50, // Percentage of how full the bottle is (0 to 100)
-        validator: (value) => value >= 0 && value <= 100,
-      },
-    },
-    computed: {
-      liquidClipPath() {
-        // Clip the liquid to simulate a filled area (adjust for the bottle's shape)
-        return `inset(${100 - this.liquidFill}% 25% 12.5% 31.4%)`;
-      },
-    },
-  };
-  </script>
-  
-  <style scoped>
-  /* Container for better positioning */
-  .minecraft-bottle-container {
-    position: relative;
-    display: inline-block;
-    width: 128px; /* Match the image's native width */
-    height: 128px; /* Match the image's native height */
-    overflow: hidden; /* Ensure nothing spills outside */
+  <div
+    :class="['minecraft-bottle-container', size]"
+    role="img"
+    :aria-label="label || 'Бутылка напитка'"
+  >
+    <div
+      class="minecraft-bottle"
+      :style="{ backgroundImage: `url('${resolvedTexture}')` }"
+    ></div>
+    <div
+      class="liquid"
+      :style="{ backgroundColor: color, clipPath: liquidClipPath }"
+    ></div>
+  </div>
+</template>
+
+<script setup lang="ts">
+import { computed } from 'vue'
+import { withBase } from 'vitepress'
+
+const props = withDefaults(
+  defineProps<{
+    color: string
+    size?: 'big' | 'medium' | 'small'
+    texture?: string
+    liquidFill?: number
+    label?: string
+  }>(),
+  {
+    size: 'medium',
+    texture: '/minecraft/items/minecraft_bottle_texture.png',
+    liquidFill: 50,
+    label: '',
   }
-  
-  /* Bottle texture in the foreground */
-  .minecraft-bottle {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-repeat: no-repeat;
-    background-size: 100% 100%; /* Scale to fit container */
-    z-index: 2; /* Place it above the liquid */
-  }
-  
-  /* Liquid positioned behind the bottle */
-  .minecraft-bottle-container .liquid {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: inherit;
-    z-index: 1; /* Place it behind the bottle */
-    clip-path: inset(50% 0 0 0); /* Default clip for 50% fill */
-    transition: clip-path 0.3s ease; /* Smooth transition for fill changes */
-  }
-  </style>
-  
+)
+
+const resolvedTexture = computed(() =>
+  props.texture.startsWith('/') ? withBase(props.texture) : props.texture
+)
+
+const clampedFill = computed(() => Math.min(100, Math.max(0, props.liquidFill)))
+
+const liquidClipPath = computed(
+  () => `inset(${100 - clampedFill.value}% 25% 12.5% 31.4%)`
+)
+</script>
+
+<style scoped>
+.minecraft-bottle-container {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+}
+
+.minecraft-bottle-container.small {
+  width: 64px;
+  height: 64px;
+}
+
+.minecraft-bottle-container.medium {
+  width: 128px;
+  height: 128px;
+}
+
+.minecraft-bottle-container.big {
+  width: 160px;
+  height: 160px;
+}
+
+.minecraft-bottle {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  image-rendering: pixelated;
+  z-index: 2;
+}
+
+.minecraft-bottle-container .liquid {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  transition: clip-path 0.3s ease;
+}
+</style>

@@ -1,14 +1,15 @@
 ---
 outline: deep
 lastUpdated: true
+description: "🖌️ Мап Арты — Архив сезонов MineLacs Wiki. Для создания Мап-Артов на сервере присутствует плагин ImageFrame"
 ---
 
-<Pill name="ML Ванила" link="/wiki/archive/ml-vanila" icon="solar:archive-bold-duotone" color="#868dcc" /> <br/>
+<Pill name="ML Ванила" link="/wiki/archive/ml-vanila" icon="solar:archive-bold-duotone" color="#ff9f2e" /> <br/>
 
  
-# 🖌️ Мап Арты
+# <iconify-icon icon="solar:palette-bold-duotone" aria-hidden="true" style="margin-right:0.25rem;color:#ff9f2e;vertical-align:-0.12em"></iconify-icon> Мап Арты
 ## Плагин
-Для создания Мап-Артов на сервере присутствует плагин ImageFrame <img src="/minecraft/icons/imageFramePluginIcon.png" style="display: inline; margin: 0 2px; vertical-align: middle; width: 26px; height: 26px" />
+Для создания Мап-Артов на сервере присутствует плагин ImageFrame <img src="/minecraft/icons/imageFramePluginIcon.png" style="display: inline; margin: 0 2px; vertical-align: middle; width: 26px; height: 26px" alt="🖌️ Мап Арты" />
 
 <Links :items="[
     { 

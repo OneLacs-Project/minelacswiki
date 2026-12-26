@@ -2,10 +2,11 @@
 # ![mnlogo](./imgs/minenetLOGO.png)
 outline: deep
 lastUpdated: false
+description: "❓ Как зайти? — MineLacs Wiki. - Присутствовать на нашем Дискорд Сервере"
 ---
-# ❓ Как зайти?
+# <iconify-icon icon="solar:question-circle-bold-duotone" aria-hidden="true" style="margin-right:0.25rem;color:#ff9f2e;vertical-align:-0.12em"></iconify-icon> Как зайти?
 ## Требования 
-- Присустсвовать на нашем [**Дискорд Сервере**](https://discord.com/invite/6u47fz6dCP)
+- Присутствовать на нашем [**Дискорд Сервере**](https://discord.com/invite/6u47fz6dCP)
 - Зайти на сервер и получить 4-х значный код `????`
 - Отправить боту код для авторизации в дискорде
 - Играть
@@ -14,9 +15,9 @@ lastUpdated: false
 
 Чтобы авторизоваться вам нужно зайти на [**Дискорд Сервер**](https://discord.com/invite/6u47fz6dCP)
 
-Далее вы можете найти айпи сервера в канале новостей или в одном из каналов открывшейся вам категории. Там так-же можно найти версию игры, ссылку на сборку (если она требуется) и другие требования сервера.
-<!-- ![](/minenetLOGO.png) -->
+Далее вы можете найти айпи сервера в канале новостей или в одном из каналов открывшейся вам категории. Там также можно найти версию игры, ссылку на сборку (если она требуется) и другие требования сервера.
+<!-- ![Логотип — ❓ Как зайти?](/minenetLOGO.png) -->
 Заходите, вам высвечивается четырехзначный код. 
-Вам нужно его отправить в личные сообщения бота -><img src="/minenetLOGO.png" style="display: inline; margin: 0 10px; vertical-align: middle;" />**MineNet#4774**  <br/>
+Вам нужно его отправить в личные сообщения бота <span class="discord-bot-badge" title="Бот авторизации в Discord"><span class="discord-bot-dot" aria-hidden="true"></span><span>MineNet#4774</span><span class="discord-bot-tag">БОТ</span></span><br/>
 **После того как бот подтвердил привязку вы можете заходить и играть!**
  

@@ -1,9 +1,10 @@
 ---
 outline: 3
+description: "👥 5. Взаимодействия Игроков — Правила сервера MineLacs. Запрещена любая порча чужого имущества. К гриферству относится: разрушение построек, воровство из…"
 ---
-<Pill name="📜 Термины" link="../terms" color="#868dcc"  />
+<Pill name="Термины" icon="solar:book-bookmark-bold-duotone" link="../terms" color="#ff9f2e"  />
 
-# 👥 5. Взаемодействия Игроков
+# <iconify-icon icon="solar:users-group-two-rounded-bold-duotone" aria-hidden="true" style="margin-right:0.25rem;color:#ff9f2e;vertical-align:-0.12em"></iconify-icon> 5. Взаимодействия Игроков
 
 #### `5.1` ГРИФЕРСТВО И КРАЖА.
 Запрещена любая порча чужого имущества.<br> К гриферству относится: разрушение построек, воровство из любых контейнеров, убийство питомцев/скота, заливание территорий и намеренный подрыв мобов у чужой базы.
@@ -13,4 +14,4 @@ outline: 3
 Запрещено целенаправленно создавать дискомфорт:<br> блокировать проход, толкать с высоты, присваивать вещи убитого игрока без его разрешения и приводить рейды на чужую территорию.
 
 
-<Pill name="📜 Термины" link="../terms" color="#868dcc"  />
+<Pill name="Термины" icon="solar:book-bookmark-bold-duotone" link="../terms" color="#ff9f2e"  />

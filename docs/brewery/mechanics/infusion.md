@@ -1,6 +1,7 @@
 ---
 title: Настойка
 outline: 3
+description: "Настойка — Руководство Brewery на MineLacs. Для настойки напитков необходим один из трёх видов бочек."
 ---
 
 # Настойка <br/> <span style="color: gray;"><sup> Укрепляем временем </sup></span>
@@ -11,13 +12,13 @@ outline: 3
 ## Виды бочек
 ### Обычная
 
-<img src="/BREWERY/Mechanics/Infusion/regular-1.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 340px; height: auto;" /><img src="/BREWERY/Mechanics/Infusion/regular-2.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 340px; height: auto;" />
+<img src="/BREWERY/Mechanics/Infusion/regular-1.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 340px; height: auto;" alt="Иллюстрация Brewery — Настойка" /><img src="/BREWERY/Mechanics/Infusion/regular-2.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 340px; height: auto;" alt="Иллюстрация Brewery — Настойка" />
 
 Обычная бочка тоже может использоваться для настойки и имеет 6 слотов для этого
 
 ### Средняя бочка
 
-<img src="/BREWERY/Mechanics/Infusion/medium-1.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 340px; height: auto;" /><img src="/BREWERY/Mechanics/Infusion/medium-2.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 340px; height: auto;" />
+<img src="/BREWERY/Mechanics/Infusion/medium-1.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 340px; height: auto;" alt="Иллюстрация Brewery — Настойка" /><img src="/BREWERY/Mechanics/Infusion/medium-2.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 340px; height: auto;" alt="Иллюстрация Brewery — Настойка" />
 
 Имеет 18 слотов 
 
@@ -26,7 +27,7 @@ outline: 3
 
 ### Большая бочка
 
-<img src="/BREWERY/Mechanics/Infusion/large-1.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 340px; height: auto;" /><img src="/BREWERY/Mechanics/Infusion/large-2.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 340px; height: auto;" />
+<img src="/BREWERY/Mechanics/Infusion/large-1.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 340px; height: auto;" alt="Иллюстрация Brewery — Настойка" /><img src="/BREWERY/Mechanics/Infusion/large-2.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 340px; height: auto;" alt="Иллюстрация Brewery — Настойка" />
 
 Имеет  27 слотов 
 

@@ -1,12 +1,13 @@
 ---
 outline: [2,3]
 lastUpdated: false
+description: "📦 Сборка — Архив сезонов MineLacs Wiki. Ссылка на скачивание: Сборка"
 ---
 
-<Pill name="ML Create & Magic" link="/wiki/archive/ml-createmagic" icon="solar:archive-bold-duotone" color="#868dcc"  /> <br/>
+<Pill name="ML Create & Magic" link="/wiki/archive/ml-createmagic" icon="solar:archive-bold-duotone" color="#ff9f2e"  /> <br/>
 
  
-# 📦 Сборка 
+# <iconify-icon icon="solar:box-bold-duotone" aria-hidden="true" style="margin-right:0.25rem;color:#ff9f2e;vertical-align:-0.12em"></iconify-icon> Сборка 
 
 **Версия игры: <Badge type="info" text="1.20.1" />** 
 

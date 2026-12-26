@@ -1,14 +1,16 @@
+---
+description: "Вступление — Правила сервера MineLacs. В этой части MineLacs Wiki обусловлены правила, касающиеся исключительно сервера в Minecraft."
+---
 
-# Вступление 
+# Вступление
 
+В этой части <Pill name="MineLacs Wiki" link="/" image="/mlwiki-logo.png" color="#ff9f2e" /> обусловлены правила, касающиеся исключительно сервера в Minecraft.
 
-В этой части <Pill name="MineLacs Wiki" link="/" image="/mlwiki-logo.png" color="#868dcc"  /> обусловлены правила, касающиеся исключительно сервера в Minecraft.
-
-> [!INFO]Для всех сезонов - правила универсальны, если не указано иначе.
+> [!NOTE] Для всех сезонов - правила универсальны, если не указано иначе.
 
 > [!TIP] Изменения 07.05.2026
 > Состоялось обновление правил, которые вступают в силу `07.05.2026`
-> 
+>
 > Изменения:<br/>
 > Переформатирование правил и добавление 7 и 8 категории
 
@@ -16,61 +18,69 @@
     {
       name: 'Базовые термины',
       link: 'terms',
-      icon: 'fluent-emoji:pushpin',
+      icon: 'solar:pin-bold-duotone',
+      color: '#ff9f2e',
       desc: 'ОБНОВЛЕНО'
     },
 ]"/>
 
-
-:::: tabs 
+:::: tabs
 === Основные
-<links :items="[
+<Links :items="[
     {
       name: '1. Основа',
       link: 'categories/1-general',
-      icon: 'fluent-emoji:classical-building',
+      icon: 'solar:buildings-2-bold-duotone',
+      color: '#ff9f2e',
       desc: 'ОБНОВЛЕНО'
     },
     {
       name: '2. Общение',
       link: 'categories/2-communication',
-      icon: 'fluent-emoji:left-speech-bubble',
+      icon: 'solar:chat-round-line-bold-duotone',
+      color: '#ff9f2e',
       desc: 'ОБНОВЛЕНО'
     },
     {
       name: '3. Безопасность',
       link: 'categories/3-safety',
-      icon: 'fluent-emoji:link',
+      icon: 'solar:shield-check-bold-duotone',
+      color: '#ff9f2e',
       desc: 'ОБНОВЛЕНО'
     },
     {
       name: '4. Игровой Процесс',
       link: 'categories/4-gameplay',
-      icon: 'fluent-emoji:hammer-and-wrench',
+      icon: 'solar:gamepad-bold-duotone',
+      color: '#ff9f2e',
       desc: 'ОБНОВЛЕНО'
     },
     {
-      name: '5. Взаемодействия Игроков',
+      name: '5. Взаимодействия Игроков',
       link: 'categories/5-interactions',
-      icon: 'fluent-emoji:busts-in-silhouette',
+      icon: 'solar:users-group-two-rounded-bold-duotone',
+      color: '#ff9f2e',
       desc: 'ОБНОВЛЕНО'
     },
     {
       name: '6. Территории',
       link: 'categories/6-territories',
-      icon: 'fluent-emoji:world-map',
+      icon: 'solar:map-point-bold-duotone',
+      color: '#ff9f2e',
       desc: 'ОБНОВЛЕНО'
     },
     {
       name: '7. Экономика',
       link: 'categories/7-economy',
-      icon: 'fluent-emoji:gem-stone',
+      icon: 'solar:diamond-bold-duotone',
+      color: '#ff9f2e',
       desc: 'НОВОЕ'
-    }, 
+    },
     {
       name: '8. Социальные Структуры',
       link: 'categories/8-everything-else',
-      icon: 'fluent-emoji:balance-scale',
+      icon: 'solar:scale-bold-duotone',
+      color: '#ff9f2e',
       desc: 'НОВОЕ'
     },
 ]"/>
@@ -79,26 +89,11 @@
     {
       name: 'Запрещенные модификации',
       link: 'other/prohibited-mods',
-      icon: 'fluent-emoji:prohibited',
+      icon: 'solar:forbidden-circle-bold-duotone',
+      color: '#ff9f2e',
     },
-    // {
-    //   name: 'Судебный процесс',
-    //   link: 'other/judicial-process',
-    //   icon: 'fluent-emoji:man-judge',
-    // },
-    // {
-    //   name: 'Градострой',
-    //   link: 'other/town-development',
-    //   icon: 'fluent-emoji:building-construction',
-    // },
-    // {
-    //   name: 'ПБД',
-    //   link: 'other/warfare',
-    //   icon: 'fluent-emoji:crossed-swords',
-    // },
 ]"/>
-:::: 
+::::
 
-
-> [!WARNING] Администрация 
+> [!WARNING] Администрация
 > оставляет за собой право ***добавлять, редактировать, и удалять*** правила без оповещения.

@@ -1,9 +1,10 @@
 ---
 outline: deep
 lastUpdated: true
+description: "Пластинки — Архив сезонов MineLacs Wiki. На нашем сервере можно слушать любую музыку через пластинки используя плагин"
 ---
 
-<Pill name="ML Ванила" link="/wiki/archive/ml-vanila" icon="solar:archive-bold-duotone" color="#868dcc" /> <br/>
+<Pill name="ML Ванила" link="/wiki/archive/ml-vanila" icon="solar:archive-bold-duotone" color="#ff9f2e" /> <br/>
 
  
 # Пластинки
@@ -12,7 +13,7 @@ lastUpdated: true
 
 ## Использование
 **Вам нужно [назначить](#assign) песню/аудио на любую пластинку в руке**
-**Держа пластинку в руке вы так-же можете [стереть](#erase) песню и вернуть ее в обычное состояние**
+**Держа пластинку в руке вы также можете [стереть](#erase) песню и вернуть ее в обычное состояние**
 
 ## Назначение песни {#assign}
 

@@ -1,141 +1,178 @@
-import { defineConfig } from 'vitepress';
-import { wikiSidebar } from './wikiSidebar.mts';
-import { rulesSidebar } from './rulesSidebar.mts';
-import { brewerySidebar } from './brewerySidebar.mts';
-// import '@theojs/lumen/theme'
-
-// import {defineConfig} from '@lando/vitepress-theme-default-plus/config';
-
-import { figure } from '@mdit/plugin-figure';
-import { format } from 'timeago.js';
-
+import { defineConfig, type HeadConfig } from 'vitepress'
+import { wikiSidebar } from './wikiSidebar.mts'
+import { rulesSidebar } from './rulesSidebar.mts'
+import { brewerySidebar } from './brewerySidebar.mts'
+import { figure } from '@mdit/plugin-figure'
 import { tabsMarkdownPlugin } from 'vitepress-plugin-tabs'
 
+const SITE_URL = 'https://wiki.minelacs.online'
 
-
-// import {defineConfig} from '@lando/vitepress-theme-default-plus/config';
-// import tabsMarkdownPlugin from '@lando/vitepress-theme-default-plus/';
-
-// https://vitepress.dev/reference/site-config 
+// https://vitepress.dev/reference/site-config
 export default defineConfig({
-
-  title: "MineLacs Wiki",
-  description: "Вики сервера MineLacs",
+  title: 'MineLacs Wiki',
+  description: 'Официальная вики Minecraft-проекта MineLacs: гайды, сезоны, архив, правила и Brewery.',
   lang: 'ru',
-  base: '/', 
+  base: '/',
+  cleanUrls: true,
+  lastUpdated: true,
+  appearance: 'force-dark',
+  srcExclude: ['_shared/**'],
+
+  sitemap: {
+    hostname: SITE_URL,
+  },
+
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/mlwiki-logo.svg' }],
     ['link', { rel: 'icon', type: 'image/png', href: '/mlwiki-logo.png' }],
-    ['link', { rel: 'icon', href: '/base/favicon.ico' }],
-    ['script', { src: 'https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js' }]
+    ['link', { rel: 'icon', href: '/favicon.ico' }],
+    ['meta', { name: 'theme-color', content: '#ff6c00' }],
+    ['meta', { property: 'og:site_name', content: 'MineLacs Wiki' }],
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:locale', content: 'ru_RU' }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
   ],
-  cleanUrls: true,
 
-  
-  
-  markdown: {
-    config: (md) => { 
-      md.use(figure, { figcaption: 'alt', copyAttrs: '^class$', lazy: false }),
-      md.use(tabsMarkdownPlugin)
+  transformHead({ pageData }) {
+    const rel = pageData.relativePath
+    const cleanPath = rel
+      .replace(/(?:^|\/)index\.md$/, '')
+      .replace(/\.md$/, '')
+    const canonicalUrl = cleanPath ? `${SITE_URL}/${cleanPath}` : `${SITE_URL}/`
+    const pageTitle = pageData.frontmatter?.title || pageData.title || 'MineLacs Wiki'
+    const pageDesc =
+      pageData.frontmatter?.description ||
+      pageData.description ||
+      'Официальная вики Minecraft-проекта MineLacs.'
+
+    let ogImage = `${SITE_URL}/og/default.png`
+    if (rel.startsWith('rules/')) {
+      ogImage = `${SITE_URL}/og/rules.png`
+    } else if (rel.startsWith('brewery/')) {
+      ogImage = `${SITE_URL}/og/brewery.png`
+    } else if (rel.startsWith('wiki/season/ml-createaero-2')) {
+      ogImage = `${SITE_URL}/og/createaero-2.png`
+    } else if (rel.startsWith('wiki/')) {
+      ogImage = `${SITE_URL}/og/wiki.png`
     }
 
-    // image: {
-    //   // image lazy loading is disabled by default
-    //   lazyLoading: false
-    // }
+    const tags: HeadConfig[] = [
+      ['link', { rel: 'canonical', href: canonicalUrl }],
+      ['meta', { property: 'og:url', content: canonicalUrl }],
+      ['meta', { property: 'og:title', content: pageTitle }],
+      ['meta', { property: 'og:description', content: pageDesc }],
+      ['meta', { property: 'og:image', content: ogImage }],
+      ['meta', { property: 'og:image:width', content: '1200' }],
+      ['meta', { property: 'og:image:height', content: '630' }],
+      ['meta', { name: 'twitter:image', content: ogImage }],
+    ]
+    return tags
   },
 
-  
-  
-  ignoreDeadLinks: true,
-  
-  appearance: 'force-dark',
+  vite: {
+    build: {
+      chunkSizeWarningLimit: 1200,
+    },
+  },
+
+  vue: {
+    template: {
+      compilerOptions: {
+        isCustomElement: (tag) => tag === 'iconify-icon',
+      },
+    },
+  },
+
+  markdown: {
+    codeCopyButtonTitle: 'Скопировать код',
+    image: {
+      lazyLoading: true,
+    },
+    config: (md) => {
+      md.use(figure, { figcaption: 'alt', copyAttrs: '^class$', lazy: true })
+      md.use(tabsMarkdownPlugin)
+    },
+  },
 
   themeConfig: {
-    // sitetitle: "MineLacs Wiki",
-    // contributors: false,
-    
-    logo:'/mlwiki-logo.svg',
+    logo: '/mlwiki-logo.svg',
 
     search: {
       provider: 'local',
       options: {
         miniSearch: {
-          /**
-           * @type {Pick<import('minisearch').Options, 'extractField' | 'tokenize' | 'processTerm'>}
-           */
-          options: {
-            /* ... */
-            
-          },
-          /**
-           * @type {import('minisearch').SearchOptions}
-           * @default
-           * { fuzzy: 0.2, prefix: true, boost: { title: 4, text: 2, titles: 1 } }
-           */
           searchOptions: {
-            /* ... */
-            // prefix: false,
             fuzzy: 0.2,
-            
-          }
-        }
-      }
+          },
+        },
+        translations: {
+          button: {
+            buttonText: 'Поиск',
+            buttonAriaLabel: 'Поиск',
+          },
+          modal: {
+            displayDetails: 'Показать подробный список',
+            resetButtonTitle: 'Сбросить поиск',
+            backButtonTitle: 'Закрыть поиск',
+            noResultsText: 'Ничего не найдено по запросу',
+            footer: {
+              selectText: 'выбрать',
+              selectKeyAriaLabel: 'Enter',
+              navigateText: 'перейти',
+              navigateUpKeyAriaLabel: 'стрелка вверх',
+              navigateDownKeyAriaLabel: 'стрелка вниз',
+              closeText: 'закрыть',
+              closeKeyAriaLabel: 'Escape',
+            },
+          },
+        },
+      },
     },
-
-
-
-    // https://vitepress.dev/reference/default-theme-config
 
     outline: { label: 'Содержание страницы' },
 
     docFooter: {
       prev: 'Предыдущая страница',
-      next: 'Следующая страница'
+      next: 'Следующая страница',
     },
 
     lastUpdated: {
-      formatOptions: { dateStyle: 'short', forceLocale: true},
-      text: 'Обновлено'
+      formatOptions: { dateStyle: 'short', forceLocale: true },
+      text: 'Обновлено',
     },
 
-
+    sidebarMenuLabel: 'Меню',
+    returnToTopLabel: 'Вернуться к началу',
     darkModeSwitchLabel: 'Оформление',
     lightModeSwitchTitle: 'Переключить на светлую тему',
     darkModeSwitchTitle: 'Переключить на тёмную тему',
-    sidebarMenuLabel: 'Меню',
-    returnToTopLabel: 'Вернуться к началу',
+    langMenuLabel: 'Сменить язык',
+    skipToContentLabel: 'Перейти к содержимому',
 
     nav: [
       { text: 'Главная', link: '/' },
-      { text: 'Вики', link: '/wiki/how-to-join', activeMatch: '/wiki/'},
-      { text: 'Правила', link: '/rules/', activeMatch: '/rules/'},
-      { text: 'Наши ссылки', activeMatch: '/wiki/about-us/project', items: [
-          { text: 'Discord', link: 'https://discord.gg/6u47fz6dCP'},
-          { text: 'Telegram', link: 'https://t.me/minelacs'},
-          { text: 'YouTube', link: 'https://www.youtube.com/@MineLacs'},
-          { text: 'Сайт', link: 'https://minelacs.online/'}
-        ]
-      }
+      { text: 'Вики', link: '/wiki/how-to-join', activeMatch: '/wiki/' },
+      { text: 'Правила', link: '/rules/', activeMatch: '/rules/' },
+      { text: 'Наш сайт', link: 'https://minelacs.online/' },
     ],
 
-    sidebar: { 
-          ...wikiSidebar.themeConfig.sidebar,
-          ...rulesSidebar.themeConfig.sidebar,
-          ...brewerySidebar.themeConfig.sidebar,
-          
-        },
+    sidebar: {
+      ...wikiSidebar,
+      ...rulesSidebar,
+      ...brewerySidebar,
+    },
 
     socialLinks: [
-      { icon: 'discord', link: 'https://discord.gg/6u47fz6dCP' },
-      { icon: 'github', link: 'https://github.com/OneLacs-Project/minelacswiki' }
+      { icon: 'discord', link: 'https://discord.gg/6u47fz6dCP', ariaLabel: 'Discord' },
+      { icon: 'telegram', link: 'https://t.me/minelacs', ariaLabel: 'Telegram' },
+      { icon: 'youtube', link: 'https://www.youtube.com/@MineLacs', ariaLabel: 'YouTube' },
+      { icon: 'github', link: 'https://github.com/OneLacs-Project/minelacswiki', ariaLabel: 'GitHub' },
     ],
 
     footer: {
       message:
         'Not an official Minecraft product. We are in no way affiliated with or endorsed by Mojang Synergies AB, Microsoft Corporation or other rightsholders.',
-      copyright:
-        '© 2023-2025 MineLacs. Все права защищены.'
-    }
-  }
+      copyright: '© 2023-2026 MineLacs. Все права защищены.',
+    },
+  },
 })

@@ -1,16 +1,17 @@
 ---
 outline: deep
 lastUpdated: true
+description: "✨ Хайлайты — Архив сезонов MineLacs Wiki. link: '/wiki/play/play23',"
 ---
 
-<Pill name="ML Create" link="/wiki/archive/ml-create" icon="solar:archive-bold-duotone" color="#868dcc" /> <br/>
+<Pill name="ML Create" link="/wiki/archive/ml-create" icon="solar:archive-bold-duotone" color="#ff9f2e" /> <br/>
 
  
-# ✨ Хайлайты
+# <iconify-icon icon="solar:stars-bold-duotone" aria-hidden="true" style="margin-right:0.25rem;color:#ff9f2e;vertical-align:-0.12em"></iconify-icon> Хайлайты
 
 ## PLAY 2023
 
-![](/WIKI/ML-Create/Highlights/demo_img_1.webp)
+![Скриншот — ✨ Хайлайты](/WIKI/Play/Play2023/demo_img_1.webp)
 
 <Links :items="[
     { 

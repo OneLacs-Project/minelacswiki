@@ -2,6 +2,7 @@
 lastUpdated: false
 aside: false
 layout: doc
+description: "Team — MineLacs Wiki. Подробная информация, гайды и материалы сообщества MineLacs."
 ---
 
 <script setup>
@@ -46,20 +47,9 @@ layout: doc
       ]
     },
     {
-      avatar: 'https://api.mineatar.io/face/45e529c8-4a8e-44eb-b02c-5b99e41a9d1c?scale=96',
-      name: 'qywyx',
-      title: 'Хелпер',
-      links: [
-        { icon: 'discord', link: 'https://discord.com/users/780060596456390706' }
-      ]
-    },
-  ]
-
-  const beta_testers = [
-    {
       avatar: 'https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=96',
       name: 'DVD314',
-      title: 'Бета-тестер',
+      title: 'Хелпер',
       links: [
         { icon: 'discord', link: 'https://discord.com/users/506820120694358036' }
       ]
@@ -83,24 +73,17 @@ layout: doc
   </VPTeamPageTitle>
   <VPTeamMembers size="medium" :members="admins" />
 <br/>
-<center>
+<div class="vp-center">
 
-# Модерация
-</center>
+## Модерация
+</div>
 <VPTeamMembers size="medium" :members="moderators" />
 <br/>
-<center>
+<div class="vp-center">
 
-# Бета-тестеры 
-
-<VPTeamMembers size="small" :members="beta_testers" />
-</center>
-<br/>
-<center>
-
-# Другие
+## Другие
 <VPTeamMembers size="small" :members="other" />
-</center>
+</div>
 </VPTeamPage>
 
 

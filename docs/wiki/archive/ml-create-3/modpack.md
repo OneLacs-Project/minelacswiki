@@ -1,11 +1,12 @@
 ---
 outline: [2,3]
 lastUpdated: false
+description: "📦 Сборка — Архив сезонов MineLacs Wiki. link: 'https://github.com/OneLacs-Project/minelacspages/releases/download/MineLacsCreatev101/MineLacs.Create+.mrpack',"
 ---
 
-<Pill name="ML Create 3" link="/wiki/archive/ml-create-3" icon="solar:archive-bold-duotone" color="#868dcc"  /><br/>
+<Pill name="ML Create 3" link="/wiki/archive/ml-create-3" icon="solar:archive-bold-duotone" color="#ff9f2e"  /><br/>
 
-# 📦 Сборка 
+# <iconify-icon icon="solar:box-bold-duotone" aria-hidden="true" style="margin-right:0.25rem;color:#ff9f2e;vertical-align:-0.12em"></iconify-icon> Сборка 
 
 **Версия игры: <Badge type="info" text="1.20.1" />** 
 
@@ -50,9 +51,9 @@ lastUpdated: false
 <span style="color: green;">+ добавлен</span> <Pill name="Create: Cardboard Things" link="https://www.curseforge.com/minecraft/mc-mods/create-cardboard-things" image="https://media.forgecdn.net/avatars/thumbnails/1278/809/64/64/638831745293817584.png" /> <br/>
 <span style="color: green;">+ добавлен</span> <Pill name="Cuffed" link="https://www.curseforge.com/minecraft/mc-mods/cuffed" image="https://media.forgecdn.net/avatars/thumbnails/861/843/64/64/638269835732271886.png" /> <br/>
 <span style="color: green;">+ добавлен</span> <Pill name="Endless Biomes" link="https://modrinth.com/mod/endless-biomes" image="https://cdn.modrinth.com/data/pzR01ieE/f49eb4b8d05e74a322738f2980aa2aff6d649279_96.webp" /> <br/>
-Идея от druidselian <img src="https://api.mineatar.io/face/97fdfbf9-1bc7-4c8c-b443-6f98cf1f8ddb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />:<br>
+Идея от druidselian <img src="https://api.mineatar.io/face/97fdfbf9-1bc7-4c8c-b443-6f98cf1f8ddb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />:<br>
 <span style="color: green;">+ добавлен</span> <Pill name="Customizable Player Models" link="https://www.curseforge.com/minecraft/mc-mods/custom-player-models" image="https://media.forgecdn.net/avatars/thumbnails/345/676/64/64/637493525593605940.png" /> <br/>
-Идея от hanja7 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
+Идея от hanja7 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
 :<br>
 <span style="color: green;">+ добавлен</span> <Pill name="Macaw's Doors" link="https://www.curseforge.com/minecraft/mc-mods/macaws-doors" image="https://media.forgecdn.net/avatars/thumbnails/303/442/64/64/637372493411502504.jpeg" /> <br/>
 <span style="color: green;">+ добавлен</span> <Pill name="Macaw's Trapdoors" link="https://www.curseforge.com/minecraft/mc-mods/macaws-trapdoors" image="https://media.forgecdn.net/avatars/thumbnails/292/157/64/64/637324647329746340.jpeg" /> <br/>
@@ -217,7 +218,7 @@ lastUpdated: false
 
 > [!WARNING] Сборка сервера не поддерживает Optifine 
 
-> [!DANGER] Не обновляйте моды сборки. Игра крашнет или вы не сможете зайти на сервер.
+> [!CAUTION] Не обновляйте моды сборки. Игра крашнет или вы не сможете зайти на сервер.
 
 
 
@@ -478,14 +479,14 @@ lastUpdated: false
 ###### <!-- Функции -->
 === Функции 
 <!-- Тут крч таблица и вставлено 3 отдельных BoxCube и так как они должны быть в 1 строке оно так выглядит страшно ункпунк -->
-|<Pill name="Etched Гайд" link="/wiki/season/ml-create-3/etched" image="https://media.forgecdn.net/avatars/thumbnails/939/472/64/64/638419301379970746.png" color="#868dcc"  />| <Pill name="ParCool! Гайд" link="/wiki/season/ml-create-3/parcool" image="https://media.forgecdn.net/avatars/thumbnails/944/831/64/64/638429142781134750.png" color="#868dcc"  />|||
+|<Pill name="Etched Гайд" link="/wiki/archive/ml-create-3/etched" image="https://media.forgecdn.net/avatars/thumbnails/939/472/64/64/638419301379970746.png" color="#ff9f2e"  />| <Pill name="ParCool! Гайд" link="/wiki/archive/ml-create-3/parcool" image="https://media.forgecdn.net/avatars/thumbnails/944/831/64/64/638429142781134750.png" color="#ff9f2e"  />|||
 |:-:|:-:|:-:|:-:|
 |<BoxCube :items="[{name: 'Etched',link: 'https://www.curseforge.com/minecraft/mc-mods/etched', image: 'https://media.forgecdn.net/avatars/thumbnails/939/472/64/64/638419301379970746.png',},]"/>|<BoxCube :items="[{name: 'ParCool!',link: 'https://www.curseforge.com/minecraft/mc-mods/parcool', image: 'https://media.forgecdn.net/avatars/thumbnails/944/831/64/64/638429142781134750.png',},]"/>|<BoxCube :items="[{ name: 'Exposure', link: 'https://www.curseforge.com/minecraft/mc-mods/exposure', image: 'https://media.forgecdn.net/avatars/thumbnails/1029/426/256/256/638551434733696364_animated.gif', },]"/>|<BoxCube :items="[{ name: 'Cosmetic Armor Reworked', link: 'https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked', image: 'https://media.forgecdn.net/avatars/thumbnails/27/600/64/64/635812915333870435.png', },]"/>|
 ||||
 
 ###### <!-- Анимации -->
 === Анимации 
-<Pill name="ParCool! Гайд" link="/wiki/season/ml-create-3/parcool" image="https://media.forgecdn.net/avatars/thumbnails/944/831/64/64/638429142781134750.png" color="#868dcc"  /><br/>
+<Pill name="ParCool! Гайд" link="/wiki/archive/ml-create-3/parcool" image="https://media.forgecdn.net/avatars/thumbnails/944/831/64/64/638429142781134750.png" color="#ff9f2e"  /><br/>
 <BoxCube :items="[
     {
       name: 'Better Combat',

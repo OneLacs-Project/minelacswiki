@@ -2,9 +2,10 @@
 outline: deep
 lastUpdated: true
 title: ML Ванила
+description: "ML Ванила — Архив сезонов MineLacs Wiki. Сезон ванильного выживания без модов с плюшками от плагинов."
 ---
 
-# <iconify-icon icon="solar:archive-bold-duotone" style="margin-bottom:-0.3rem;margin-right:0.10rem;margin:center;color: #868dcc" ></iconify-icon> ML Ванила <br/> <span style="color: gray;"><sup> Всё новое - хорошо забытое старое </sup></span>
+# <iconify-icon aria-hidden="true" icon="solar:archive-bold-duotone" style="margin-bottom:-0.3rem; margin-right:0.10rem; color: #ff9f2e" ></iconify-icon> ML Ванила <br/> <span style="color: gray;"><sup> Всё новое - хорошо забытое старое </sup></span>
 
 **<span style="color: gray;">Версия Игры:</span> 1.20.1**<br/>
 **<span style="color: gray;">Статус:</span> Завершен**<br/><span style="color: gray;"><sub>09.02.2024 - 10.05.2024</sub></span><br/>
@@ -21,25 +22,25 @@ title: ML Ванила
         name: 'FlectoneChat', 
         link: 'ml-vanila/flectone-chat', 
         icon: 'solar:chat-round-dots-bold-duotone',
-        color: '#868dcc'
+        color: '#ff9f2e'
     },
     { 
         name: 'Пластинки', 
         link: 'ml-vanila/music-discs', 
         icon: 'solar:music-note-bold-duotone',
-        color: '#868dcc'
+        color: '#ff9f2e'
     },
     { 
         name: 'Мап Арты', 
         link: 'ml-vanila/map-arts', 
         icon: 'solar:paint-roller-bold-duotone',
-        color: '#868dcc'
+        color: '#ff9f2e'
     },
     { 
         name: 'Поделится ресурспаком', 
         link: 'ml-vanila/share-resourcepack', 
         icon: 'solar:archive-up-bold-duotone',
-        color: '#868dcc'
+        color: '#ff9f2e'
     },
   ]"
 />
@@ -72,46 +73,46 @@ title: ML Ванила
 `7 Апреля:` **Вышло микро-обновление которое принесло:** 4 Новых рецепта напитков Brewery и был русифицирован плагин для модерации сервера CoreProtect.
 ::: 
 ::: details Май 2024
-`10 Мая:` Администратор сервера **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" /> объявил о заморозке сервера `19 Мая` на неопределенный срок. Сервер будет не активен. Существует вероятность что начнется новый сезон
+`10 Мая:` Администратор сервера **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> объявил о заморозке сервера `19 Мая` на неопределенный срок. Сервер будет не активен. Существует вероятность что начнется новый сезон
 
 **<span style="color: red;">`19 Мая:` Сервер был выключен, сезон заморожен окончен.</span>**
 ::: 
 
 ## Участники
 Суммарное количество: `36`
-- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- **<span style="color: orange;">GreatShow6102</span>** <img src="https://api.mineatar.io/face/ceb1b631-d2ff-4166-8458-e4c8498e1248?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- Kosinys <img src="https://api.mineatar.io/face/58650faf-08ae-438a-a1ce-ec99ba38c4e6?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- b_r_u_h_ <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- Akira523 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- m1chigang <img src="https://api.mineatar.io/face/566bac65-6941-4454-9d50-7a4339fc433a?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- NUB4IK1 <img src="https://api.mineatar.io/face/d2b496f0-c2b0-4849-8dee-a6bda731a7eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- FunSock <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- ReyBoje <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- Mr_Frying <img src="https://api.mineatar.io/face/8a587fdf-a714-42db-b460-cac37bfaaaeb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- Shau_ <img src="https://api.mineatar.io/face/8c85f44e-7e5c-4930-89e3-6c7bad0baf36?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- Milax_boy <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- nail_warriora <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- rivK_ <img src="https://api.mineatar.io/face/52672dfc-11d6-482e-8424-03454b1230a6?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- ERROR_Neco <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- Dareri <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- k1selikk <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- NikitaMeizPro <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- None401 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- Xienys <img src="https://api.mineatar.io/face/e3f818fb-7a8d-4d4b-81ff-3936ba9db322?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- KONI_TACK <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- toke22 <img src="https://api.mineatar.io/face/720ee778-259e-435f-a85b-eed22fde7269?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- lonr312 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- AngelOf0laf <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- cactoc888  <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- eTo_Dodzy <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- 8tirosq <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- Mura_w <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- klausnes <img src="https://api.mineatar.io/face/1391e540-521a-49d9-89a4-8e8077142984?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- FlaiGame1 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- MAXIMCRAFTER <img src="https://api.mineatar.io/face/90f3180d-6757-4df4-813f-8b5a0b3ef8f8?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- v_okoshko <img src="https://api.mineatar.io/face/a2378024-72b4-473e-b4e2-44c594c2ad21?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
-- Derd1864 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- ENTER_FM <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24"/>
-- Oleksandr <img src="https://api.mineatar.io/face/23453d68-e515-4bb0-be4f-1bc0c1ac8ef1?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" />
+- **<span style="color: orange;">SawaDawa177_</span>** <img src="https://api.mineatar.io/face/0c81442c240b4087851ff50f3d8fd589?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- **<span style="color: orange;">GreatShow6102</span>** <img src="https://api.mineatar.io/face/ceb1b631-d2ff-4166-8458-e4c8498e1248?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Kosinys <img src="https://api.mineatar.io/face/58650faf-08ae-438a-a1ce-ec99ba38c4e6?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- b_r_u_h_ <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- Akira523 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- m1chigang <img src="https://api.mineatar.io/face/566bac65-6941-4454-9d50-7a4339fc433a?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- NUB4IK1 <img src="https://api.mineatar.io/face/d2b496f0-c2b0-4849-8dee-a6bda731a7eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- DVD314 <img src="https://api.mineatar.io/face/9806b0b5-baa2-48c6-b70e-64af239a78eb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- FunSock <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- ReyBoje <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- Mr_Frying <img src="https://api.mineatar.io/face/8a587fdf-a714-42db-b460-cac37bfaaaeb?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Shau_ <img src="https://api.mineatar.io/face/8c85f44e-7e5c-4930-89e3-6c7bad0baf36?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Milax_boy <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- nail_warriora <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- rivK_ <img src="https://api.mineatar.io/face/52672dfc-11d6-482e-8424-03454b1230a6?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- ERROR_Neco <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- Dareri <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- k1selikk <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- NikitaMeizPro <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- None401 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- Xienys <img src="https://api.mineatar.io/face/e3f818fb-7a8d-4d4b-81ff-3936ba9db322?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- KONI_TACK <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- toke22 <img src="https://api.mineatar.io/face/720ee778-259e-435f-a85b-eed22fde7269?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- lonr312 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- AngelOf0laf <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- cactoc888  <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- eTo_Dodzy <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- 8tirosq <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- Mura_w <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- klausnes <img src="https://api.mineatar.io/face/1391e540-521a-49d9-89a4-8e8077142984?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- FlaiGame1 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- MAXIMCRAFTER <img src="https://api.mineatar.io/face/90f3180d-6757-4df4-813f-8b5a0b3ef8f8?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- v_okoshko <img src="https://api.mineatar.io/face/a2378024-72b4-473e-b4e2-44c594c2ad21?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />
+- Derd1864 <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- ENTER_FM <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" />
+- Oleksandr <img src="https://api.mineatar.io/face/23453d68-e515-4bb0-be4f-1bc0c1ac8ef1?scale=3" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />

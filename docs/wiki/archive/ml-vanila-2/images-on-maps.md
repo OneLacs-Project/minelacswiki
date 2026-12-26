@@ -1,15 +1,16 @@
 ---
 outline: deep
 lastUpdated: true
+description: "Изображение на мапах — Архив сезонов MineLacs Wiki. Теперь вы можете закинуть картинку на пустые карты при помощи DrMap"
 ---
 
-<Pill name="ML Ванила 2" link="/wiki/archive/ml-vanila-2" icon="solar:archive-bold-duotone" color="#868dcc" /> <br/>
+<Pill name="ML Ванила 2" link="/wiki/archive/ml-vanila-2" icon="solar:archive-bold-duotone" color="#ff9f2e" /> <br/>
 
  
 
 # Изображение на мапах
 
-<img src="/WIKI/ML-Vanila-2/Images-on-maps/demo_img_1.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 375px; height: 196px;" /> 
+<img src="/WIKI/ML-Vanila-2/Images-on-maps/demo_img_1.avif" style="display: inline; margin: 0 2px; vertical-align: middle;  width: 375px; height: 196px;" alt="Карта сервера — Изображение на мапах" /> 
 
 ## Плагин
 Теперь вы можете закинуть картинку на пустые карты при помощи  DrMap
