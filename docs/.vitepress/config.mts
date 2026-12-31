@@ -27,6 +27,7 @@ export default defineConfig({
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/mlwiki-logo.svg' }],
     ['link', { rel: 'icon', type: 'image/png', href: '/mlwiki-logo.png' }],
     ['link', { rel: 'icon', href: '/favicon.ico' }],
+    ['meta', { name: 'google-site-verification', content: '78jtsMi2-gj5d_nljCqYdCKFLF0vtosOfLdMm7FwVfE' }],
     ['meta', { name: 'theme-color', content: '#ff6c00' }],
     ['meta', { property: 'og:site_name', content: 'MineLacs Wiki' }],
     ['meta', { property: 'og:type', content: 'website' }],
