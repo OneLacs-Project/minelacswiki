@@ -17,6 +17,7 @@
     "viewerjs": "^1.11.7",
     "vitepress": "^1.6.4",
     "vitepress-plugin-image-viewer": "^1.1.6",
+    "vitepress-plugin-llms": "^1.16.0",
     "vitepress-plugin-tabs": "^0.5.0"
   }
 }

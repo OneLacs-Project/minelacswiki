@@ -4,6 +4,7 @@ import { rulesSidebar } from './rulesSidebar.mts'
 import { brewerySidebar } from './brewerySidebar.mts'
 import { figure } from '@mdit/plugin-figure'
 import { tabsMarkdownPlugin } from 'vitepress-plugin-tabs'
+import llmstxt from 'vitepress-plugin-llms'
 
 const SITE_URL = 'https://wiki.minelacs.online'
 
@@ -122,8 +123,11 @@ export default defineConfig({
       },
     }).replace(/</g, '\\u003c')
 
+    const mdAltUrl = cleanPath ? `${SITE_URL}/${cleanPath}.md` : `${SITE_URL}/llms.txt`
+
     const tags: HeadConfig[] = [
       ['link', { rel: 'canonical', href: canonicalUrl }],
+      ['link', { rel: 'alternate', type: 'text/markdown', href: mdAltUrl }],
       ['meta', { property: 'og:url', content: canonicalUrl }],
       ['meta', { property: 'og:title', content: pageTitle }],
       ['meta', { property: 'og:description', content: pageDesc }],
@@ -137,6 +141,38 @@ export default defineConfig({
   },
 
   vite: {
+    plugins: [
+      llmstxt({
+        baseUrl: SITE_URL,
+        title: 'MineLacs Wiki',
+        description:
+          'Официальная вики Minecraft-проекта MineLacs: как зайти, лаунчер OneLauncher, сезоны, архив, правила и рецепты Brewery.',
+        ignoreFiles: ['_shared/**'],
+        excludeTeam: false,
+        excludeBlog: false,
+        sidebar: (configSidebar) => {
+          const stripHtml = (s?: string) =>
+            s ? s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : s
+          const cleanItems = (items: any[]): any[] =>
+            items
+              .filter((item) => !item.link || !/^https?:\/\//.test(item.link))
+              .map((item) => ({
+                ...item,
+                text: stripHtml(item.text),
+                ...(item.items ? { items: cleanItems(item.items) } : {}),
+              }))
+          if (!configSidebar || Array.isArray(configSidebar)) {
+            return Array.isArray(configSidebar) ? cleanItems(configSidebar) : configSidebar
+          }
+          return Object.fromEntries(
+            Object.entries(configSidebar).map(([key, val]) => [
+              key,
+              Array.isArray(val) ? cleanItems(val) : val,
+            ])
+          )
+        },
+      }),
+    ],
     build: {
       chunkSizeWarningLimit: 1200,
     },

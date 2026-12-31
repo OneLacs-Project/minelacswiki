@@ -1,8 +1,9 @@
 ---
+title: Команда
 lastUpdated: false
 aside: false
 layout: doc
-description: "Team — MineLacs Wiki. Подробная информация, гайды и материалы сообщества MineLacs."
+description: "Команда проекта MineLacs: администрация, модерация и хелперы."
 ---
 
 <script setup>
