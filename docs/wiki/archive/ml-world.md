@@ -103,8 +103,8 @@ description: "ML World — Архив сезонов MineLacs Wiki. Хм, и п�
 
 
 ## Участники
-**<span style="color: gray;">Общее количество:</span> `43`** 
-<span style="color: gray;"> (`38` + `5` [<iconify-icon aria-hidden="true" icon="solar:user-block-bold-duotone" style="color: #FF0000"></iconify-icon>](#banned))</span><br/>
+**<span style="color: gray;">Общее количество:</span> `44`** 
+<span style="color: gray;"> (`39` + `5` [<iconify-icon aria-hidden="true" icon="solar:user-block-bold-duotone" style="color: #FF0000"></iconify-icon>](#banned))</span><br/>
 
 <!-- - **<span style="color: orange;">GreatShow6102</span>** <img src="https://minotar.net/helm/ceb1b631d2ff41668458e4c8498e1248/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" /> -->
 - **<span style="color: orange;">SawaDawa177_</span>** <img src="https://minotar.net/helm/0c81442c240b4087851ff50f3d8fd589/24.png" style="display: inline; margin: 0 2px; vertical-align: middle;" alt="" />

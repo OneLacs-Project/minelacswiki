@@ -8,6 +8,66 @@ import llmstxt from 'vitepress-plugin-llms'
 
 const SITE_URL = 'https://wiki.minelacs.online'
 
+function expandVueComponentsForLlm(content: string): string {
+  let out = content
+
+  // Preserve <Pill name="..." link="..." /> as readable Markdown links/text
+  out = out.replace(/<Pill\b([^>]*?)\/>/gs, (_m, attrs: string) => {
+    const nameMatch = attrs.match(/\bname=(["'])(.*?)\1/)
+    const linkMatch = attrs.match(/\blink=(["'])(.*?)\1/)
+    if (!nameMatch) return ''
+    const name = nameMatch[2].trim()
+    const link = linkMatch?.[2]?.trim()
+    return link ? `[${name}](${link})` : `**${name}**`
+  })
+
+  // Preserve <Links :items="[...]" /> and <BoxCube :items="[...]" /> as Markdown lists
+  out = out.replace(/<(?:Links|BoxCube)\b[^>]*?:items="\[([\s\S]*?)\]"\s*\/>/g, (_m, body: string) => {
+    const items: string[] = []
+    for (const objMatch of body.matchAll(/\{([^{}]*)\}/g)) {
+      const obj = objMatch[1]
+      const nameMatch = obj.match(/\bname\s*:\s*(['"])(.*?)\1/)
+      if (!nameMatch) continue
+      const name = nameMatch[2].trim()
+      const linkMatch = obj.match(/\blink\s*:\s*(['"])(.*?)\1/)
+      const descMatch = obj.match(/\bdesc\s*:\s*(['"])(.*?)\1/)
+      const link = linkMatch?.[2]?.trim()
+      const desc = descMatch?.[2]?.trim()
+      const label = link ? `[${name}](${link})` : name
+      items.push(desc ? `- ${label} — ${desc}` : `- ${label}`)
+    }
+    return items.length ? `\n${items.join('\n')}\n` : ''
+  })
+
+  // Preserve <BlockCard title="..." description="..." /> text
+  out = out.replace(/<BlockCard\b([\s\S]*?)\/>/g, (_m, attrs: string) => {
+    const titleMatch = attrs.match(/\btitle=(["'])(.*?)\1/s)
+    const descMatch = attrs.match(/\bdescription=(["'])([\s\S]*?)\1/)
+    const parts: string[] = []
+    if (titleMatch?.[2]?.trim()) parts.push(`**${titleMatch[2].trim()}**`)
+    if (descMatch?.[2]?.trim()) parts.push(descMatch[2].trim())
+    return parts.length ? `\n${parts.join('\n\n')}\n` : ''
+  })
+
+  return out
+}
+
+function wrapLlmPlugins(plugins: ReturnType<typeof llmstxt>) {
+  return plugins.map((plugin) => {
+    if (!plugin.transform || typeof plugin.transform !== 'function') return plugin
+    const origTransform = plugin.transform
+    return {
+      ...plugin,
+      async transform(this: any, content: string, id: string, options?: any) {
+        const expanded = expandVueComponentsForLlm(content)
+        const res = await origTransform.call(this, expanded, id, options)
+        // Return null when we altered content so VitePress renders untouched Vue components to HTML
+        return expanded !== content ? null : res
+      },
+    }
+  })
+}
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   title: 'MineLacs Wiki',
@@ -143,36 +203,38 @@ export default defineConfig({
 
   vite: {
     plugins: [
-      llmstxt({
-        baseUrl: SITE_URL,
-        title: 'MineLacs Wiki',
-        description:
-          'Официальная вики Minecraft-проекта MineLacs: как зайти, лаунчер OneLauncher, сезоны, архив, правила и рецепты Brewery.',
-        ignoreFiles: ['_shared/**'],
-        excludeTeam: false,
-        excludeBlog: false,
-        sidebar: (configSidebar) => {
-          const stripHtml = (s?: string) =>
-            s ? s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : s
-          const cleanItems = (items: any[]): any[] =>
-            items
-              .filter((item) => !item.link || !/^https?:\/\//.test(item.link))
-              .map((item) => ({
-                ...item,
-                text: stripHtml(item.text),
-                ...(item.items ? { items: cleanItems(item.items) } : {}),
-              }))
-          if (!configSidebar || Array.isArray(configSidebar)) {
-            return Array.isArray(configSidebar) ? cleanItems(configSidebar) : configSidebar
-          }
-          return Object.fromEntries(
-            Object.entries(configSidebar).map(([key, val]) => [
-              key,
-              Array.isArray(val) ? cleanItems(val) : val,
-            ])
-          )
-        },
-      }),
+      wrapLlmPlugins(
+        llmstxt({
+          baseUrl: SITE_URL,
+          title: 'MineLacs Wiki',
+          description:
+            'Официальная вики Minecraft-проекта MineLacs: как зайти, лаунчер OneLauncher, сезоны, архив, правила и рецепты Brewery.',
+          ignoreFiles: ['_shared/**'],
+          excludeTeam: false,
+          excludeBlog: false,
+          sidebar: (configSidebar) => {
+            const stripHtml = (s?: string) =>
+              s ? s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : s
+            const cleanItems = (items: any[]): any[] =>
+              items
+                .filter((item) => !item.link || !/^https?:\/\//.test(item.link))
+                .map((item) => ({
+                  ...item,
+                  text: stripHtml(item.text),
+                  ...(item.items ? { items: cleanItems(item.items) } : {}),
+                }))
+            if (!configSidebar || Array.isArray(configSidebar)) {
+              return Array.isArray(configSidebar) ? cleanItems(configSidebar) : configSidebar
+            }
+            return Object.fromEntries(
+              Object.entries(configSidebar).map(([key, val]) => [
+                key,
+                Array.isArray(val) ? cleanItems(val) : val,
+              ])
+            )
+          },
+        })
+      ),
     ],
     build: {
       chunkSizeWarningLimit: 1200,

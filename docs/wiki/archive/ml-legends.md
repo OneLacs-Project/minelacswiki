@@ -73,7 +73,7 @@ description: "ML Legends — Архив сезонов MineLacs Wiki. Анонс
 \- <Pill name="Qliphoth Awakening" link="https://www.curseforge.com/minecraft/mc-mods/qliphoth-awakening" image="https://media.forgecdn.net/avatars/thumbnails/1584/799/64/64/639025679151755863_animated.gif"/> от TimPEst <img src="/minecraft/playerHeads/steveHead.png" style="display: inline; margin: 0 2px; vertical-align: middle;" width="24" height="24" alt="" /><br>
 \- Удалено 5 модов<br>
 
-Изменения сборки -> **[Сборка](ml-createmagic/modpack)**<br/> 
+Изменения сборки -> **[Сборка](ml-legends/modpack)**<br/> 
 
 
 :::
