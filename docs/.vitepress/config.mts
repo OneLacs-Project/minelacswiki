@@ -23,8 +23,9 @@ function expandVueComponentsForLlm(content: string): string {
 
   // Preserve <Links :items="[...]" /> and <BoxCube :items="[...]" /> as Markdown lists
   out = out.replace(/<(?:Links|BoxCube)\b[^>]*?:items="\[([\s\S]*?)\]"\s*\/>/g, (_m, body: string) => {
+    const uncommented = body.replace(/^\s*\/\/.*$/gm, '').replace(/\/\*[\s\S]*?\*\//g, '')
     const items: string[] = []
-    for (const objMatch of body.matchAll(/\{([^{}]*)\}/g)) {
+    for (const objMatch of uncommented.matchAll(/\{([^{}]*)\}/g)) {
       const obj = objMatch[1]
       const nameMatch = obj.match(/\bname\s*:\s*(['"])(.*?)\1/)
       if (!nameMatch) continue
