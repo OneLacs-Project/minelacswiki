@@ -38,7 +38,7 @@ description: "Сборка (черновик) — Сезон сервера Mine
   {
     name: 'Create Deep Seas',
     link: 'https://modrinth.com/mod/create-deep-seas',
-    image: 'https://cdn.modrinth.com/data/mva5q4qZ/7ea25c903becb4282dbe790ff44689d363c08ae7_96.webp',
+    image: 'https://cdn.modrinth.com/data/mva5q4qZ/f165f28003c4dfe2b3d0a1d98592d197832757a5_96.webp',
   }, 
       {
     name: 'Create: Radars',
@@ -103,7 +103,7 @@ description: "Сборка (черновик) — Сезон сервера Mine
   {
         name: 'Create: Power Grid',
         link: 'https://modrinth.com/mod/power-grid',
-        image: 'https://cdn.modrinth.com/data/eWiBLJ9R/bb1e075887070ef1da7ed0b2439d0eff9321b10a_96.webp',
+        image: 'https://cdn.modrinth.com/data/eWiBLJ9R/700288b560233276dd94ca5ac24cc98af79cab66_96.webp',
   },
   {
         name: 'Create Jetpack',
@@ -128,7 +128,7 @@ description: "Сборка (черновик) — Сезон сервера Mine
   {
         name: 'Create: Bits \'n\' Bobs',
         link: 'https://modrinth.com/mod/create-bits-n-bobs',
-        image: 'https://cdn.modrinth.com/data/T8bvmqVZ/19fe8d4ceccd35a8c3ee59c2cb243384b54b809c_96.webp',
+        image: 'https://cdn.modrinth.com/data/T8bvmqVZ/f7f35471f0a411deb04f91158254e8177be332b7_96.webp',
   },
   {
         name: 'Create: Big Contraptions',
@@ -253,7 +253,7 @@ description: "Сборка (черновик) — Сезон сервера Mine
 {
       name: 'Create: Addon Compatibility',
       link: 'https://modrinth.com/mod/createaddoncompatibility',
-      image: 'https://cdn.modrinth.com/data/QgrK9rtJ/6cc7a7cb01f1e787a6f2721aba1e1905ae80ab83_96.webp',
+      image: 'https://cdn.modrinth.com/data/QgrK9rtJ/0aacf221de8293a9b0424630a0c9748bc5fec627_96.webp',
 },
 {
       name: 'Create: Pattern Schematics',
@@ -285,7 +285,7 @@ description: "Сборка (черновик) — Сезон сервера Mine
 {
       name: 'Naturalist',
       link: 'https://modrinth.com/mod/naturalist',
-      image: 'https://cdn.modrinth.com/data/F8BQNPWX/06f421b5c96c2002414373f3e23e07063021a370_96.webp', 
+      image: 'https://cdn.modrinth.com/data/F8BQNPWX/e52917ba0f5ecc1d827f0d4465a15422e0584bf5_96.webp', 
 },
 {
       name: 'Terralith',
@@ -521,7 +521,7 @@ description: "Сборка (черновик) — Сезон сервера Mine
 {
       name: 'Another Furniture',
       link: 'https://modrinth.com/mod/another-furniture',
-      image: 'https://cdn.modrinth.com/data/ulloLmqG/041973654454890a48f437d8257e7be3ca53b7b2_96.webp',
+      image: 'https://cdn.modrinth.com/data/ulloLmqG/6cdf97184b145e086291c27c0ef933c512e01f08_96.webp',
 },
 {
       name: 'Camera Overhaul',
@@ -566,7 +566,7 @@ description: "Сборка (черновик) — Сезон сервера Mine
 {
       name: 'BadOptimizations',
       link: 'https://modrinth.com/mod/badoptimizations',
-      image: '',
+      icon: 'solar:bolt-circle-bold-duotone', color: '#ff9f2e',
 },
 {
       name: 'spark',
@@ -612,7 +612,7 @@ description: "Сборка (черновик) — Сезон сервера Mine
 {
       name: 'No Chat Reports',
       link: 'https://modrinth.com/mod/no-chat-reports',
-      image: 'https://cdn.modrinth.com/data/qQyHxfxd/icon.png',
+      image: 'https://cdn.modrinth.com/data/qQyHxfxd/0a88ddeb37b96a2a9e514db545253012368fe924.png',
 },
 ]"/> -->
 

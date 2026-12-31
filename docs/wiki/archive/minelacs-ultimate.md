@@ -3,9 +3,6 @@ title: MineLacs Ultimate
 description: "MineLacs Ultimate — MineLacs Wiki. name: 'Подписка Ultimate',"
 ---
 
-> [!WARNING] Архивная страница
-> Подписка MineLacs Ultimate перенесена в архив.
-
 # MineLacs Ultimate <br/><span style="color: gray;"> AKA Фрагмент Куба Активности </span>
 <br/>
 <Links

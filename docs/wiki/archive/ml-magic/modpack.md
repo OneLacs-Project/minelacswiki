@@ -142,7 +142,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. С�
     { 
       name: 'pv-addon-sculk', 
       link: 'https://modrinth.com/plugin/pv-addon-sculk', 
-      image: 'https://cdn.modrinth.com/data/7dI2zrDy/d4ebf35b0364a3d3851c382cc4c8125afbeec3b1.png', 
+      image: 'https://cdn.modrinth.com/data/7dI2zrDy/949c554995b01d25a73b49c388e0aa69e3972a2d.png', 
       color: '#00FF00',   
     },
   ]"
@@ -183,7 +183,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. С�
   { 
     name: 'Corn Delight', 
     link: 'https://modrinth.com/mod/corn-delight', 
-    image: 'https://cdn.modrinth.com/data/uxLAKWU8/cf30d49b57cd91cf2c06e850c8728151ce89a79a.png', 
+    image: 'https://cdn.modrinth.com/data/uxLAKWU8/dcbece0bfaded42afea209848911f5b7f8240844.png', 
     color: '#00FF00', 
   },
   { 
@@ -424,7 +424,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. С�
   { 
     name: 'Antique Atlas 4', 
     link: 'https://modrinth.com/mod/antique-atlas-4', 
-    image: 'https://cdn.modrinth.com/data/Y5Ve4Ui4/afa76ec243b9fcfbbdc164f1d960747e99cab704.png', 
+    image: 'https://cdn.modrinth.com/data/Y5Ve4Ui4/c0f117d80004f69fbea1367148c85f731da3dfbb.png', 
     color: '#00FF00', 
   },
   { 
@@ -591,7 +591,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. С�
     { 
       name: 'Pick Up Notifier', 
       link: 'https://modrinth.com/mod/pick-up-notifier', 
-      image: 'https://cdn.modrinth.com/data/ZX66K16c/8005a3a223dde914bebce0639db1127950cc6c1b_96.webp', 
+      image: 'https://cdn.modrinth.com/data/ZX66K16c/769d7c843339981c1f8e5eec5ff983294a3671fb_96.webp', 
       color: '#00FF00', 
     },
     { 

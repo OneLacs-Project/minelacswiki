@@ -81,14 +81,14 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. lin
 <span style="color: red;">- удален</span> <Pill name="Create: Tank Defenses" link="https://modrinth.com/mod/create-tank-defenses" image="https://cdn.modrinth.com/data/21JTaupZ/c7932240fa6a9102d9a5b895d104066daa1a4621_96.webp" /> <br/>
 <span style="color: red;">- удален</span> <Pill name="Create: Central Kitchen" link="https://www.curseforge.com/minecraft/mc-mods/create-central-kitchen" image="https://media.forgecdn.net/avatars/thumbnails/770/583/256/256/638109213062028041.png" /> <br/>
 <span style="color: red;">- удален</span> <Pill name="Create: Compressed" link="https://modrinth.com/mod/create-compressed" image="https://cdn.modrinth.com/data/Sy4Box1J/710673272efece7ff2ee69d9c3ab9f5e22579eef_96.webp" /> <br/>
-<span style="color: red;">- удален</span> <Pill name="Create: Factory" link="https://modrinth.com/mod/create-factory" image="https://cdn.modrinth.com/data/j6Zt3N7W/7695e7967fd8386954b8b2f13e579b99c7839650.png" /> <br/>
+<span style="color: red;">- удален</span> <Pill name="Create: Factory" link="https://modrinth.com/mod/create-factory" image="https://cdn.modrinth.com/data/j6Zt3N7W/67797ce1c2a3576293733b2f4be55005d315053a_96.webp" /> <br/>
 <span style="color: red;">- удален</span> <Pill name="Create: Easy Stone Generators" link="https://modrinth.com/mod/create-stone-generators" image="https://cdn.modrinth.com/data/aeW9oim1/aea313f58e618fdf4314bea2d9d8553ec8ea926d_96.webp" /> <br/>
 <span style="color: red;">- удален</span> <Pill name="Create: Interactive" link="https://modrinth.com/mod/interactive" image="https://cdn.modrinth.com/data/MyfCcqiE/f8e2aaaf20d95e513d8817248d3aa8cb55f01615_96.webp" /> <br/>
 <span style="color: red;">- удален</span> <Pill name="Create: Logistics" link="https://modrinth.com/mod/create-logistics" image="https://cdn.modrinth.com/data/RsV38LRE/279684164480d87af0981e523a104691165d7242_96.webp" /> <br/>
 <span style="color: red;">- удален</span> <Pill name="Create: Let The Adventure Begin" link="https://modrinth.com/datapack/create-let-the-adventure-begin" image="https://cdn.modrinth.com/data/fUa6OtBG/49089716b624e50307da0d7a23d019d300682e40.gif" /> <br/>
 <span style="color: red;">- удален</span> <Pill name="Create: Crystal Clear" link="https://modrinth.com/mod/create-crystal-clear" image="https://cdn.modrinth.com/data/h7QgiH72/23a1814c40054e4a57a78a278816e0d68726ec9a_96.webp" /> <br/>
 <span style="color: red;">- удален</span> <Pill name="Create: Design n' Decor" link="https://modrinth.com/mod/create-design-n-decor" image="https://cdn.modrinth.com/data/x49wilh8/c52e15692d7911bd7a74413ca97d4e98ece0cefb_96.webp" /> <br/>
-<span style="color: red;">- удален</span> <Pill name="Create: Estrogen" link="https://modrinth.com/mod/estrogen" image="https://cdn.modrinth.com/data/HhIJW8n1/1deae677c977a9631f59349019592ce0bbe6e1e4_96.webp" /> <br/>
+<span style="color: red;">- удален</span> <Pill name="Create: Estrogen" link="https://modrinth.com/mod/estrogen" image="https://cdn.modrinth.com/data/HhIJW8n1/f4f8faec700eedf8b6e34fbc31af52f2faa938e2.png" /> <br/>
 <span style="color: red;">- удален</span> <Pill name="Create: Extended Cogwheels" link="https://modrinth.com/mod/extended-cogwheels" image="https://cdn.modrinth.com/data/qO4lsa4Y/6cde3fe229550facc592976a0ac1852dbde10a7e_96.webp" /> <br/>
 <span style="color: red;">- удален</span> <Pill name="Create: Testosterone" link="https://www.curseforge.com/minecraft/mc-mods/testosterone" image="https://media.forgecdn.net/avatars/thumbnails/1316/188/64/64/638855798665415439.png" /> <br/>
 <span style="color: red;">- удален</span> <Pill name="Create: Trackwork" link="https://modrinth.com/mod/trackwork" image="https://cdn.modrinth.com/data/FXDpZRJG/7bac8282c170ff9841ffb4715b8912e6305dddbb_96.webp" /> <br/>
@@ -298,7 +298,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. lin
     {
       name: 'Create: Framed',
       link: 'https://modrinth.com/mod/15fFZ3f4',
-      image: 'https://cdn.modrinth.com/data/15fFZ3f4/d4b1d8df190742e464afc64333cfa81614a28ae3_96.webp',
+      image: 'https://cdn.modrinth.com/data/15fFZ3f4/a74ff994ba01da0df3ac9f751bd4c27b11708233_96.webp',
     },
     { 
       name: 'Create: Hypertubes', 
@@ -592,7 +592,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. lin
     {
       name: 'Naturalist',
       link: 'https://modrinth.com/mod/naturalist',
-      image: 'https://cdn.modrinth.com/data/F8BQNPWX/06f421b5c96c2002414373f3e23e07063021a370_96.webp',
+      image: 'https://cdn.modrinth.com/data/F8BQNPWX/e52917ba0f5ecc1d827f0d4465a15422e0584bf5_96.webp',
     },
     {
       name: 'AmbientSounds',
@@ -711,7 +711,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. lin
     {
       name: 'Pick Up Notifier',
       link: 'https://modrinth.com/mod/ZX66K16c',
-      image: 'https://cdn.modrinth.com/data/ZX66K16c/8005a3a223dde914bebce0639db1127950cc6c1b_96.webp',
+      image: 'https://cdn.modrinth.com/data/ZX66K16c/769d7c843339981c1f8e5eec5ff983294a3671fb_96.webp',
     },
     {
       name: 'Item Highlighter',
@@ -738,7 +738,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. lin
     {
       name: 'Drippy Loading Screen',
       link: 'https://modrinth.com/mod/v3CYg2V9',
-      image: 'https://cdn.modrinth.com/data/v3CYg2V9/819ef4e386c8dcd5bd4f5a00bb365d4aeaa28679.png',
+      image: 'https://cdn.modrinth.com/data/v3CYg2V9/827d193a7e102b2c860683f55bb468dd34e8ee51_96.webp',
     },
     {
       name: 'Chat Heads',

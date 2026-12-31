@@ -28,7 +28,7 @@ description: "Лаунчеры — MineLacs Wiki. TLauncher и KLauncher сра�
     <p>Наш специальный лаунчер для игры на сервере с функцией автоматического обновления сборки.</p>
   </div>
   <div style="flex: 0 0 100px;">
-      <img src="https://minelacs.online/images/2/onelauncher.png" alt="Логотип OneLauncher" style="width: 100px; height: auto;">
+      <img src="https://minelacs.online/images/onelauncher.png" alt="Логотип OneLauncher" style="width: 100px; height: auto;">
   </div>
 </div>  
 
@@ -37,7 +37,7 @@ description: "Лаунчеры — MineLacs Wiki. TLauncher и KLauncher сра�
     { 
         name: 'OneLauncher', 
         link: 'https://minelacs.online/onelauncher/', 
-        image: 'https://minelacs.online/images/2/onelauncher.png',
+        image: 'https://minelacs.online/images/onelauncher.png',
         color: '#ff9f2e', desc: 'Страница Лаунчера'
     },
   ]"

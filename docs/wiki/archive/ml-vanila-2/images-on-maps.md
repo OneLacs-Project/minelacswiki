@@ -18,7 +18,7 @@ description: "Изображение на мапах — Архив сезоно
     { 
         name: 'DrMap', 
         link: 'https://modrinth.com/plugin/drmap', 
-        image: 'https://cdn.modrinth.com/data/MCEWz23F/a8b3940cc7e574e3b70ab5575e04cc1e6e1c7ccd_96.webp'
+        image: 'https://cdn.modrinth.com/data/MCEWz23F/917255ce9551979e9e93af3572385ecfe5897a61_96.webp'
     },
   ]"
 />

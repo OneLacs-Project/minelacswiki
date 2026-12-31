@@ -3,8 +3,10 @@
 <div style="display: flex; align-items: center;"> 
     <!-- Заголовок -->
   <div style="flex: 1; padding-right: 20px;">
-    # ParCool! {#parcool}
-<span style="color: gray;"><sup>Паркурим по гаражам</sup></span>  
+
+# ParCool! {#parcool}
+<span style="color: gray;"><sup>Паркурим по гаражам</sup></span>
+
   </div>
     <!-- Картинка -->
   <div style="flex: 0 0 190px;">

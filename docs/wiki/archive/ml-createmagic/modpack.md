@@ -23,12 +23,12 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. С�
 `9 Февраля`<br/>
 **<span style="color: green;">+ добавлен</span>** <Pill name="Create Cobblestone" link="https://modrinth.com/mod/ihpnEd80" image="https://cdn.modrinth.com/data/ihpnEd80/3b04d5b3830e1f685d78fa765f928d94f11f5d65_96.webp" /> <br/>
 **<span style="color: green;">+ добавлен</span>** <Pill name="Create: Food" link="https://modrinth.com/mod/4HnO3el1" image="https://cdn.modrinth.com/data/4HnO3el1/83b7a516998acc6394c9990671eb3fd0e0dee164.gif" /> <br/>
-**<span style="color: green;">+ добавлен</span>** <Pill name="Create: Factory" link="https://modrinth.com/mod/j6Zt3N7W" image="https://cdn.modrinth.com/data/j6Zt3N7W/7695e7967fd8386954b8b2f13e579b99c7839650.png" /> <br/>
+**<span style="color: green;">+ добавлен</span>** <Pill name="Create: Factory" link="https://modrinth.com/mod/j6Zt3N7W" image="https://cdn.modrinth.com/data/j6Zt3N7W/67797ce1c2a3576293733b2f4be55005d315053a_96.webp" /> <br/>
 **<span style="color: green;">+ добавлен</span>** <Pill name="Create: Ultimate Factory [Forge/Fabric]" link="https://modrinth.com/mod/N9QToVpw" image="https://cdn.modrinth.com/data/N9QToVpw/973e6f8a59b52aa91236d2fd54dd92d953148a5f_96.webp" /> <br/>
 **<span style="color: green;">+ добавлен</span>** <Pill name="Create Railways Navigator" link="https://modrinth.com/mod/Dq3STxps" image="https://cdn.modrinth.com/data/Dq3STxps/10e1b3796f2fcf5b70bb77110e68b59c750310ac_96.webp" /> <br/>
 **<span style="color: green;">+ добавлен</span>** <Pill name="Create: Trading floor" link="https://modrinth.com/mod/WROfLLvn" image="https://cdn.modrinth.com/data/WROfLLvn/4573807702d15fb8529af62a393c85fd5b62b486_96.webp" /> <br/>
 **<span style="color: green;">+ добавлен</span>** <Pill name="Create: High Pressure" link="https://modrinth.com/mod/Mn8ziD0c" image="https://cdn.modrinth.com/data/Mn8ziD0c/0a52c693eb09fb52f90244c7deeafec1f7b6a69f_96.webp" /> <br/>
-**<span style="color: green;">+ добавлен</span>** <Pill name="Create: Framed" link="https://modrinth.com/mod/15fFZ3f4" image="https://cdn.modrinth.com/data/15fFZ3f4/d4b1d8df190742e464afc64333cfa81614a28ae3_96.webp" /> <br/>
+**<span style="color: green;">+ добавлен</span>** <Pill name="Create: Framed" link="https://modrinth.com/mod/15fFZ3f4" image="https://cdn.modrinth.com/data/15fFZ3f4/a74ff994ba01da0df3ac9f751bd4c27b11708233_96.webp" /> <br/>
 **<span style="color: green;">+ добавлен</span>** <Pill name="Tetra\'s Delight" link="https://modrinth.com/mod/TVhC6ZPD" image="https://cdn.modrinth.com/data/TVhC6ZPD/385f43298c2e8c4ceb1e2ccd172f40dd463a120e.png" /> <br/>
 **<span style="color: green;">+ добавлен</span>** <Pill name="Tetratic Combat Expanded" link="https://modrinth.com/mod/gKU2sJEW" image="https://cdn.modrinth.com/data/gKU2sJEW/1fd98151f0db55ab91e5e22e8d55e95680436a9a_96.webp" /> <br/>
 
@@ -51,7 +51,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. С�
 
 === 2.4
 `26 Января`<br/>
-**<span style="color: red;">- удален</span>** <Pill name="Antique Atlas 4" link="https://modrinth.com/mod/antique-atlas-4" image="https://cdn.modrinth.com/data/Y5Ve4Ui4/afa76ec243b9fcfbbdc164f1d960747e99cab704.png" /> <br/>
+**<span style="color: red;">- удален</span>** <Pill name="Antique Atlas 4" link="https://modrinth.com/mod/antique-atlas-4" image="https://cdn.modrinth.com/data/Y5Ve4Ui4/c0f117d80004f69fbea1367148c85f731da3dfbb.png" /> <br/>
 **<span style="color: red;">- удален</span>** <Pill name="Alex's Mobs" link="https://www.curseforge.com/minecraft/mc-mods/alexs-mobs" image="https://media.forgecdn.net/avatars/thumbnails/543/777/64/64/637874731161865623.jpeg" /> <br/>
 
 **<span style="color: green;">+ добавлен</span>** <Pill name="Hearth & Home" link="https://www.curseforge.com/minecraft/mc-mods/hearth-and-home" image="https://media.forgecdn.net/avatars/thumbnails/803/216/64/64/638168465504166353.png" /> <br/>
@@ -95,7 +95,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. С�
     {
       name: 'Create: Factory',
       link: 'https://modrinth.com/mod/j6Zt3N7W',
-      image: 'https://cdn.modrinth.com/data/j6Zt3N7W/7695e7967fd8386954b8b2f13e579b99c7839650.png',
+      image: 'https://cdn.modrinth.com/data/j6Zt3N7W/67797ce1c2a3576293733b2f4be55005d315053a_96.webp',
     },
     {
       name: 'Create: Ultimate Factory [Forge/Fabric]',
@@ -120,7 +120,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. С�
     {
       name: 'Create: Framed',
       link: 'https://modrinth.com/mod/15fFZ3f4',
-      image: 'https://cdn.modrinth.com/data/15fFZ3f4/d4b1d8df190742e464afc64333cfa81614a28ae3_96.webp',
+      image: 'https://cdn.modrinth.com/data/15fFZ3f4/a74ff994ba01da0df3ac9f751bd4c27b11708233_96.webp',
     },
     { 
       name: 'Create: Gravity', 
@@ -300,7 +300,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. С�
   { 
     name: 'Ribbits', 
     link: 'https://modrinth.com/mod/ribbits', 
-    image: 'https://cdn.modrinth.com/data/8YcE8y4T/428a4dda4085df0e7e078c69da853740f4294117_96.webp', 
+    image: 'https://cdn.modrinth.com/data/8YcE8y4T/3ce5ca40bdbae97978c5950a8be3222c97ac0c35_96.webp', 
     color: '#00FF00', 
   },
 ]"/>
@@ -418,7 +418,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. С�
     { 
       name: 'Tectonic', 
       link: 'https://modrinth.com/datapack/tectonic', 
-      image: 'https://cdn.modrinth.com/data/lWDHr9jE/c7a4e685e92e64d07860ecee7b8669022fd0985d_96.webp', 
+      image: 'https://cdn.modrinth.com/data/lWDHr9jE/12eab70bbd3edf9854820a5b796e021aba293f3c_96.webp', 
       color: '#FF0000', 
     },
 ]"/>
@@ -558,7 +558,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. С�
     {
       name: 'Embeddium++',
       link: 'https://modrinth.com/mod/yD9qW65f',
-      image: 'https://cdn.modrinth.com/data/yD9qW65f/0f3c3528382cf0830210389266273455e6fd6eeb_96.webp',
+      image: 'https://cdn.modrinth.com/data/yD9qW65f/250a2ffc6d59e30d49aaaf65d62b94db5de80978_96.webp',
     },
     {
       name: 'Embeddium (Rubidium) Extra',
@@ -662,7 +662,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. С�
     {
       name: 'Pick Up Notifier',
       link: 'https://modrinth.com/mod/ZX66K16c',
-      image: 'https://cdn.modrinth.com/data/ZX66K16c/8005a3a223dde914bebce0639db1127950cc6c1b_96.webp',
+      image: 'https://cdn.modrinth.com/data/ZX66K16c/769d7c843339981c1f8e5eec5ff983294a3671fb_96.webp',
     },
     {
       name: 'Enhanced Block Entities',
@@ -712,7 +712,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. С�
     {
       name: 'Drippy Loading Screen',
       link: 'https://modrinth.com/mod/v3CYg2V9',
-      image: 'https://cdn.modrinth.com/data/v3CYg2V9/819ef4e386c8dcd5bd4f5a00bb365d4aeaa28679.png',
+      image: 'https://cdn.modrinth.com/data/v3CYg2V9/827d193a7e102b2c860683f55bb468dd34e8ee51_96.webp',
     },
     {
       name: 'ItemPhysic Lite',

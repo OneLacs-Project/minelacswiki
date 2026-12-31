@@ -92,7 +92,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. В�
     { 
       name: 'Fully Automated', 
       link: 'https://modrinth.com/mod/create-fully-automated', 
-      image: 'https://cdn.modrinth.com/data/8f6jkgAa/680d8a6e6c56d7d4008408bde6b82ce2f54fee87_96.webp', 
+      image: 'https://cdn.modrinth.com/data/8f6jkgAa/da0c5c6d4ffa8a0655dd53c87847ffd95b472cd0_96.webp', 
       color: '#00FF00', desc: 'Modrinth' //icon: 'simple-icons:modrinth'
     },
     { 

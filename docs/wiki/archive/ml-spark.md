@@ -68,8 +68,10 @@ description: "ML Spark — Архив сезонов MineLacs Wiki. - Снача
 <div style="display: flex; align-items: center;"> 
     <!-- Заголовок -->
   <div style="flex: 1; padding-right: 20px;">
-    ## PatPat {#patpat}
-<span style="color: gray;"><sup>Аккуратно поглаживаем</sup></span>  
+
+## PatPat {#patpat}
+<span style="color: gray;"><sup>Аккуратно поглаживаем</sup></span>
+
   </div>
     <!-- Картинка -->
   <div style="flex: 0 0 200px; padding-left: 72px;">
@@ -96,8 +98,10 @@ description: "ML Spark — Архив сезонов MineLacs Wiki. - Снача
   </div>
     <!-- Заголовок -->
   <div style="flex: 1; padding-right: 20px; text-align: right;">
-    ## PlasmoVoice {#plasmovoice}
-<span style="color: gray;"><sup>Приговариваем</sup></span>  
+
+## PlasmoVoice {#plasmovoice}
+<span style="color: gray;"><sup>Приговариваем</sup></span>
+
   </div>
     <!-- Картинка -->
 </div> 
@@ -108,8 +112,10 @@ description: "ML Spark — Архив сезонов MineLacs Wiki. - Снача
 <div style="display: flex; align-items: center;"> 
     <!-- Заголовок -->
   <div style="flex: 1; padding-right: 20px;">
-    ## Emotecraft {#emotecraft}
-<span style="color: gray;"><sup>Пританцовываем</sup></span>  
+
+## Emotecraft {#emotecraft}
+<span style="color: gray;"><sup>Пританцовываем</sup></span>
+
   </div>
     <!-- Картинка -->
   <div style="flex: 0 0 200px; padding-left: 72px;">
@@ -145,8 +151,10 @@ description: "ML Spark — Архив сезонов MineLacs Wiki. - Снача
   </div>
     <!-- Заголовок -->
   <div style="flex: 1; padding-right: 20px; text-align: right;">
-    ## EMF и ETF {#emf-etf}
-<span style="color: gray;"><sup>Украшаем</sup></span>  
+
+## EMF и ETF {#emf-etf}
+<span style="color: gray;"><sup>Украшаем</sup></span>
+
   </div>
     <!-- Картинка -->
 </div> 

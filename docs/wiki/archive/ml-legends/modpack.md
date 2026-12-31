@@ -192,7 +192,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. lin
   { 
     name: 'Aquamirae', 
     link: 'https://modrinth.com/mod/aquamirae', 
-    image: 'https://cdn.modrinth.com/data/k23mNPhZ/a079cd089a737244861b41eea6c15b6e7091cc90_96.webp', 
+    image: 'https://cdn.modrinth.com/data/k23mNPhZ/e33ffb391c8c05f1ea99b09d00d5369e0ac44ae7_96.webp', 
   },
   { 
     name: 'End Remastered', 
@@ -362,12 +362,12 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. lin
   {
     name: 'Ribbits', 
     link: 'https://modrinth.com/mod/ribbits', 
-    image: 'https://cdn.modrinth.com/data/8YcE8y4T/428a4dda4085df0e7e078c69da853740f4294117_96.webp',
+    image: 'https://cdn.modrinth.com/data/8YcE8y4T/3ce5ca40bdbae97978c5950a8be3222c97ac0c35_96.webp',
   },
   { 
     name: 'Ribbits: Croaks', 
     link: 'https://modrinth.com/mod/ribbits-croaks', 
-    image: 'https://cdn.modrinth.com/data/VtNWzBdM/9dd8ccca8e5deb98ad0719c04fc4f916ab9a1995_96.webp', 
+    image: 'https://cdn.modrinth.com/data/VtNWzBdM/8f22a76e0b21dafc306ce87d0d18844276a76d66_96.webp', 
   },
   { 
     name: 'Mob Variants', 
@@ -384,22 +384,22 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. lin
   { 
     name: 'Beachparty', 
     link: 'https://modrinth.com/mod/lets-do-beachparty', 
-    image: 'https://cdn.modrinth.com/data/GyKzAh3l/c83f94cf3514d4895f4f975b64ef417994dcecd5_96.webp', 
+    image: 'https://cdn.modrinth.com/data/GyKzAh3l/f5fc66eec8d7e331f75af09577c03d70c527a59b_96.webp', 
   },
   { 
     name: 'Brewery - Farm&Charm Compat', 
     link: 'https://modrinth.com/mod/lets-do-brewery-farmcharm-compat', 
-    image: 'https://cdn.modrinth.com/data/b7NV2plI/a45854bcbfe831c981646bb87caf2c32ceb2c8be_96.webp', 
+    image: 'https://cdn.modrinth.com/data/b7NV2plI/9abdc100008da40253a8fd79c592d4d040b33dbb_96.webp', 
   },
   { 
     name: 'Farm & Charm', 
     link: 'https://modrinth.com/mod/lets-do-farm-charm', 
-    image: 'https://cdn.modrinth.com/data/HJetCzWo/219e522e8504de65a8df8f691c4e0b08f77dd90f_96.webp', 
+    image: 'https://cdn.modrinth.com/data/HJetCzWo/ca627c2788fc8cc1bd0885b3dd5143e32a63470e_96.webp', 
   },
   { 
     name: 'Vinery', 
     link: 'https://modrinth.com/mod/lets-do-vinery', 
-    image: 'https://cdn.modrinth.com/data/1DWmBJVA/15cf24557d40701ce68df224b50115771f953806_96.webp', 
+    image: 'https://cdn.modrinth.com/data/1DWmBJVA/7583d826ef8fd482db744585281f92a5f00e1f91_96.webp', 
   },
 { 
     name: 'Farmer\'s Delight', 
@@ -502,7 +502,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. lin
   { 
     name: 'Another Furniture', 
     link: 'https://modrinth.com/mod/another-furniture', 
-    image: 'https://cdn.modrinth.com/data/ulloLmqG/041973654454890a48f437d8257e7be3ca53b7b2_96.webp', 
+    image: 'https://cdn.modrinth.com/data/ulloLmqG/6cdf97184b145e086291c27c0ef933c512e01f08_96.webp', 
   },
   { 
     name: 'Better Combat', 
@@ -587,12 +587,12 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. lin
 { 
     name: 'BadOptimizations', 
     link: 'https://modrinth.com/mod/badoptimizations', 
-    image: '', 
+    icon: 'solar:bolt-circle-bold-duotone', color: '#ff9f2e', 
 },
 { 
     name: 'Chloride', 
     link: 'https://modrinth.com/mod/chloride', 
-    image: 'https://cdn.modrinth.com/data/yD9qW65f/da3beac7a50202458b54560f04aad20033895bab_96.webp', 
+    image: 'https://cdn.modrinth.com/data/yD9qW65f/250a2ffc6d59e30d49aaaf65d62b94db5de80978_96.webp', 
 },
 { 
     name: 'Cull Leaves', 
@@ -680,7 +680,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. lin
 { 
     name: 'Drippy Loading Screen', 
     link: 'https://modrinth.com/mod/drippy-loading-screen', 
-    image: 'https://cdn.modrinth.com/data/v3CYg2V9/b36736dc0a70aaa930c79cf3988a4b420b627399_96.webp', 
+    image: 'https://cdn.modrinth.com/data/v3CYg2V9/827d193a7e102b2c860683f55bb468dd34e8ee51_96.webp', 
 },
 { 
     name: 'Dynamic Crosshair', 
@@ -700,7 +700,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. lin
 { 
     name: 'Fancy Toasts | Better Advancements', 
     link: 'https://modrinth.com/mod/fancy-toasts', 
-    image: 'https://cdn.modrinth.com/data/eUziWqPC/7c0819090ba6c3aede929de1ed484923a953a828.png', 
+    image: 'https://cdn.modrinth.com/data/eUziWqPC/845868e9551bd3b0c781dccbd0554da835589002_96.webp', 
 },
 { 
     name: 'FancyMenu', 
@@ -796,7 +796,7 @@ description: "📦 Сборка — Архив сезонов MineLacs Wiki. lin
 { 
     name: 'No Chat Reports', 
     link: 'https://modrinth.com/mod/no-chat-reports', 
-    image: 'https://cdn.modrinth.com/data/qQyHxfxd/icon.png', 
+    image: 'https://cdn.modrinth.com/data/qQyHxfxd/0a88ddeb37b96a2a9e514db545253012368fe924.png', 
 },
 { 
     name: 'Not Enough Animations', 

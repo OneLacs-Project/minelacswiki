@@ -124,7 +124,7 @@ description: "ML Create 3 — Архив сезонов MineLacs Wiki. Трет�
 
 `15 Ноября` - Администратор обьявил о продолжении сезона в скором времени, точная дата закодированна.<br/> 
 **Анонсированно**:<br/> 
-\- <Pill name="OneLauncher" link="../launcher" image="https://minelacs.online/onelauncher/images/onelauncher_logo.png" color="#ff9f2e"/><br/> 
+\- <Pill name="OneLauncher" link="../launcher" image="https://minelacs.online/images/onelauncher.png" color="#ff9f2e"/><br/> 
 \- <Pill name="Create 6.0.6" link="https://www.curseforge.com/minecraft/mc-mods/create" image="https://media.forgecdn.net/avatars/thumbnails/1065/184/256/256/638598725500886388.png" color="#ff9f2e"/><br/> 
 \- Обновленные и новые аддоны<br/> 
 \- Другое
@@ -132,7 +132,7 @@ description: "ML Create 3 — Архив сезонов MineLacs Wiki. Трет�
 `17 Ноября` - Точная дата была раскодирована и продолжение сезона состоится `21 Ноября`.<br/> 
 
 `21 Ноября` - Не соврал. Перезагрузка сезона, сервер ожил снова.<br/> 
-\- <Pill name="OneLauncher" link="../launcher" image="https://minelacs.online/onelauncher/images/onelauncher_logo.png" color="#ff9f2e"/><br/> 
+\- <Pill name="OneLauncher" link="../launcher" image="https://minelacs.online/images/onelauncher.png" color="#ff9f2e"/><br/> 
 \- <Pill name="Create 6.0.6" link="https://www.curseforge.com/minecraft/mc-mods/create" image="https://media.forgecdn.net/avatars/thumbnails/1065/184/256/256/638598725500886388.png" color="#ff9f2e"/><br/> 
 \- Обновленные и новые аддоны<br/> 
 \- Другое
